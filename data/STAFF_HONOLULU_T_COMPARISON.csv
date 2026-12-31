@@ -1,0 +1,36 @@
+section,tablet,metric,val1,val2,val3,notes
+ATTACHMENT_076,T,counts_pct,4,27,1,total=32; standalone_pct=12.5; suffix_pct=84.4
+ATTACHMENT_076,I,counts_pct,61,481,11,total=564; standalone_pct=10.8; suffix_pct=85.3
+ATTACHMENT_076,OTHER_21,counts_pct,4,72,6,total=83; standalone_pct=4.8; suffix_pct=86.7
+STANZA_STATS,T,summary,33,3.45,1.0,median=3; chain_pct=0.0; adj_ov_pct=18.75
+STANZA_STATS,I,summary,550,3.4,0.956,median=3; chain_pct=1.28; adj_ov_pct=19.13
+SLOT_ALIGNMENT,T_vs_I,head_after_076,0.3977,0.3942,0.4451,vs_corpus=0.2042
+SLOT_ALIGNMENT,T_vs_I,tail_before_076,0.5759,0.3895,0.01,vs_corpus=0.3657
+LEXICAL_SIMILARITY,I,cosine_with_T,0.5919,0.9146,0.0821,n=2433; bigram_all=0.344
+LEXICAL_SIMILARITY,H,cosine_with_T,0.513,0.2895,0.0314,n=1600; bigram_all=0.0338
+LEXICAL_SIMILARITY,S,cosine_with_T,0.4921,0.2667,0.0429,n=769; bigram_all=0.0407
+LEXICAL_SIMILARITY,P,cosine_with_T,0.4626,0.2557,0.0289,n=1565; bigram_all=0.0233
+LEXICAL_SIMILARITY,B,cosine_with_T,0.4462,0.2644,0.0408,n=1297; bigram_all=0.0565
+LEXICAL_SIMILARITY,Q,cosine_with_T,0.437,0.2698,0.0253,n=902; bigram_all=0.0347
+LEXICAL_SIMILARITY,A,cosine_with_T,0.4149,0.2039,0.0135,n=1683; bigram_all=0.0098
+LEXICAL_SIMILARITY,R,cosine_with_T,0.4135,0.2032,0.0142,n=457; bigram_all=0.0115
+LEXICAL_SIMILARITY,E,cosine_with_T,0.4007,0.2283,0.0123,n=880; bigram_all=0.0128
+LEXICAL_SIMILARITY,C,cosine_with_T,0.3991,0.1961,0.0183,n=985; bigram_all=0.0134
+LEXICAL_SIMILARITY,D,cosine_with_T,0.3656,0.1796,0.0206,n=240; bigram_all=0.0166
+LEXICAL_SIMILARITY,G,cosine_with_T,0.3578,0.4949,0.0296,n=706; bigram_all=0.0483
+LEXICAL_SIMILARITY,N,cosine_with_T,0.2661,0.1511,0.0134,n=234; bigram_all=0.018
+LEXICAL_SIMILARITY,K,cosine_with_T,0.2175,0.1069,0.0161,n=219; bigram_all=0.013
+SHARED_NGRAMS,I,T_overlap,12,0,2433,
+SHARED_NGRAMS,S,T_overlap,1,0,769,
+SHARED_NGRAMS,A,T_overlap,0,0,1683,
+SHARED_NGRAMS,B,T_overlap,0,0,1297,
+SHARED_NGRAMS,C,T_overlap,0,0,985,
+SHARED_NGRAMS,D,T_overlap,0,0,240,
+SHARED_NGRAMS,E,T_overlap,0,0,880,
+SHARED_NGRAMS,G,T_overlap,0,0,706,
+SHARED_NGRAMS,H,T_overlap,0,0,1600,
+SHARED_NGRAMS,K,T_overlap,0,0,219,
+SHARED_NGRAMS,N,T_overlap,0,0,234,
+SHARED_NGRAMS,P,T_overlap,0,0,1565,
+SHARED_NGRAMS,Q,T_overlap,0,0,902,
+SHARED_NGRAMS,R,T_overlap,0,0,457,
