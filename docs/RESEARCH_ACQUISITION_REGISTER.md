@@ -1,0 +1,43 @@
+# Research Acquisition Register
+
+**Updated:** 2026-12-31
+
+This register distinguishes sources that are immediately accessible from sources that require purchase, library access, author permission, or an embargo release. "Accessible" does not imply redistribution rights.
+
+| Resource | Type | Access status | Project use | Action |
+|---|---|---|---|---|
+| Korovina 2026 LT4HALA paper | Peer-reviewed proceedings paper | Open proceedings/PDF | Benchmark replication | Download paper; extract exact methods, tables, parameters |
+| Ferrara et al. 2024 | Open-access journal article | Open access; PMC copy | Dating, materials, 3D methodology | Download article and supplements; inspect object table |
+| Wieczorek 2025 | Journal article | Publisher DOI; author copy may be requested | Proposal inventory | Obtain full text and appendices; transcribe all 80 proposals |
+| de Souza 2025 | Journal article | Publisher DOI; dataset open | Statistical reassessment | Download paper; clone/inspect associated Zenodo and GitHub data |
+| de Souza 2024 dataset | Code/data | Zenodo DOI | Replication | Download archive; record checksum and license |
+| Horley 2009 | Journal article | Public PDF located | Paleography and corrections | Download PDF; extract cited tablet passages |
+| Melka 2009 corpus paper | Journal article | Metadata/abstract open; full text may require access | Corpus design | Obtain via library or author |
+| Melka 2009 linearity paper | Journal article | Metadata/abstract open | Structural observations | Obtain via library or author |
+| Harris & Melka 2011, Parts I–II | Journal articles | Publisher access may be restricted | Mamari sequence proposal | Obtain through library; inspect source texts |
+| Valério 2024 | Book chapter | Publisher access may be restricted | Mamari lunar calendar | Obtain chapter; compare calendar sequence and criteria |
+| Horley 2021 catalogue | Book | Purchase/library | Object-level reference | Obtain physical or licensed digital copy |
+| Barthel 1958 | Book | Library/rare-book access | Sign catalogue and legacy numbering | Obtain full copy; map catalogue conventions |
+| Fischer 1997 | Book | OUP/library | Historical corpus and transcription | Obtain full copy; compare transcription layer |
+| Thomson 1891 | Historical report | Public text and digitized scan | Historical texts, vocabulary, object history | Download scan; retain page references |
+| Routledge 1919 | Historical monograph | Public domain text | Oral traditions and historical context | Download eBook; annotate source-critical caveats |
+| Métraux 1940 | Ethnography | Library; selected corpus texts online | Historical Rapa Nui texts | Obtain full book; identify relevant oral texts |
+| Englert 1948 | Historical/linguistic source | Digitized catalogue and partial preview | Oral text and language references | Obtain full text through library |
+| Kieviet 2017 grammar | Linguistic reference | Open access via Zenodo | Rapa Nui phonology and grammar | Download and cite version |
+| Rapa Nui Corpus | Language corpus | Public online, under construction | Historical language model | Download/record corpus snapshot; annotate source, genre, orthography |
+| CEIPP corpus | Inscription corpus | Public website; legacy format | Primary transcription layer | Archive exact source files, parse format, record checksum |
+| RR-corpus XML | Inscription corpus | Public GitHub repository; license unclear | Independent transcription layer | Contact maintainer; inspect README and metadata before reuse |
+| INSCRIBE 3D models | 3D artifact data | Viewer public; restrictive terms | Image-based epigraphy | Use viewer; request written permission for file reuse |
+| Vanvyve 2026 thesis | Master's thesis | PDF embargo until 2027-06-30 | Computer-vision segmentation | Request copy from author/supervisor; otherwise wait |
+| Rochala computational repo | Code and reports | Public repository; license unclear | Prior-work comparison | Read and cite; do not copy code until rights confirmed |
+| Rongopy | Code and data | Public; GPL-3.0 repository | Alternative encoding and ML baseline | Clone and audit code/data; preserve license obligations |
+| Santiago Staff analysis | Code and data | Public GitHub and Zenodo | Focused statistical replication | Download release and reproduce notebook |
+
+## Downloading and archival rules
+
+1. Save papers and public-domain historical works as research materials only where their terms permit.
+2. Keep copyrighted PDFs out of the public Git repository unless redistribution is explicitly allowed.
+3. Store metadata, DOI/URL, access date, and SHA-256 checksum for each local file.
+4. Preserve the source filename and original page numbering.
+5. Record whether the file is complete, a preprint, a publisher version, a scan, or only an abstract.
+6. Keep a separate log of unsuccessful access attempts and requests to authors/libraries.
