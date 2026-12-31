@@ -60,3 +60,18 @@ Two source files were received and checked locally.
 - **Ferrara et al. 2024 article**: `content.pdf`, 1,513,294 bytes, 10 pages. SHA-256 `a2d703f8dd15695c650d2e394123516ccd1485875b2fa86aef7c24387f8d55bf`. The ETH cover sheet identifies the article as CC BY 4.0. The received PDF contains the article, not the supplementary information files. The PDF has not been committed to this repository.
 
 A first execution of the Santiago Staff authors' published notebook workflow is documented in `analysis/SANTIAGO_STAFF_REPLICATION.md`. This is a reproduction of selected computations in the supplied code archive, not yet an independent replication of the separate 2025 de Souza paper.
+
+
+## Expanded research sweep (2026-12-31)
+
+New source leads and audit targets:
+- Diener 2026 null-tested structural audit of Text I and T (Zenodo DOI 10.5281/zenodo.23030356; CC BY 4.0).
+- Ross 2026 “Deciphering Rongorongo” (Zenodo DOI 10.5281/zenodo.19355299; preprint; proprietary method inputs reported).
+- Scott Dunn 2026 “The Decipherment of RongoRongo” (latest located Zenodo version 12, DOI 10.5281/zenodo.22922060; preprint).
+- López 2026 AI-assisted visual analysis of three Mamari glyphs (DOI 10.22259/2642-8237.0601002; exploratory qualitative study).
+- Schoch & Melka 2019/2020 Raŋitoki bark-cloth papers; Melka & Schoch 2021 Lutz–Terasaki fragment; 2025 Topaze stick fragment; 2026 Boucher pendant.
+- Smithsonian William J. Thomson photograph collection, NAA Photo Lot 75-13.
+- Kohaumotu's Barthel scans/tables/tracings and CEIPP concordance, which states that its later concordance superseded a 2001 error-containing version.
+- INSCRIBE individual object pages, including newly digitized Vienna tablets. Licensing must be checked per object page; general viewer terms are restrictive, while individual Vienna pages list CC BY-NC-SA 4.0.
+
+See `docs/EXPANDED_RESEARCH_AUDIT_2026-12-31.md` and `data/EXTENDED_CORPUS_CANDIDATES.csv`. New objects are provisional candidates, not silently added to the core corpus.
