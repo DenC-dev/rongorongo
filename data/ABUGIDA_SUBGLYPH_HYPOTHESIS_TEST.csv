@@ -1,0 +1,4 @@
+zone,r_left_ctx,p_left,r_right_ctx,p_right,asym_L_minus_R
+Head (Top 1/3),-0.0115,0.6547,-0.013,0.6527,0.0015
+Arms/Torso (Mid 1/3),0.0106,0.3293,-0.0021,0.501,0.0127
+Legs/Tail (Bot 1/3),-0.0059,0.6008,0.0346,0.0459,-0.0405
