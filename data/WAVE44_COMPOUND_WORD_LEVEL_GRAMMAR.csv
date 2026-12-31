@@ -1,0 +1,4 @@
+corpus,N_tokens,V_types,hapax_pct_vocab,ttr_1000,H1,H2_fwd,H2_bwd,H2_diff,zipf_slope_top50
+RR_Horley_CompoundBlocks,8658,1542,59.0,0.374,8.4656,3.7921,3.8044,-0.0124,-0.581
+RR_Horley_AtomicSigns,13395,126,0.8,0.096,5.9528,4.9180,4.9157,+0.0023,-0.728
+OldRN_Kaikai_Words,2502,570,33.5,0.373,7.6940,2.7600,2.0152,+0.7448,-0.849

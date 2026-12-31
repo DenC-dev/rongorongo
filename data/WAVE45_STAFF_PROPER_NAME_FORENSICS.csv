@@ -1,0 +1,7 @@
+metric,value,comparison,verdict
+Staff_I_total_076_entries,512,Thomson_Ariki_Kings=55 (~10x fewer than Staff I),ROSTER_LARGER_THAN_KING_LIST
+Staff_I_mean_entry_groups,2.27,Thomson_mean_words=2.27,SIMILAR_PHRASE_LENGTH
+Staff_I_title_marked_entries,41 (8.0%),Thomson_titled=40.0%,TITLE_SUBSET_ONLY
+Staff_I_unique_entries_pct,90.4%,100% unique in king list,HIGHLY_UNIQUE_INDIVIDUAL_ENTRIES
+Staff_I_exact_end_to_start_chain,4/511 (0.78%),Expected ~100% in strict A-son-of-B genealogy,FALSIFIES_PATRONYMIC_CHAIN
+Staff_I_adjacent_entry_overlap_z,49 vs 38.6 (z=+1.96),Null = 0.0,INDEPENDENT_ENTRIES
