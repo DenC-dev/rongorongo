@@ -27,13 +27,14 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `docs/LITERATURE_REVIEW.md` — expanded literature review, historical sources, language resources, corpora, and computational projects.
 - `docs/RESEARCH_ACQUISITION_REGISTER.md` — access, download, licensing, and acquisition tracker.
 - `analysis/KOROVINA_REPLICATION.md` — protocol for independently testing a recent syllabic-hypothesis benchmark.
+- `analysis/SANTIAGO_STAFF_REPLICATION.md` — execution notes and methodological audit of the supplied Santiago Staff analysis.
 - `data/README.md` — corpus policy, provenance, and data layout.
 - `data/schema/occurrence.schema.json` — proposed record format for inscription occurrences.
 - `analysis/README.md` — planned reproducible analyses.
 
 ## Current status
 
-The repository now has a research framework, provenance-aware occurrence schema, bibliography, and prior-work audit. No primary corpus has yet been ingested and no new sign values, translations, or decipherment claims are being asserted. The first empirical priority is to reconcile incompatible corpus totals and then independently reproduce the 2026 computational benchmark.
+The repository has a research framework, provenance-aware occurrence schema, bibliography, and prior-work audit. Two external research files have now been acquired and checked locally: the Santiago Staff replication archive and Ferrara et al. (2024). Selected Santiago Staff analyses have been rerun from the authors' supplied code; see `analysis/SANTIAGO_STAFF_REPLICATION.md`. The source archive and article PDF are not committed. No new sign values, translations, or decipherment claims are asserted. The next priorities are a faithful Korovina benchmark replication and reconciliation of inscription corpora.
 
 ## How to contribute
 
