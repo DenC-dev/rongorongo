@@ -50,3 +50,13 @@ The script targets the de Souza 2024 Zenodo archive, Ferrara et al. 2024 full te
 4. Preserve the source filename and original page numbering.
 5. Record whether the file is complete, a preprint, a publisher version, a scan, or only an abstract.
 6. Keep a separate log of unsuccessful access attempts and requests to authors/libraries.
+
+
+## Acquisition update: user-supplied files (2026-12-31)
+
+Two source files were received and checked locally.
+
+- **de Souza 2024 Santiago Staff archive**: `santiago-staff-master.zip`, 3,608,838 bytes. MD5 `3850170ed83327c9d2054670158e9d12`, matching the Zenodo record. SHA-256 `db0ff921861c16491ae2c4a153052c1f7fc63e47abc923028154c5cdc8552680`. ZIP integrity test passed; 31 entries. The archive contains the authors' notebook, source modules, stanza transcriptions, a glyph encoding table, figures, and name lists. The archive is held locally for analysis; it has not been committed to this repository.
+- **Ferrara et al. 2024 article**: `content.pdf`, 1,513,294 bytes, 10 pages. SHA-256 `a2d703f8dd15695c650d2e394123516ccd1485875b2fa86aef7c24387f8d55bf`. The ETH cover sheet identifies the article as CC BY 4.0. The received PDF contains the article, not the supplementary information files. The PDF has not been committed to this repository.
+
+A first execution of the Santiago Staff authors' published notebook workflow is documented in `analysis/SANTIAGO_STAFF_REPLICATION.md`. This is a reproduction of selected computations in the supplied code archive, not yet an independent replication of the separate 2025 de Souza paper.
