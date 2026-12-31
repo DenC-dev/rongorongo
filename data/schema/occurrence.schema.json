@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DenC-dev/rongorongo/blob/main/data/schema/occurrence.schema.json",
+  "title": "Rongorongo sign occurrence",
+  "description": "A provenance-aware record for one sign-like occurrence in a source transcription. This schema does not assert a decipherment or a definitive grapheme inventory.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "object_id",
+    "source_id",
+    "raw_token",
+    "location",
+    "observation_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "description": "Stable unique identifier for this occurrence record."
+    },
+    "object_id": {
+      "type": "string",
+      "description": "Canonical project identifier for the physical object; see objects.csv."
+    },
+    "object_name_source": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Object name as used by the source."
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Identifier for the exact edition or transcription layer; see sources.csv."
+    },
+    "source_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "side": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source-specific side/face identifier; do not normalize without a mapping."
+    },
+    "line": {
+      "type": [
+        "string",
+        "integer",
+        "null"
+      ],
+      "description": "Source-specific line identifier."
+    },
+    "sequence_index": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Zero-based occurrence order within the source-defined sequence."
+    },
+    "raw_token": {
+      "type": "string",
+      "description": "Exact token as represented in the source transcription."
+    },
+    "source_sign_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source catalogue/sign number, if supplied."
+    },
+    "normalized_grapheme_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Project grapheme hypothesis; may remain null."
+    },
+    "alternative_grapheme_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "segmentation_status": {
+      "type": "string",
+      "enum": [
+        "unreviewed",
+        "single_sign",
+        "compound",
+        "ligature",
+        "ambiguous",
+        "editorial_reconstruction",
+        "unknown"
+      ]
+    },
+    "observation_status": {
+      "type": "string",
+      "enum": [
+        "clear",
+        "uncertain",
+        "damaged",
+        "illegible",
+        "editorial",
+        "not_applicable"
+      ]
+    },
+    "visual_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "image_reference": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Stable URL, repository identifier, or local permitted asset reference."
+    },
+    "image_region": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "annotation_author": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "annotation_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "visual_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "grapheme_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "phonetic_proposal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phonetic_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "semantic_or_functional_proposal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "semantic_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
