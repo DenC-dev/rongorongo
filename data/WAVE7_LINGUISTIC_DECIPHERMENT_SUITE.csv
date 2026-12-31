@@ -1,0 +1,104 @@
+section,item,val1,val2,val3,val4,notes
+PHONETIC_COMPLEMENT,Initial syl -> Fused Prefix,0.1239,0.1325,-0.11,0.491,n_pos=9
+PHONETIC_COMPLEMENT,Initial syl -> Adj Left,0.2961,0.3439,-0.49,0.6567,n_pos=9
+PHONETIC_COMPLEMENT,Final syl -> Fused Suffix,0.403,0.2058,1.66,0.0619,n_pos=2
+PHONETIC_COMPLEMENT,Final syl -> Adj Right,0.282,0.3526,-0.5,0.6906,n_pos=2
+PHONETIC_COMPLEMENT,Any shared syl -> Fused Suffix,0.2553,0.1981,1.11,0.1477,n_pos=19
+PHONETIC_COMPLEMENT,Any shared syl -> Fused Prefix,0.1403,0.1293,0.24,0.3892,n_pos=19
+FUNCTION_WORD_BRANCHING,064,128,2.597,5.754,3.157,alone=7.8%; pre=7.0%; suf=78.1%; AA=0.0%
+FUNCTION_WORD_BRANCHING,071,118,4.358,5.218,0.86,alone=43.2%; pre=27.1%; suf=28.0%; AA=1.7%
+FUNCTION_WORD_BRANCHING,010,293,5.081,5.835,0.754,alone=0.7%; pre=27.3%; suf=65.2%; AA=1.0%
+FUNCTION_WORD_BRANCHING,052,98,4.717,5.427,0.71,alone=5.1%; pre=5.1%; suf=85.7%; AA=0.0%
+FUNCTION_WORD_BRANCHING,074,134,5.432,6.133,0.701,alone=17.2%; pre=6.0%; suf=73.1%; AA=0.7%
+FUNCTION_WORD_BRANCHING,003,433,5.855,6.474,0.619,alone=8.3%; pre=10.2%; suf=79.4%; AA=3.5%
+FUNCTION_WORD_BRANCHING,070,142,5.388,5.914,0.525,alone=71.1%; pre=7.7%; suf=19.7%; AA=1.4%
+FUNCTION_WORD_BRANCHING,061,86,4.853,5.365,0.511,alone=3.5%; pre=25.6%; suf=64.0%; AA=2.3%
+FUNCTION_WORD_BRANCHING,011,109,4.806,5.289,0.483,alone=56.0%; pre=27.5%; suf=16.5%; AA=0.9%
+FUNCTION_WORD_BRANCHING,005,251,5.808,6.204,0.396,alone=57.0%; pre=19.1%; suf=22.3%; AA=2.8%
+FUNCTION_WORD_BRANCHING,006,333,5.538,5.907,0.369,alone=25.2%; pre=24.9%; suf=42.6%; AA=1.8%
+FUNCTION_WORD_BRANCHING,600,344,5.953,6.276,0.323,alone=65.7%; pre=22.1%; suf=11.0%; AA=4.4%
+FUNCTION_WORD_BRANCHING,069,95,5.289,5.592,0.303,alone=29.5%; pre=26.3%; suf=42.1%; AA=1.1%
+FUNCTION_WORD_BRANCHING,022,304,5.91,6.207,0.296,alone=63.5%; pre=23.4%; suf=10.5%; AA=6.9%
+FUNCTION_WORD_BRANCHING,670,112,5.139,5.426,0.287,alone=78.6%; pre=12.5%; suf=8.0%; AA=0.9%
+FUNCTION_WORD_BRANCHING,095,91,4.956,5.172,0.216,alone=48.4%; pre=17.6%; suf=20.9%; AA=6.6%
+FUNCTION_WORD_BRANCHING,063,99,5.283,5.468,0.185,alone=40.4%; pre=9.1%; suf=48.5%; AA=2.0%
+FUNCTION_WORD_BRANCHING,007,170,5.525,5.659,0.134,alone=70.0%; pre=10.0%; suf=18.2%; AA=0.6%
+FUNCTION_WORD_BRANCHING,200,314,5.947,6.073,0.126,alone=36.3%; pre=49.4%; suf=7.0%; AA=8.9%
+FUNCTION_WORD_BRANCHING,001,770,6.209,6.331,0.122,alone=44.2%; pre=25.3%; suf=20.0%; AA=3.8%
+FUNCTION_WORD_BRANCHING,053,85,5.308,5.422,0.114,alone=74.1%; pre=5.9%; suf=20.0%; AA=0.0%
+FUNCTION_WORD_BRANCHING,062,100,4.645,4.759,0.114,alone=3.0%; pre=42.0%; suf=47.0%; AA=1.0%
+FUNCTION_WORD_BRANCHING,400,82,5.467,5.575,0.109,alone=59.8%; pre=31.7%; suf=7.3%; AA=3.7%
+FUNCTION_WORD_BRANCHING,076,679,6.452,6.553,0.101,alone=11.2%; pre=2.7%; suf=84.5%; AA=2.7%
+FUNCTION_WORD_BRANCHING,021,91,5.408,5.397,-0.011,alone=61.5%; pre=30.8%; suf=5.5%; AA=3.3%
+FUNCTION_WORD_BRANCHING,522,86,5.278,5.266,-0.012,alone=87.2%; pre=8.1%; suf=3.5%; AA=1.2%
+FUNCTION_WORD_BRANCHING,300,114,5.586,5.571,-0.014,alone=29.8%; pre=64.0%; suf=2.6%; AA=5.3%
+FUNCTION_WORD_BRANCHING,060,86,5.2,5.137,-0.063,alone=65.1%; pre=23.3%; suf=8.1%; AA=1.2%
+FUNCTION_WORD_BRANCHING,050,144,5.552,5.464,-0.088,alone=59.7%; pre=20.8%; suf=18.1%; AA=5.6%
+FUNCTION_WORD_BRANCHING,009,194,5.544,5.442,-0.102,alone=26.8%; pre=12.9%; suf=38.7%; AA=1.0%
+FUNCTION_WORD_BRANCHING,280,124,5.386,5.282,-0.104,alone=86.3%; pre=9.7%; suf=4.0%; AA=1.6%
+FUNCTION_WORD_BRANCHING,700,288,5.962,5.827,-0.135,alone=64.9%; pre=20.5%; suf=10.1%; AA=6.2%
+FUNCTION_WORD_BRANCHING,381,87,5.553,5.411,-0.143,alone=82.8%; pre=16.1%; suf=1.1%; AA=4.6%
+FUNCTION_WORD_BRANCHING,048,118,5.838,5.634,-0.203,alone=53.4%; pre=20.3%; suf=19.5%; AA=4.2%
+FUNCTION_WORD_BRANCHING,067,83,4.773,4.548,-0.225,alone=49.4%; pre=41.0%; suf=7.2%; AA=4.8%
+FUNCTION_WORD_BRANCHING,008,146,5.871,5.633,-0.239,alone=52.1%; pre=14.4%; suf=32.9%; AA=1.4%
+FUNCTION_WORD_BRANCHING,002,443,6.388,6.139,-0.25,alone=75.6%; pre=17.4%; suf=6.3%; AA=7.0%
+FUNCTION_WORD_BRANCHING,027,88,5.415,5.111,-0.304,alone=55.7%; pre=31.8%; suf=5.7%; AA=1.1%
+FUNCTION_WORD_BRANCHING,040,152,5.251,4.917,-0.335,alone=77.0%; pre=14.5%; suf=8.6%; AA=17.8%
+FUNCTION_WORD_BRANCHING,999,97,5.629,5.212,-0.417,alone=99.0%; pre=1.0%; suf=0.0%; AA=0.0%
+FUNCTION_WORD_BRANCHING,065,106,5.525,4.875,-0.651,alone=34.0%; pre=33.0%; suf=13.2%; AA=1.9%
+FUNCTION_WORD_BRANCHING,430,164,5.418,4.684,-0.734,alone=53.0%; pre=31.1%; suf=15.9%; AA=3.7%
+FUNCTION_WORD_BRANCHING,020,143,5.595,4.846,-0.749,alone=49.0%; pre=35.0%; suf=14.7%; AA=7.0%
+FUNCTION_WORD_BRANCHING,004,419,6.389,5.603,-0.785,alone=44.4%; pre=40.1%; suf=11.7%; AA=4.5%
+FUNCTION_WORD_BRANCHING,090,170,5.684,4.033,-1.65,alone=45.3%; pre=42.4%; suf=8.8%; AA=7.1%
+FUNCTION_WORD_BRANCHING,073,94,5.791,3.426,-2.365,alone=28.7%; pre=62.8%; suf=7.4%; AA=3.2%
+FUNCTION_WORD_BRANCHING,380,156,5.663,2.391,-3.273,alone=3.8%; pre=85.3%; suf=10.9%; AA=0.6%
+CEIPP_ABAB_GRAPH,004-064,5,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,002-010,5,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,001-006,4,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,004-002,4,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,430-076,4,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,067-010,4,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,004-003,4,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,001-058,3,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,006-001,3,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,040-300,3,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,063-061,3,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,670-002,3,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,220-009,3,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,009-061,3,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,021-010,3,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,001-074,2,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,061-063,2,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,300-044,2,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,044-300,2,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,079-010,2,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,001-280,2,1,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,006-124,2,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,009-244,2,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,734-003,2,0,,,ceipp_reduplication
+CEIPP_ABAB_GRAPH,755-381,2,1,,,ceipp_reduplication
+ROUSSEL_ABAB_GRAPH,rake-rake,72,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,riva-riva,61,1,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,iho-iho,51,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,reo-reo,39,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,huri-huri,30,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,niva-niva,25,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,tigi-tigi,23,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,paka-paka,20,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,viri-viri,20,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,agu-agu,19,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,veri-veri,18,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,rito-rito,18,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,koa-koa,17,1,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,eka-eka,16,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,hano-hano,15,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,taro-taro,15,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,tea-tea,14,1,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,taka-taka,14,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,hore-hore,14,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,vara-vara,13,1,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,riki-riki,13,1,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,puo-puo,12,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,toke-toke,12,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,kava-kava,11,0,,,roussel_1908_rapanui
+ROUSSEL_ABAB_GRAPH,ako-ako,11,1,,,roussel_1908_rapanui
