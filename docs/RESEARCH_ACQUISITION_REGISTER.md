@@ -33,6 +33,15 @@ This register distinguishes sources that are immediately accessible from sources
 | Rongopy | Code and data | Public; GPL-3.0 repository | Alternative encoding and ML baseline | Clone and audit code/data; preserve license obligations |
 | Santiago Staff analysis | Code and data | Public GitHub and Zenodo | Focused statistical replication | Download release and reproduce notebook |
 
+## Acquisition update (2026-12-31)
+
+Added a reproducible local acquisition script, source manifest, and handling guide:
+- `scripts/acquire_sources.py`
+- `data/ACQUISITION_MANIFEST.csv`
+- `docs/DOWNLOAD_AND_ACQUIRE.md`
+
+The script targets the de Souza 2024 Zenodo archive, Ferrara et al. 2024 full text, Horley 2009 hosted PDF, and Routledge's public-domain text. Landing-page resources are flagged for manual acquisition. No download is claimed until a local acquisition log records its checksum.
+
 ## Downloading and archival rules
 
 1. Save papers and public-domain historical works as research materials only where their terms permit.
