@@ -1,0 +1,13 @@
+test_group,name,n_items,metric_1_label,metric_1,metric_2_label,metric_2,metric_3_label,metric_3,verdict
+40A_layer_transitions,trans_G_to_G,5478,expected,5620.6,lift,0.9746,chi2_total,35.24,ALTERNATING
+40A_layer_transitions,trans_G_to_P,3119,expected,2981.8,lift,1.0460,chi2_total,35.24,ALTERNATING
+40A_layer_transitions,trans_P_to_G,3147,expected,2981.8,lift,1.0554,chi2_total,35.24,ALTERNATING
+40A_layer_transitions,trans_P_to_P,1422,expected,1581.9,lift,0.8989,chi2_total,35.24,ALTERNATING
+40B_pure_runs_entropy,Pure_Geo_Runs_L3,4634,H2_fwd,4.3015,H2_bwd,4.2703,H2_diff,+0.0312,ASYMMETRIC
+40B_pure_runs_entropy,Pure_Pic_Runs_L3_no200,556,H2_fwd,2.8742,H2_bwd,2.9610,H2_diff,-0.0868,ASYMMETRIC
+40B_pure_geo_sa,SA_Top15_PureGeoRuns_vs_Kaikai,1771,fwd_test_mean,-3.1825,bwd_test_mean,-3.2187,test_fwd_minus_bwd,+0.0362,NULL_SYMMETRIC
+40C_phonetic_complement_lock,Adj_Left_Geo_vs_InitSyl,22,same_syl_cos,0.4893,diff_syl_cos,0.4586,perm_p_1000x,0.3776,NULL
+40C_phonetic_complement_lock,Adj_Right_Geo_vs_FinalSyl,22,same_syl_cos,0.3743,diff_syl_cos,0.4260,perm_p_1000x,0.8062,NULL
+40C_phonetic_complement_lock,Fused_Left_Geo_vs_InitSyl,17,same_syl_cos,0.2714,diff_syl_cos,0.2060,perm_p_1000x,0.2008,NULL
+40C_phonetic_complement_lock,Fused_Right_Geo_vs_FinalSyl,19,same_syl_cos,0.2872,diff_syl_cos,0.2405,perm_p_1000x,0.3107,NULL
+40D_combinatorial_layers,Geo_vs_Pic_Combinatorial_Profile,91,geo_fusion_pct,52.63,pic_fusion_pct,56.43,geo_vs_pic_nbrH,4.50_vs_4.49,MIXED
