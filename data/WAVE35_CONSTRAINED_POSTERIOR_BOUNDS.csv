@@ -1,0 +1,9 @@
+sign,structural_role,constrained_domain,posterior_equiv_set_size,residual_bits
+200,Animate Standing Human Head (n=574),Human/Agent Noun,372,8.54
+070,Animate/Topic Particle (n=142),1-syl Grammatical Particle,36,5.17
+076,Animate/Catalog Boundary Suffix (n=679),1-syl Suffix / Delimiter,36,5.17
+010,Inanimate Bound Suffix (n=296),1-syl Suffix / Determiner,36,5.17
+004,Clause Opener Free Root (n=361),1-syl Opener / Particle,36,5.17
+022,Post-015 Rigid Object/Concept (n=304),2-syl Core Noun/Verb,603,9.24
+090,Staff Catalog Closing Tail (n=237),Human/Title Noun,372,8.54
+430,Staff Bird-Series Closing Tail (n=225),Bird/Fish/Ritual Noun,82,6.36
