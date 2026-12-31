@@ -31,7 +31,7 @@ This is a working bibliography, not a claim that every item has been exhaustivel
 
 ## Digital corpora and primary-data resources
 
-- **CEIPP / Rongorongo Corpus.** [CEIPP corpus portal](https://kohaumotu.org/) — locate the current corpus landing page, version information, object coverage, and transliteration conventions before ingestion. The exact URL and current availability should be rechecked during corpus audit.
+- **CEIPP / Rongorongo Corpus.** [Digitized corpus](https://kohaumotu.org/rongorongo_org/corpus/digit.html), [object catalogue](https://kohaumotu.org/rongorongo_org/corpus/1.html), and [corpus viewer](https://www.kohaumotu.org/Rongorongo_new/views/index.php). The digitized-corpus documentation describes a fixed-width record format with object, side, line, sign number, extended Barthel transliteration, identification status, and sign-connection markers. The viewer exposes Barthel, Fischer, and comparison views, plus glyph and sequence search. The site appears to be a legacy resource; preserve access dates and local checksums and do not assume its files are licensed for redistribution.
 - **INSCRIBE 3D viewer.** [INSCRIBE project](https://site.unibo.it/inscribe/en) — project outputs include 3D models associated with the radiocarbon study. Confirm object coverage and reuse conditions for each model.
 - **Rapa Nui language documentation.** Use authoritative grammars, dictionaries, and historical language sources when testing linguistic hypotheses. Record dialect, date, genre, and orthographic conventions; modern Rapa Nui should not be treated as an unproblematic proxy for every historical stage.
 
