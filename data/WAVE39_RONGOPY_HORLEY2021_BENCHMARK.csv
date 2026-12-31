@@ -1,0 +1,33 @@
+test_group,name,n_items,metric_1_label,metric_1,metric_2_label,metric_2,metric_3_label,metric_3,metric_4_label,metric_4,metric_5_label,metric_5,verdict
+39A_encoding_audit,CEIPP_13,11537,vocab,567,H1,7.2066,H2_fwd,4.6959,MI_bigram,2.5107,zipf_cos_vs_kaikai,0.9968,H2_diff=-0.0079; redup=0.0342
+39A_encoding_audit,rongopy_clean,11666,vocab,568,H1,7.2004,H2_fwd,4.7212,MI_bigram,2.4792,zipf_cos_vs_kaikai,0.9970,H2_diff=-0.0077; redup=0.0342
+39A_encoding_audit,rongopy_simple,14572,vocab,240,H1,5.3692,H2_fwd,4.4836,MI_bigram,0.8856,zipf_cos_vs_kaikai,0.9745,H2_diff=+0.0009; redup=0.0470
+39A_encoding_audit,Horley_2021,13395,vocab,126,H1,5.9528,H2_fwd,4.9180,MI_bigram,1.0348,zipf_cos_vs_kaikai,0.9862,H2_diff=+0.0023; redup=0.0441
+39A_encoding_audit,Horley_2021_no200,12435,vocab,125,H1,6.0115,H2_fwd,4.9741,MI_bigram,1.0374,zipf_cos_vs_kaikai,0.9800,H2_diff=-0.0005; redup=0.0546
+39C_parallel_starters,starter_4,146,count,9,starter_pct,6.16,baseline_pct,3.99,lift,1.55,corpus_count,63,MODERATE
+39C_parallel_starters,starter_600,146,count,8,starter_pct,5.48,baseline_pct,3.92,lift,1.40,corpus_count,62,MODERATE
+39C_parallel_starters,starter_6,146,count,7,starter_pct,4.79,baseline_pct,5.63,lift,0.85,corpus_count,89,MODERATE
+39C_parallel_starters,starter_10,146,count,7,starter_pct,4.79,baseline_pct,4.49,lift,1.07,corpus_count,71,MODERATE
+39C_parallel_starters,starter_290,146,count,6,starter_pct,4.11,baseline_pct,0.76,lift,5.41,corpus_count,12,ENRICHED_STARTER
+39C_parallel_starters,starter_7,146,count,6,starter_pct,4.11,baseline_pct,1.52,lift,2.71,corpus_count,24,ENRICHED_STARTER
+39C_parallel_starters,starter_1,146,count,6,starter_pct,4.11,baseline_pct,4.87,lift,0.84,corpus_count,77,MODERATE
+39C_parallel_starters,starter_22f,146,count,5,starter_pct,3.42,baseline_pct,1.33,lift,2.58,corpus_count,21,ENRICHED_STARTER
+39C_parallel_enders,ender_1,146,count,9,ender_pct,6.16,baseline_pct,4.87,lift,1.26,corpus_count,77,MODERATE
+39C_parallel_enders,ender_4,146,count,6,ender_pct,4.11,baseline_pct,3.99,lift,1.03,corpus_count,63,MODERATE
+39C_parallel_enders,ender_6,146,count,6,ender_pct,4.11,baseline_pct,5.63,lift,0.73,corpus_count,89,MODERATE
+39C_parallel_enders,ender_10,146,count,6,ender_pct,4.11,baseline_pct,4.49,lift,0.91,corpus_count,71,MODERATE
+39C_parallel_enders,ender_711,146,count,6,ender_pct,4.11,baseline_pct,0.57,lift,7.21,corpus_count,9,ENRICHED_ENDER
+39C_parallel_enders,ender_7,146,count,5,ender_pct,3.42,baseline_pct,1.52,lift,2.25,corpus_count,24,ENRICHED_ENDER
+39C_parallel_enders,ender_69,146,count,5,ender_pct,3.42,baseline_pct,1.65,lift,2.08,corpus_count,26,ENRICHED_ENDER
+39C_parallel_enders,ender_600,146,count,4,ender_pct,2.74,baseline_pct,3.92,lift,0.70,corpus_count,62,MODERATE
+39D_phonetic_stress_kaikai,Horley_2021__Davletshin_2012_2022,467,fwd_ll,-3.5506,bwd_ll,-3.6458,fwd_minus_bwd,+0.0952,perm_mean,-3.9107,perm_p,0.1377,NULL
+39D_phonetic_stress_kaikai,Horley_2021__Korovina_2026_Core,1045,fwd_ll,-3.2538,bwd_ll,-3.3266,fwd_minus_bwd,+0.0728,perm_mean,-3.9678,perm_p,0.0240,BORDERLINE
+39D_phonetic_stress_kaikai,Horley_2021__Korovina_2026_Alt,1045,fwd_ll,-3.3760,bwd_ll,-3.9801,fwd_minus_bwd,+0.6041,perm_mean,-3.9840,perm_p,0.0619,NULL
+39D_phonetic_stress_kaikai,Horley_2021__Horley_Pozdniakov_Core,861,fwd_ll,-3.1439,bwd_ll,-3.2323,fwd_minus_bwd,+0.0884,perm_mean,-3.9655,perm_p,0.0040,PASS
+39D_phonetic_stress_kaikai,Horley_2021__deSouza_2023_ParallelStarEnd,755,fwd_ll,-3.5307,bwd_ll,-3.6165,fwd_minus_bwd,+0.0858,perm_mean,-3.9318,perm_p,0.1198,NULL
+39D_phonetic_stress_kaikai,rongopy_simple__Davletshin_2012_2022,697,fwd_ll,-3.4265,bwd_ll,-3.3542,fwd_minus_bwd,-0.0723,perm_mean,-3.8964,perm_p,0.1317,FAILS_BWD
+39D_phonetic_stress_kaikai,rongopy_simple__Korovina_2026_Core,1916,fwd_ll,-3.2418,bwd_ll,-3.1000,fwd_minus_bwd,-0.1418,perm_mean,-3.9483,perm_p,0.0240,FAILS_BWD
+39D_phonetic_stress_kaikai,rongopy_simple__Korovina_2026_Alt,1916,fwd_ll,-3.3365,bwd_ll,-3.9597,fwd_minus_bwd,+0.6232,perm_mean,-3.9478,perm_p,0.0579,NULL
+39D_phonetic_stress_kaikai,rongopy_simple__Horley_Pozdniakov_Core,1482,fwd_ll,-3.0936,bwd_ll,-3.1632,fwd_minus_bwd,+0.0696,perm_mean,-3.9515,perm_p,0.0160,BORDERLINE
+39D_phonetic_stress_kaikai,rongopy_simple__deSouza_2023_ParallelStarEnd,552,fwd_ll,-3.5331,bwd_ll,-3.5422,fwd_minus_bwd,+0.0091,perm_mean,-3.9148,perm_p,0.1517,NULL
+39E_sa_top20_horley2021,SA_Top20_Horley2021_no200_vs_Kaikai,4130,fwd_train_mean,-3.4268,bwd_train_mean,-3.4153,fwd_test_mean,-3.4114,bwd_test_mean,-3.3890,test_fwd_minus_bwd,-0.0225,NULL_SYMMETRIC_NO_PHONETIC_LOCK
