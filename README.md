@@ -23,13 +23,15 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `docs/METHODS.md` — transcription, segmentation, and computational methodology.
 - `docs/ANNOTATION_GUIDE.md` — rules for recording signs and uncertainty.
 - `docs/BIBLIOGRAPHY.md` — primary literature and digital resources.
+- `docs/PRIOR_WORK_AUDIT.md` — audit of existing computational work and research gaps.
+- `analysis/KOROVINA_REPLICATION.md` — protocol for independently testing a recent syllabic-hypothesis benchmark.
 - `data/README.md` — corpus policy, provenance, and data layout.
 - `data/schema/occurrence.schema.json` — proposed record format for inscription occurrences.
 - `analysis/README.md` — planned reproducible analyses.
 
 ## Current status
 
-The repository is at its initial research-framework stage. No new sign values, translations, or decipherment claims are being asserted. Corpus ingestion and source-by-source verification are the next priorities.
+The repository now has a research framework, provenance-aware occurrence schema, bibliography, and prior-work audit. No primary corpus has yet been ingested and no new sign values, translations, or decipherment claims are being asserted. The first empirical priority is to reconcile incompatible corpus totals and then independently reproduce the 2026 computational benchmark.
 
 ## How to contribute
 
