@@ -10,7 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "research_materials" / "downloads"
 LOG = ROOT / "research_materials" / "acquisition_log.json"
 SOURCES = [
- {"id":"de_souza_2024_santiago_staff_data","filename":"santiago-staff-master.zip","url":"https://zenodo.org/records/14251061/files/santiago-staff-master.zip?download=1","type":"archive","rights":"Verify archive-level license and embedded input rights."},
+ {"id":"de_souza_2024_santiago_staff_data","filename":"santiago-staff-master.zip","url":"https://zenodo.org/api/records/14251061/files/santiago-staff-master.zip/content","type":"archive","rights":"Verify archive-level license and embedded input rights."},
+ {"id":"korovina_2026_full_proceedings","filename":"lt4hala_2026_proceedings.pdf","url":"https://lirias.kuleuven.be/retrieve/876a9a58-0370-4ee8-9f4e-12a775dbab70","type":"direct","rights":"Proceedings state CC BY-NC 4.0; cite and comply with non-commercial terms."},
  {"id":"ferrara_2024_open_access","filename":"ferrara_etal_2024_pmc.xml","url":"https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC10837134/unicode","type":"direct","rights":"Verify article-specific Creative Commons license and attribution."},
  {"id":"horley_2009","filename":"horley_2009.pdf","url":"https://kohaumotu.org/Rongorongo/Papers/Horley_2009.pdf","type":"direct","rights":"Publicly hosted; no redistribution license verified. Local research copy only."},
  {"id":"routledge_1919","filename":"routledge_1919_mystery_of_easter_island.txt","url":"https://www.gutenberg.org/cache/epub/69807/pg69807.txt","type":"direct","rights":"Project Gutenberg public-domain text; preserve edition metadata."},
