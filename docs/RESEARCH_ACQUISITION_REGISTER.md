@@ -75,3 +75,15 @@ New source leads and audit targets:
 - INSCRIBE individual object pages, including newly digitized Vienna tablets. Licensing must be checked per object page; general viewer terms are restrictive, while individual Vienna pages list CC BY-NC-SA 4.0.
 
 See `docs/EXPANDED_RESEARCH_AUDIT_2026-12-31.md` and `data/EXTENDED_CORPUS_CANDIDATES.csv`. New objects are provisional candidates, not silently added to the core corpus.
+
+
+## Acquisition status audit (2026-12-31)
+
+A detailed per-source status audit is maintained in [ACQUISITION_STATUS_2026-12-31.md](ACQUISITION_STATUS_2026-12-31.md). It distinguishes:
+- full texts read through the browser from files actually downloaded to disk;
+- open-access endpoints from verified local copies;
+- bibliographic leads from confirmed full-text access;
+- online museum metadata from acquired object images;
+- sources requiring library access, author requests, or archival appointments.
+
+During the latest pass, direct file downloads of Horley 2009, Lastilla et al. 2021, and Korovina 2026 failed because the working container could not resolve external hosts. The Korovina 2026 seven-page PDF was fully readable in the browser; the Lastilla repository exposes an open-access PDF; Horley's PDF endpoint is publicly indexed. These are not recorded as local downloads. Existing user-provided Santiago Staff and Ferrara files remain the only locally verified research acquisitions recorded above.
