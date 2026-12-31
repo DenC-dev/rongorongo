@@ -1,0 +1,6 @@
+tablet,metric,description,observed,pct,null_mean,z_score,p_value
+I,tail_to_head,"Butinov-Knorozov A->B, B->C (Tail[k]==Head[k+1])",9,1.73,7.12,0.75,0.2727
+I,head_to_tail,Reverse Chaining (Head[k]==Tail[k+1]),7,1.35,7.2,-0.07,0.5884
+I,head_to_head,Identical Entry Head Run (Head[k]==Head[k+1]),8,1.54,12.09,-1.28,0.9381
+I,tail_to_tail,Identical Closing Tail Run (Tail[k]==Tail[k+1]),14,2.69,17.16,-0.88,0.8551
+I,content_overlap,Any Non-Boilerplate Sign Overlap (Stanza[k] & [k+1]),67,12.88,60.62,0.96,0.1838
