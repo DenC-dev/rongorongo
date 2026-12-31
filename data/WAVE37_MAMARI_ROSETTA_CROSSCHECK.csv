@@ -1,0 +1,13 @@
+sign,canon_sign,mamari_candidate_word,corpus_freq,tablet_count,fused_with_040_outside_cal,context_note
+040,040,marama / po,152,18,0,"Lunar crescent (30 nights, 100% locked)"
+044,044,hua / hotu,77,16,0,Full moon / fruit / egg (Block 4: Hotu / Omotohi)
+030,030,hiro / tireo,29,10,0,Waxing onset companion (Block 1: 030a)
+074,074,hua / maharu,134,15,1,Block 3 companion (074f.040)
+059,059,atua / maharu,67,15,0,Block 3 companion (059f)
+143,143,maure / rakau,1,1,0,Block 4 companion (143)
+152,152,rakau / omotohi,1,1,0,Block 4 companion (152)
+003,003,rongo / maro,433,19,12,Block 6 companion (003.040 — Metoro: maro!)
+670,670,manu / kura,112,19,0,Repeating block-header bird (670 in 7/8 blocks)
+008,008,ra'a / hetu'u,146,16,0,Repeating block-header star/sun (008.078.711)
+078,078,tangata / rima,42,8,0,Repeating block-header (008.078.711)
+711,711,ika / bound_suf,64,11,0,Repeating block-header fish/suffix (008.078.711)
