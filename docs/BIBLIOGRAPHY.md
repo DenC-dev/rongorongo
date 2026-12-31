@@ -24,6 +24,15 @@ This is a working bibliography, not a claim that every item has been exhaustivel
 - Ferrara, Silvia, Laura Tassoni, Bernd Kromer, Lukas Wacker, Michael Friedrich, Francesca Tonini, Lorenzo Lastilla, Roberta Ravanelli, and Sahra Talamo. 2024. “The Invention of Writing on Rapa Nui (Easter Island). New Radiocarbon Dates on the Rongorongo Script.” *Scientific Reports* 14, 2794. DOI: [10.1038/s41598-024-53063-7](https://doi.org/10.1038/s41598-024-53063-7). Directly dates wood from four objects housed in Rome; one sample produced a mid-fifteenth-century date, while the others were nineteenth-century. The age of wood is not automatically the date of carving. The broader inference about independent invention also depends on whether Rongorongo meets a defensible definition of writing.
 - Melka, Tomi S., and Robert M. Schoch. 2025. “The ‘Topaze Stick Fragment’—A Newly Discovered Rongorongo-Inscribed Artifact Collected during the Rapa Nui (Easter Island) Visit of HMS Topaze in 1868.” *Cryptologia* 49(3): 209–251. DOI: [10.1080/01611194.2024.2340478](https://doi.org/10.1080/01611194.2024.2340478). Reports a fragment associated with the 1868 HMS *Topaze* visit; assess the object documentation and identification directly.
 
+## Major competing decipherment proposals
+
+- Davletshin, Albert. 2012. “Name in the Kohau Rongorongo Script (Easter Island).” *Journal de la Société des Océanistes*. [ResearchGate record](https://www.researchgate.net/publication/272436910_Name_in_the_Kohau_Rongorongo_script_Easter_Island). Verify full journal metadata.
+- Davletshin, Albert. 2017. “Allographs, Graphic Variants and Iconic Formulae in the Kohau Rongorongo Script of Rapa Nui (Easter Island).” *Journal of the Polynesian Society* 126(1): 61–92. DOI: [10.15286/jps.126.1.61-92](https://doi.org/10.15286/jps.126.1.61-92). [Open PDF](https://thepolynesiansociety.org/jps/index.php/JPS/article/download/249/226).
+- Davletshin, Albert. 2022. “The Script of Rapa Nui (Easter Island) Is Logosyllabic, the Language Is East Polynesian: Evidence from Cross-Readings.” *Journal of the Polynesian Society* 131(2): 185–220. DOI: [10.15286/jps.131.2.185-220](https://doi.org/10.15286/jps.131.2.185-220). This is a major positive decipherment proposal that must be evaluated directly.
+- Guy, Jacques B. M. 1990. “The Lunar Calendar of Tablet Mamari.” *Journal de la Société des Océanistes* 91: 135–149. DOI: [10.3406/jso.1990.2882](https://doi.org/10.3406/jso.1990.2882). [Open article](https://www.persee.fr/doc/jso_0300-953x_1990_num_91_2_2882).
+- Pozdniakov, Konstantin. 1996. “Les bases du déchiffrement de l’écriture de l’île de Pâques.” *Journal de la Société des Océanistes*. Verify full metadata.
+- Pozdniakov, Konstantin. 2011. “Tablet Keiti and Calendar-like Structures in Rapanui Script.” *Journal de la Société des Océanistes*. Verify full metadata.
+
 ## Critical discussion of the writing-system claim
 
 - Sproat, Richard. 2010. *The Sound of Writing*. Cambridge: Cambridge University Press. Relevant to the criteria for identifying writing systems and the danger of assuming linguistic encoding from patterned signs.
