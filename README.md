@@ -24,6 +24,8 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `docs/ANNOTATION_GUIDE.md` — rules for recording signs and uncertainty.
 - `docs/BIBLIOGRAPHY.md` — primary literature and digital resources.
 - `docs/PRIOR_WORK_AUDIT.md` — audit of existing computational work and research gaps.
+- `docs/LITERATURE_REVIEW.md` — expanded literature review, historical sources, language resources, corpora, and computational projects.
+- `docs/RESEARCH_ACQUISITION_REGISTER.md` — access, download, licensing, and acquisition tracker.
 - `analysis/KOROVINA_REPLICATION.md` — protocol for independently testing a recent syllabic-hypothesis benchmark.
 - `data/README.md` — corpus policy, provenance, and data layout.
 - `data/schema/occurrence.schema.json` — proposed record format for inscription occurrences.
