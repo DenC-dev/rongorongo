@@ -32,6 +32,7 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `data/EXTENDED_CORPUS_CANDIDATES.csv` — provisional register of disputed/extended-corpus objects, kept separate from the core corpus.
 - `analysis/DIENER_2026_REPLICATION_PLAN.md` — detailed methods, data provenance, reported results, and independent replication tests for the September 2026 null-tested structural audit.
 - `docs/RESEARCH_ACQUISITION_REGISTER.md` — access, download, licensing, and acquisition tracker.
+- `docs/ACQUISITION_STATUS_2026-12-31.md` — per-source acquisition results, failed download attempts, access restrictions, and next steps.
 - `analysis/KOROVINA_REPLICATION.md` — protocol for independently testing a recent syllabic-hypothesis benchmark.
 - `analysis/SANTIAGO_STAFF_REPLICATION.md` — execution notes and methodological audit of the supplied Santiago Staff analysis.
 - `data/README.md` — corpus policy, provenance, and data layout.
