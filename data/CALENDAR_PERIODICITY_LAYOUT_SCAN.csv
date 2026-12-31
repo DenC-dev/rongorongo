@@ -1,0 +1,43 @@
+section,tablet,metric_or_sign,n_or_freq,val1,val2,z_score,p_value,notes
+AUTOCORR_SCAN,A,peak_k=3,1694,6.1,25.47,12.95,,lunar_k=33(z=5.99); k=3(z=12.95); k=4(z=11.93); k=5(z=7.62); k=6(z=6.45); k=7(z=8.69); k=8(z=6.82)
+AUTOCORR_SCAN,B,peak_k=9,1306,0.08,21.35,11.01,,lunar_k=27(z=3.95); k=3(z=9.85); k=4(z=10.9); k=5(z=10.23); k=6(z=9.01); k=7(z=5.06); k=8(z=4.03)
+AUTOCORR_SCAN,C,peak_k=12,1004,11.31,25.72,14.65,,lunar_k=27(z=8.65); k=3(z=10.15); k=4(z=9.89); k=5(z=6.96); k=6(z=6.74); k=7(z=6.6); k=8(z=7.25)
+AUTOCORR_SCAN,D,peak_k=8,266,3.66,7.64,2.78,,lunar_k=31(z=2.37); 
+AUTOCORR_SCAN,E,peak_k=4,887,2.25,23.59,11.26,,lunar_k=36(z=6.32); k=3(z=8.66); k=4(z=11.26); k=6(z=5.63); k=7(z=3.52); k=8(z=3.24); k=12(z=3.5)
+AUTOCORR_SCAN,G,peak_k=6,716,1.35,6.73,12.56,,lunar_k=26(z=6.39); k=3(z=6.01); k=4(z=9.15); k=5(z=9.53); k=6(z=12.56); k=7(z=8.82); k=8(z=4.39)
+AUTOCORR_SCAN,H,peak_k=4,1606,7.7,31.15,15.12,,lunar_k=30(z=3.29); k=3(z=13.8); k=4(z=15.12); k=5(z=7.0); k=6(z=8.14); k=7(z=7.05); k=8(z=5.85)
+AUTOCORR_SCAN,I,peak_k=4,2471,-10.34,-6.26,9.77,,lunar_k=27(z=2.55); k=4(z=9.77); k=5(z=6.28); k=9(z=6.26)
+AUTOCORR_SCAN,K,peak_k=9,230,-0.23,-0.79,4.29,,lunar_k=25(z=1.91); k=3(z=3.3); k=4(z=3.99); k=5(z=4.15); k=6(z=3.29); k=8(z=3.49); k=9(z=4.29)
+AUTOCORR_SCAN,N,peak_k=4,257,1.29,4.6,5.44,,lunar_k=26(z=1.8); k=4(z=5.44); k=8(z=3.63); k=9(z=4.27)
+AUTOCORR_SCAN,P,peak_k=3,1571,6.67,23.22,15.63,,lunar_k=34(z=4.42); k=3(z=15.63); k=4(z=10.54); k=5(z=8.48); k=6(z=7.68); k=7(z=5.62); k=8(z=5.83)
+AUTOCORR_SCAN,Q,peak_k=3,932,7.92,29.63,15.2,,lunar_k=29(z=2.7); k=3(z=15.2); k=4(z=11.21); k=5(z=5.83); k=6(z=8.83); k=8(z=6.47); k=9(z=5.94)
+AUTOCORR_SCAN,R,peak_k=38,491,6.86,10.21,2.85,,lunar_k=32(z=1.96); 
+AUTOCORR_SCAN,S,peak_k=4,835,4.28,15.69,10.75,,lunar_k=27(z=2.1); k=3(z=8.22); k=4(z=10.75); k=5(z=5.25); k=6(z=10.1); k=7(z=7.89); k=9(z=4.7)
+AUTOCORR_SCAN,T,peak_k=25,172,0.42,-0.51,2.12,,lunar_k=25(z=2.12); 
+DELIMITER_REGULARITY,I,sign_076,564,4.38,0.381,-14.04,0.002,null_cv=0.876; REGULAR_PERIODIC
+DELIMITER_REGULARITY,T,sign_076,32,5.23,0.543,-2.26,0.004,null_cv=0.868; REGULAR_PERIODIC
+DELIMITER_REGULARITY,C,sign_041,21,27.15,1.615,3.91,0.998,null_cv=0.917; BURSTY_CLUMPED
+DELIMITER_REGULARITY,C,sign_040,45,17.52,2.383,11.22,1.0,null_cv=0.947; BURSTY_CLUMPED
+CRESCENT_WINDOW_SCAN,C,040_041,1004,66,65.74,,,max_60w=28@idx218; count_390=9
+CRESCENT_WINDOW_SCAN,E,040_041,887,26,29.31,,,max_60w=9@idx102; count_390=0
+CRESCENT_WINDOW_SCAN,B,040_041,1306,15,11.49,,,max_60w=7@idx597; count_390=0
+CRESCENT_WINDOW_SCAN,A,040_041,1694,20,11.81,,,max_60w=4@idx1445; count_390=2
+CRESCENT_WINDOW_SCAN,H,040_041,1606,16,9.96,,,max_60w=4@idx1358; count_390=0
+CRESCENT_WINDOW_SCAN,R,040_041,491,12,24.44,,,max_60w=4@idx19; count_390=0
+CRESCENT_WINDOW_SCAN,G,040_041,716,5,6.98,,,max_60w=3@idx475; count_390=0
+CRESCENT_WINDOW_SCAN,P,040_041,1571,12,7.64,,,max_60w=3@idx856; count_390=0
+CRESCENT_WINDOW_SCAN,Q,040_041,932,10,10.73,,,max_60w=3@idx302; count_390=0
+CRESCENT_WINDOW_SCAN,D,040_041,266,3,11.28,,,max_60w=2@idx206; count_390=0
+CRESCENT_WINDOW_SCAN,F,040_041,56,2,35.71,,,max_60w=2@idx0; count_390=1
+CRESCENT_WINDOW_SCAN,O,040_041,117,3,25.64,,,max_60w=2@idx54; count_390=0
+CRESCENT_WINDOW_SCAN,S,040_041,835,6,7.19,,,max_60w=2@idx639; count_390=0
+CRESCENT_WINDOW_SCAN,I,040_041,2471,5,2.02,,,max_60w=1@idx725; count_390=1
+CRESCENT_WINDOW_SCAN,K,040_041,230,1,4.35,,,max_60w=1@idx0; count_390=1
+CRESCENT_WINDOW_SCAN,N,040_041,257,1,3.89,,,max_60w=1@idx195; count_390=0
+CRESCENT_WINDOW_SCAN,U,040_041,31,1,32.26,,,max_60w=1@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,X,040_041,35,1,28.57,,,max_60w=1@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,J,040_041,2,0,0.0,,,max_60w=0@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,L,040_041,51,0,0.0,,,max_60w=0@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,M,040_041,65,0,0.0,,,max_60w=0@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,T,040_041,172,0,0.0,,,max_60w=0@idx0; count_390=0
+CRESCENT_WINDOW_SCAN,V,040_041,26,0,0.0,,,max_60w=0@idx0; count_390=0
