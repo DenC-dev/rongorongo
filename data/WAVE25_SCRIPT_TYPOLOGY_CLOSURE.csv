@@ -1,0 +1,5 @@
+corpus,N_tokens,vocab_V,ttr_pct,hapax_of_vocab_pct,heaps_beta,zipf_alpha,H1_bits
+Rongorongo Canonical Atomic Signs,14428,599,4.15,28.05,0.402,1.092,6.961
+Rongorongo Canonical Glyph Groups,10668,2054,19.25,59.3,0.719,0.916,8.797
+1854 Maori Syllables (Pure CV/V Syllabary),14428,106,0.73,11.32,0.065,2.333,5.155
+1854 Maori Words (Pure Logography),14428,1767,12.25,55.8,0.497,0.992,7.921

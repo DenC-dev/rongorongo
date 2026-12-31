@@ -1,0 +1,4 @@
+corpus,H3_forward,H3_backward,H3_diff,top50_mean_dH,top50_pct_positive
+Rongorongo Canonical Atomic Signs,1.3939,1.3982,-0.0042,-0.0284,50.0
+Rongorongo Canonical Glyph Groups,0.5259,0.5249,0.001,-0.0078,50.0
+1854 Maori Prose (Natural Eastern Polynesian),1.3325,1.3291,0.0034,-0.3761,34.0
