@@ -25,6 +25,7 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `docs/BIBLIOGRAPHY.md` — primary literature and digital resources.
 - `docs/PRIOR_WORK_AUDIT.md` — audit of existing computational work and research gaps.
 - `docs/LITERATURE_REVIEW.md` — expanded literature review, historical sources, language resources, corpora, and computational projects.
+- `docs/ADDITIONAL_SOURCES_2026-12-31.md` — newly identified 2021–2026 publications, museum collection records, and corpus/language-resource leads.
 - `docs/RESEARCH_ACQUISITION_REGISTER.md` — access, download, licensing, and acquisition tracker.
 - `analysis/KOROVINA_REPLICATION.md` — protocol for independently testing a recent syllabic-hypothesis benchmark.
 - `analysis/SANTIAGO_STAFF_REPLICATION.md` — execution notes and methodological audit of the supplied Santiago Staff analysis.
