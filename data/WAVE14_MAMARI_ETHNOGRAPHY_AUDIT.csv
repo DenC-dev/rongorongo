@@ -1,0 +1,5 @@
+source,total_nights,block_vector,exact_blocks_of_8,l1_error,kokore_6_5_match,notes
+Thomson_1891_raw,29,2-6-3-5-5-2-5-1,5,3,True,"29 nights; includes 'Ina-ira' ('not there') in Block IV (+1), omits Hiro in VIII (-1), VI has 2 nights"
+Metraux_1940_Buck,30,2-6-3-5-5-2-5-2,6,2,True,"30 nights; restores Hiro in VIII (=2), retains 'Ina-ira' in IV (+1), VI has 2 nights"
+Englert_1948,28,2-6-3-4-5-2-5-1,6,2,True,"28 nights; omits Hotu (so IV=4 matches Mamari) & merges Hiro/Ari (VIII=1), VI has 2 nights"
+Horley_2011_ReconA,30,2-6-3-4-5-3-5-2,8,0,True,30 nights; removes 'Ina-ira' ('not there') in IV (=4) & restores 3-night Block VI (=3) -> 0 L1 error
