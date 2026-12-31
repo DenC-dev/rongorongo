@@ -1,0 +1,9 @@
+block_num,start_locus,end_locus,total_groups,crescent_040_count,divider_041_count,non_divider_companions,metraux_lunar_alignment,raw_sequence
+1,Ca06:19,Ca06:26,8,2,2,"040.010, 030a","Tireo, Hiro (or Ata, Ari) — waxing onset",390.041 - 315y - 041 - 670 - 008.078.711 - 040.010 - 040 - 030a
+2,Ca06:27,Ca07:6,9,6,2,6 bare 040s (exact match!),"Kokore 1–6 (tahi, rua, toru, ha, rima, ono) — waxing",390.041 - 375 - 041* - 040 - 040 - 040 - 040 - 040 - 040
+3,Ca07:7,Ca07:15,9,3,2,"074f.040, 059f","Maharu, Hua, Atua — approaching full moon",390.041 - 378 - 041 - 670 - 008.078.711 - 040 - 074f.040 - 059f - 040
+4,Ca07:16,Ca07:24,9,2,2,"044.040 (Full Moon!), 143, 152","Hotu (Full Moon), Maure",390.041 - 378y - 041h - 670 - 008.078.711 - 044.040 - 040 - 143 - 152
+5,Ca07:25,Ca08:3,11,5,2,600 prefix on divider; 5 bare 040s (exact match!),"Kokore 1–5 (tahi, rua, toru, ha, rima) — waning",600.390.041 - 378y - 041 - 670y - 008 - 078.711 - 040 - 040* - 040 - 040 - 040
+6,Ca08:4,Ca08:11,8,3,2,003.040,"Tapume, Matua, Rongo",390.041 - 378y - 041h - 670 - 008.078.711 - 040 - 040 - 003.040
+7,Ca08:12,Ca08:22,11,5,2,600 preceding 5 bare 040s,"Rongo Tane, Mauri-nui, Mauri-kero, Mutu (+1)",390.041 - 378y - 041 - 670 - 008.078.711 - 600 - 040 - 040 - 040 - 040 - 040
+8,Ca08:23,Ca09:2,10,2,2,"280 (Turtle), 385y, 385",Omutu / intercalary / dark-moon transition,390.041 - 378y - 041 - 670 - 008.078.711 - 280 - 385y - 385* - 040 - 040
