@@ -27,6 +27,7 @@ The project does **not** assume that Rongorongo is phonetic writing, that any pr
 - `docs/LITERATURE_REVIEW.md` — expanded literature review, historical sources, language resources, corpora, and computational projects.
 - `docs/ADDITIONAL_SOURCES_2026-12-31.md` — first expanded source-discovery register.
 - `docs/ADDITIONAL_SOURCES_ROUND_2_2026-12-31.md` — further scholarship, early historiography, Smithsonian and Auckland Museum records, and new provenance/chronology research questions.
+- `docs/ADDITIONAL_SOURCES_ROUND_3_2026-12-31.md` — sign/allograph studies, tablet-specific research, primary corpus pages, material dating, authenticity methods, and historical sources.
 - `docs/EXPANDED_RESEARCH_AUDIT_2026-12-31.md` — extended-corpus candidates, 2026 preprints, primary visual archives, museum research, and a prioritized work queue.
 - `data/EXTENDED_CORPUS_CANDIDATES.csv` — provisional register of disputed/extended-corpus objects, kept separate from the core corpus.
 - `analysis/DIENER_2026_REPLICATION_PLAN.md` — detailed methods, data provenance, reported results, and independent replication tests for the September 2026 null-tested structural audit.
