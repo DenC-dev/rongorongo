@@ -69,6 +69,9 @@ A study of patterned sequence relationships. Obtain the full article and verify 
 ### Melka, Tomi S. 2014. “Palindrome-like Structures in the Rongorongo Script.” In *Empirical Approaches to Text and Language Analysis*, pp. 153–180. RAM-Verlag.
 Relevant to mirrored and symmetric sequence structures, scribal variation, and possible copying relations. Obtain full text and test whether the patterns survive alternative segmentations.
 
+### Sproat, Richard. 2003. Early statistical/structural work on Rongorongo parallel passages.
+Verify the exact publication and bibliographic details from the original source before citation.
+
 ### Sproat, Richard. 2010. *The Sound of Writing*. Cambridge: Cambridge University Press.
 A critical methodological framework for distinguishing writing from other symbol systems. Use it to formulate explicit criteria and avoid assuming linguistic encoding merely because sequences are patterned.
 
@@ -94,8 +97,26 @@ Analyses texts I (Santiago Staff), Gv (Small Santiago verso), and T (Honolulu Ta
 ### de Souza, Jonas Gregorio. 2025. “A Statistical Reassessment of Rongorongo Texts I, Gv, and T: Implications for Genre and Content.” *Digital Scholarship in the Humanities* 40(4): 1126–1142. DOI: https://doi.org/10.1093/llc/fqaf101
 Peer-reviewed expanded publication. Discusses segmentation of Text I, possible personal names, and structural/content parallels between Gv and the Atua-Mata-Riri creation chant. This is a focused genre/content argument, not a decipherment of the whole script.
 
+### Davletshin, Albert. 2012. “Name in the Kohau Rongorongo Script (Easter Island).” *Journal de la Société des Océanistes*.
+A focused proposal that certain recurring sequences on the Santiago Staff and Honolulu Tablet encode personal names and titles. Important early work in the cross-reading program later developed by Davletshin. The exact journal volume, pagination, and DOI should be verified from the original journal record.
+
+### Davletshin, Albert. 2017. “Allographs, Graphic Variants and Iconic Formulae in the Kohau Rongorongo Script of Rapa Nui (Easter Island).” *Journal of the Polynesian Society* 126(1): 61–92. DOI: https://doi.org/10.15286/jps.126.1.61-92
+A crucial methodological paper distinguishing sign, reading value, graphic design, allograph, graphic variant, iconic formula, and false substitution. Proposes an inverse-sign-substitution method for evaluating graphic equivalence. This should inform the project's grapheme and allograph annotation scheme.
+
+### Davletshin, Albert. 2022. “The Script of Rapa Nui (Easter Island) Is Logosyllabic, the Language Is East Polynesian: Evidence from Cross-Readings.” *Journal of the Polynesian Society* 131(2): 185–220. DOI: https://doi.org/10.15286/jps.131.2.185-220
+A major positive decipherment proposal. Suggests values for 20 signs and argues that 11 are supported by cross-readings in multiple contexts, with a logosyllabic interpretation. This is one of the most consequential competing positions in the field and must be evaluated directly, not omitted or dismissed. The project should reconstruct each proposed cross-reading, identify the independent contexts, test the sign values on passages not used in the proposal, and document counterexamples. The existence of this proposal does not mean the field has reached consensus.
+
 ### Wieczorek, Rafał. 2025. “Aspects of Rongorongo Decipherment.” *Waka Kuaka: The Journal of the Polynesian Society* 134(3): 343–392. DOI: https://doi.org/10.15286/jps.134.3.343-392
 Surveys 80 sign-decipherment proposals, grades them by confidence, and argues for 15 additional proposals. The paper is an essential map of the proposal literature. The confidence labels are the author's assessments, not consensus; each proposal must be independently checked against its evidence and counterexamples.
+
+### Guy, Jacques B. M. 1990. “The Lunar Calendar of Tablet Mamari.” *Journal de la Société des Océanistes* 91: 135–149. DOI: https://doi.org/10.3406/jso.1990.2882
+A detailed argument matching a Mamari sequence to Rapa Nui lunar-night lists recorded by Thomson, Métraux, and Englert, with astronomical comparisons. It distinguishes proposed ideographic counting from phonetic interpretation. The sequence and assumptions should be tested against alternative segmentation and independent calendar records.
+
+### Pozdniakov, Konstantin. 1996. “Les bases du déchiffrement de l’écriture de l’île de Pâques.” *Journal de la Société des Océanistes*.
+A major structural proposal, frequently cited in subsequent work on parallel passages and sign values. Obtain and verify the original article and exact pagination.
+
+### Pozdniakov, Konstantin. 2011. “Tablet Keiti and Calendar-like Structures in Rapanui Script.” *Journal de la Société des Océanistes*.
+A focused proposal concerning Keiti and calendar-like patterns. Read alongside the Mamari literature; verify exact metadata and inspect the full argument.
 
 ### Korovina, Evgeniya. 2026. “A Computational Evaluation of Syllabic Hypotheses for Rongorongo: Evidence from N-gram Analysis.” In *Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026)*, pp. 177–183. DOI: https://doi.org/10.63317/2os436inpm37
 Open proceedings page/PDF: https://lrec.elra.info/lrec2026-ws-lt4hala-16
