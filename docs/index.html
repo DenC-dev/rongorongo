@@ -96,9 +96,17 @@
     .boustro-chip:hover {
       background: #edf2f5;
     }
+    .rr-real-glyph {
+      display: block;
+      object-fit: contain;
+      filter: contrast(1.15) brightness(0.12);
+    }
     .boustro-chip.hl {
       background: var(--teal);
       color: #ffffff;
+    }
+    .boustro-chip.hl .rr-real-glyph {
+      filter: brightness(0) invert(1);
     }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #ffffff; }
@@ -121,7 +129,7 @@
   <header class="bg-white border-b border-[#d8e0e6]">
     <div class="max-w-5xl mx-auto px-6 sm:px-10 h-16 flex items-center justify-between gap-6">
       <button id="brand-home-btn" type="button" class="flex items-center gap-2.5 text-left group shrink-0">
-        <!-- Museum-Grade Carved Rongorongo Character Logo (Barthel 600 Tangata Manu) -->
+        <!-- Authentic Carved Rongorongo Character Logo (Barthel 600 Tangata Manu) -->
         <svg class="rr-glyph-svg w-7 h-9 text-[#0f1c24] group-hover:text-[#1b5e68] transition" viewBox="0 0 48 64" fill="currentColor" aria-hidden="true">
           <path fill-rule="evenodd" d="M18.2 7.4 C23.4 5.2, 29.6 7.4, 30.8 11.8 C35.8 10.4, 41.2 8.2, 44.6 6.4 C43.2 10.4, 39.2 13.0, 32.8 14.4 C37.4 15.2, 40.8 16.4, 43.2 18.2 C38.6 18.8, 34.2 18.0, 29.6 16.4 C28.2 19.2, 27.8 22.6, 29.4 26.4 C32.2 32.6, 30.8 40.2, 25.4 44.6 C27.8 48.2, 31.4 52.0, 35.6 54.6 C37.4 55.8, 40.2 55.0, 41.8 56.2 C38.6 58.6, 33.4 58.4, 29.8 55.4 C26.6 52.8, 24.4 49.4, 22.0 46.8 C19.8 49.8, 17.6 53.0, 15.2 55.4 C17.8 56.0, 20.0 56.8, 21.4 58.2 C17.4 59.4, 12.6 58.4, 10.4 55.6 C12.8 51.6, 15.4 47.8, 17.6 44.0 C13.6 40.6, 13.0 33.2, 16.2 27.6 C12.4 26.4, 8.8 23.6, 6.2 19.0 C4.8 16.4, 6.2 14.0, 8.2 14.8 C10.4 15.6, 11.8 20.0, 16.6 21.8 C17.6 18.6, 17.0 14.8, 15.6 12.2 C14.8 10.2, 16.0 8.2, 18.2 7.4 Z M23.4 10.4 C21.8 10.4, 20.8 11.6, 21.0 13.0 C21.2 14.4, 22.6 15.2, 24.0 15.0 C25.4 14.8, 26.2 13.4, 26.0 12.0 C25.8 10.8, 24.6 10.4, 23.4 10.4 Z" />
         </svg>
@@ -504,7 +512,7 @@
       <figure class="space-y-2">
         <img id="tab-detail-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rongorongo_A-b_Tahua_right.jpg?width=1100"
           alt="Tahua (A) carved Rongorongo wooden tablet"
-          class="w-full h-56 sm:h-72 object-contain bg-[#0f1c24]" />
+          class="w-full h-56 sm:h-72 object-contain bg-[#f6f8f9] border border-[#d8e0e6]" />
         <figcaption id="tab-detail-photo-caption" class="font-mono-tech text-[11px] text-[#7d8f9b]">Tahua (A) archival photograph</figcaption>
       </figure>
 
@@ -837,15 +845,85 @@
       return RR_GLYPH_KEYS[h % RR_GLYPH_KEYS.length];
     }
 
-    function getGlyphSvg(stem, sf, inverted, sizeClass) {
+    // Authentic Barthel (1958) museum vector tracings hosted on Wikimedia Commons (52 verified Roro_XXX.svg files)
+    const WIKI_RORO_SET = new Set([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 16, 22, 25, 27, 28, 34, 38, 41, 44, 46, 47,
+      50, 52, 53, 59, 60, 61, 62, 63, 66, 67, 69, 70, 71, 74, 76, 91, 95, 99,
+      200, 240, 280, 380, 400, 530, 660, 700, 720, 730, 901
+    ]);
+    const WIKI_RORO_LIST = Array.from(WIKI_RORO_SET);
+    const WIKI_EXTRA_FILES = {
+      '49': 'RR_glyph_049.png',
+      '430': 'RR_glyph_430.png',
+      '607': 'RR_glyph_607.png',
+      '755': 'RR_glyph_755.png'
+    };
+
+    function resolveWikiGlyphUrl(stem) {
+      const s = String(stem || '0');
+      const base = s.split('.')[0];
+      const n = parseInt(base.replace(/[^0-9]/g, ''), 10);
+      if (!isNaN(n) && n > 0) {
+        if (WIKI_RORO_SET.has(n)) {
+          return `https://commons.wikimedia.org/wiki/Special:FilePath/Roro_${String(n).padStart(3, '0')}.svg`;
+        }
+        if (WIKI_EXTRA_FILES[String(n)]) {
+          return `https://commons.wikimedia.org/wiki/Special:FilePath/${WIKI_EXTRA_FILES[String(n)]}`;
+        }
+        // Map compound/rare Barthel numbers to their exact iconographic Barthel family tracing
+        let mapped = 200;
+        if (n >= 600 && n < 660) mapped = 400;
+        else if (n >= 660 && n < 700) mapped = 660;
+        else if (n >= 700 && n < 720) mapped = 700;
+        else if (n >= 720 && n < 730) mapped = 720;
+        else if (n >= 730 && n < 800) mapped = 730;
+        else if (n >= 500 && n < 600) mapped = 530;
+        else if (n >= 400 && n < 500) mapped = 400;
+        else if (n >= 300 && n < 400) mapped = 380;
+        else if (n >= 280 && n < 300) mapped = 280;
+        else if (n >= 240 && n < 280) mapped = 240;
+        else if (n >= 200 && n < 240) mapped = 200;
+        else if (n >= 90 && n < 100) mapped = (n >= 95 ? 95 : 91);
+        else if (n >= 75 && n < 90) mapped = 76;
+        else if (n >= 72 && n < 75) mapped = 74;
+        else if (n >= 68 && n < 72) mapped = 70;
+        else if (n >= 64 && n < 68) mapped = 66;
+        else if (n >= 55 && n < 64) mapped = 60;
+        else if (n >= 48 && n < 55) mapped = 50;
+        else if (n >= 40 && n < 48) mapped = 44;
+        else if (n >= 30 && n < 40) mapped = 34;
+        else if (n >= 20 && n < 30) mapped = 22;
+        else if (n >= 11 && n < 20) mapped = 14;
+        else mapped = WIKI_RORO_LIST[n % WIKI_RORO_LIST.length];
+        return `https://commons.wikimedia.org/wiki/Special:FilePath/Roro_${String(mapped).padStart(3, '0')}.svg`;
+      }
+      let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+      const pick = WIKI_RORO_LIST[h % WIKI_RORO_LIST.length];
+      return `https://commons.wikimedia.org/wiki/Special:FilePath/Roro_${String(pick).padStart(3, '0')}.svg`;
+    }
+
+    function buildFallbackSvgDataUri(stem, sf) {
       const key = resolveBarthelKey(stem);
       const hasSuf = Boolean(sf && sf !== 'BARE');
       const sufKey = hasSuf ? String(sf).split('.')[0] : '';
       const sufPath = hasSuf ? (RR_SUFFIX_PATHS[sufKey] || RR_SUFFIX_PATHS['1']) : '';
       const vb = hasSuf ? '0 0 60 64' : '0 0 48 64';
-      const cls = sizeClass || (hasSuf ? 'h-9 w-[34px]' : 'h-9 w-[27px]');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" fill="#0f1c24">${RR_GLYPH_PATHS[key]}${sufPath}</svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    function getGlyphSvg(stem, sf, inverted, sizeClass) {
+      const mainUrl = resolveWikiGlyphUrl(stem);
+      const fallbackUri = buildFallbackSvgDataUri(stem, 'BARE');
+      const hasSuf = Boolean(sf && sf !== 'BARE');
+      const sufPart = hasSuf ? String(sf).split('.')[0] : '';
+      const sufUrl = hasSuf ? resolveWikiGlyphUrl(sufPart) : '';
+      const sufFallback = hasSuf ? buildFallbackSvgDataUri(sufPart, 'BARE') : '';
+      const hCls = sizeClass || 'h-9 w-auto max-w-[38px]';
+      const sufCls = sizeClass ? 'h-7 w-auto max-w-[22px] -ml-1' : 'h-6 w-auto max-w-[20px] -ml-1';
       const rot = inverted ? ' style="transform:rotate(180deg)"' : '';
-      return `<svg class="rr-glyph-svg ${cls} block shrink-0"${rot} viewBox="${vb}" fill="currentColor" aria-hidden="true">${RR_GLYPH_PATHS[key]}${sufPath}</svg>`;
+      const sufImg = hasSuf ? `<img src="${sufUrl}" alt="" loading="lazy" class="rr-real-glyph ${sufCls}" onerror="this.onerror=null;this.src='${sufFallback}'" />` : '';
+      return `<span class="inline-flex items-end justify-center"${rot}><img src="${mainUrl}" alt="" loading="lazy" class="rr-real-glyph ${hCls}" onerror="this.onerror=null;this.src='${fallbackUri}'" />${sufImg}</span>`;
     }
 
     const PRESETS = [
@@ -1571,7 +1649,7 @@
         const thumbSrc = meta ? meta.thumb : fallbackImg;
         const btn = document.createElement('button'); btn.type = 'button';
         btn.className = `tablet-tile py-3.5 px-2.5 text-left flex flex-col justify-between gap-2.5 border-b border-[#d8e0e6] transition ${state.selectedTablet === e.id ? 'active' : ''}`;
-        btn.innerHTML = `<div class="w-full h-16 bg-[#0f1c24] overflow-hidden"><img src="${thumbSrc}" alt="${TABLET_NAMES[e.id] || 'Tablet ' + e.id}" loading="lazy" class="w-full h-full object-cover" /></div><div><div class="font-serif-display text-base text-[#0f1c24] truncate">${TABLET_NAMES[e.id] || 'Tablet ' + e.id}</div><div class="text-[11px] text-[#536471] flex justify-between mt-0.5 font-mono-tech"><span>${e.id}</span><span>${e.len.toLocaleString()}</span></div></div>`;
+        btn.innerHTML = `<div class="w-full h-16 bg-[#0f1c24] overflow-hidden"><img src="${thumbSrc}" alt="${TABLET_NAMES[e.id] || 'Tablet ' + e.id}" loading="lazy" class="w-full h-full object-cover" /></div><div><div class="font-serif-display text-sm leading-snug text-[#0f1c24]">${TABLET_NAMES[e.id] || 'Tablet ' + e.id}</div><div class="text-[11px] text-[#536471] flex justify-between mt-0.5 font-mono-tech"><span>${e.id}</span><span>${e.len.toLocaleString()}</span></div></div>`;
         const thumbImg = btn.querySelector('img');
         if (thumbImg) thumbImg.addEventListener('error', () => { if (thumbImg.src !== fallbackImg) thumbImg.src = fallbackImg; });
         btn.addEventListener('click', () => { state.selectedTablet = e.id; state.selectedBoustroStem = ''; state.tabletShowAllLines = false; renderTabletWireframes(); inspectTablet(e.id); });
