@@ -1,0 +1,295 @@
+{
+  "n_nonsuffix_2atom_tokens": 1046,
+  "n_nonsuffix_2atom_unique_types": 704,
+  "slot_productivity": {
+    "slot1_unique_atoms": 198,
+    "slot2_unique_atoms": 170,
+    "slot1_entropy_bits": 6.264,
+    "slot2_entropy_bits": 6.389,
+    "top_12_slot1_heads": [
+      {
+        "atom": "200",
+        "n_partners": 47,
+        "tokens": 98
+      },
+      {
+        "atom": "10",
+        "n_partners": 31,
+        "tokens": 67
+      },
+      {
+        "atom": "1",
+        "n_partners": 26,
+        "tokens": 53
+      },
+      {
+        "atom": "4",
+        "n_partners": 23,
+        "tokens": 55
+      },
+      {
+        "atom": "22",
+        "n_partners": 23,
+        "tokens": 46
+      },
+      {
+        "atom": "400",
+        "n_partners": 20,
+        "tokens": 53
+      },
+      {
+        "atom": "6",
+        "n_partners": 18,
+        "tokens": 30
+      },
+      {
+        "atom": "3",
+        "n_partners": 18,
+        "tokens": 22
+      },
+      {
+        "atom": "2",
+        "n_partners": 17,
+        "tokens": 27
+      },
+      {
+        "atom": "380",
+        "n_partners": 14,
+        "tokens": 17
+      },
+      {
+        "atom": "280",
+        "n_partners": 12,
+        "tokens": 14
+      },
+      {
+        "atom": "65",
+        "n_partners": 11,
+        "tokens": 14
+      }
+    ],
+    "top_12_slot2_modifiers": [
+      {
+        "atom": "9",
+        "n_partners": 39,
+        "tokens": 61
+      },
+      {
+        "atom": "8",
+        "n_partners": 21,
+        "tokens": 27
+      },
+      {
+        "atom": "2",
+        "n_partners": 21,
+        "tokens": 27
+      },
+      {
+        "atom": "4",
+        "n_partners": 20,
+        "tokens": 40
+      },
+      {
+        "atom": "42",
+        "n_partners": 20,
+        "tokens": 30
+      },
+      {
+        "atom": "71",
+        "n_partners": 19,
+        "tokens": 22
+      },
+      {
+        "atom": "700",
+        "n_partners": 18,
+        "tokens": 36
+      },
+      {
+        "atom": "711",
+        "n_partners": 18,
+        "tokens": 28
+      },
+      {
+        "atom": "5",
+        "n_partners": 17,
+        "tokens": 25
+      },
+      {
+        "atom": "22",
+        "n_partners": 16,
+        "tokens": 30
+      },
+      {
+        "atom": "69",
+        "n_partners": 15,
+        "tokens": 21
+      },
+      {
+        "atom": "77",
+        "n_partners": 14,
+        "tokens": 18
+      }
+    ]
+  },
+  "graphic_headedness_mixed_pairs": {
+    "tokens_FIG_GEO": 404,
+    "tokens_GEO_FIG": 225,
+    "tokens_FIG_first_rate": 0.6423,
+    "tokens_binom_p": 8.990001503779095e-13,
+    "unique_FIG_GEO": 267,
+    "unique_GEO_FIG": 140,
+    "unique_FIG_first_rate": 0.656,
+    "unique_binom_p": 3.055044446694789e-10,
+    "tokens_FIG_FIG": 93,
+    "tokens_GEO_GEO": 324,
+    "unique_FIG_FIG": 74,
+    "unique_GEO_GEO": 223
+  },
+  "order_rigidity_freq_ge3": {
+    "total_pairs_ge3": 68,
+    "strictly_unidirectional": 57,
+    "reversible": 11,
+    "rigidity_rate": 0.8382,
+    "top_15_rigid_compounds": [
+      [
+        "22.380",
+        12
+      ],
+      [
+        "200.22",
+        11
+      ],
+      [
+        "6.700",
+        10
+      ],
+      [
+        "10.79",
+        9
+      ],
+      [
+        "390.41",
+        8
+      ],
+      [
+        "22.243",
+        7
+      ],
+      [
+        "400.7",
+        7
+      ],
+      [
+        "1.9",
+        7
+      ],
+      [
+        "305.20",
+        6
+      ],
+      [
+        "10.70",
+        6
+      ],
+      [
+        "400.75",
+        5
+      ],
+      [
+        "10.700",
+        5
+      ],
+      [
+        "4.711",
+        5
+      ],
+      [
+        "10.67",
+        5
+      ],
+      [
+        "1.400",
+        5
+      ]
+    ],
+    "reversible_compounds": [
+      {
+        "pair": "4.400 vs 400.4",
+        "counts": [
+          10,
+          12
+        ]
+      },
+      {
+        "pair": "430.4 vs 4.430",
+        "counts": [
+          2,
+          13
+        ]
+      },
+      {
+        "pair": "200.28 vs 28.200",
+        "counts": [
+          8,
+          1
+        ]
+      },
+      {
+        "pair": "400.65 vs 65.400",
+        "counts": [
+          6,
+          1
+        ]
+      },
+      {
+        "pair": "5.37 vs 37.5",
+        "counts": [
+          5,
+          1
+        ]
+      },
+      {
+        "pair": "2.90 vs 90.2",
+        "counts": [
+          5,
+          1
+        ]
+      },
+      {
+        "pair": "71.65 vs 65.71",
+        "counts": [
+          3,
+          1
+        ]
+      },
+      {
+        "pair": "4.760 vs 760.4",
+        "counts": [
+          1,
+          3
+        ]
+      },
+      {
+        "pair": "22.400 vs 400.22",
+        "counts": [
+          2,
+          1
+        ]
+      },
+      {
+        "pair": "65.200 vs 200.65",
+        "counts": [
+          2,
+          1
+        ]
+      },
+      {
+        "pair": "40.200 vs 200.40",
+        "counts": [
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

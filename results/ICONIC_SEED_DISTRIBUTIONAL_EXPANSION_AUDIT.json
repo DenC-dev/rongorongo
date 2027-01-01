@@ -1,0 +1,884 @@
+{
+  "n_active_stems_ge8": 162,
+  "marine_fauna_triad_test": {
+    "pairs": {
+      "700-71": 0.0306,
+      "700-280": 0.0364,
+      "71-280": 0.0296
+    },
+    "observed_mean_cosine": 0.0322,
+    "null_mean": 0.025,
+    "null_sd": 0.0108,
+    "z": 0.67,
+    "emp_p": 0.2378
+  },
+  "calendar_40_670_test": {
+    "observed_cosine": 0.0269,
+    "null_mean": 0.0254,
+    "null_sd": 0.0169,
+    "z": 0.09,
+    "emp_p": 0.4056
+  },
+  "seed_expansions": {
+    "700": {
+      "gloss": "FISH (ika)",
+      "freq": 196,
+      "top_8_neighbors": [
+        {
+          "stem": "532",
+          "class": "FIG",
+          "freq": 19,
+          "ppmi_cosine": 0.0849
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0809
+        },
+        {
+          "stem": "260",
+          "class": "FIG",
+          "freq": 19,
+          "ppmi_cosine": 0.0789
+        },
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0649
+        },
+        {
+          "stem": "13",
+          "class": "GEO",
+          "freq": 13,
+          "ppmi_cosine": 0.0616
+        },
+        {
+          "stem": "20",
+          "class": "GEO",
+          "freq": 86,
+          "ppmi_cosine": 0.0599
+        },
+        {
+          "stem": "6",
+          "class": "GEO",
+          "freq": 147,
+          "ppmi_cosine": 0.0597
+        },
+        {
+          "stem": "631",
+          "class": "FIG",
+          "freq": 28,
+          "ppmi_cosine": 0.0597
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0809
+        },
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0649
+        },
+        {
+          "stem": "13",
+          "class": "GEO",
+          "freq": 13,
+          "ppmi_cosine": 0.0616
+        },
+        {
+          "stem": "20",
+          "class": "GEO",
+          "freq": 86,
+          "ppmi_cosine": 0.0599
+        },
+        {
+          "stem": "6",
+          "class": "GEO",
+          "freq": 147,
+          "ppmi_cosine": 0.0597
+        }
+      ]
+    },
+    "71": {
+      "gloss": "TURTLE (honu)",
+      "freq": 74,
+      "top_8_neighbors": [
+        {
+          "stem": "530",
+          "class": "FIG",
+          "freq": 30,
+          "ppmi_cosine": 0.119
+        },
+        {
+          "stem": "10.79",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.118
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.1044
+        },
+        {
+          "stem": "72",
+          "class": "GEO",
+          "freq": 20,
+          "ppmi_cosine": 0.0904
+        },
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.089
+        },
+        {
+          "stem": "604",
+          "class": "FIG",
+          "freq": 41,
+          "ppmi_cosine": 0.0882
+        },
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0829
+        },
+        {
+          "stem": "755",
+          "class": "FIG",
+          "freq": 51,
+          "ppmi_cosine": 0.0764
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "10.79",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.118
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.1044
+        },
+        {
+          "stem": "72",
+          "class": "GEO",
+          "freq": 20,
+          "ppmi_cosine": 0.0904
+        },
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.089
+        },
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0829
+        }
+      ]
+    },
+    "280": {
+      "gloss": "LIZARD (moko)",
+      "freq": 123,
+      "top_8_neighbors": [
+        {
+          "stem": "316",
+          "class": "FIG",
+          "freq": 8,
+          "ppmi_cosine": 0.0639
+        },
+        {
+          "stem": "376",
+          "class": "FIG",
+          "freq": 10,
+          "ppmi_cosine": 0.0606
+        },
+        {
+          "stem": "3",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0569
+        },
+        {
+          "stem": "306",
+          "class": "FIG",
+          "freq": 50,
+          "ppmi_cosine": 0.0569
+        },
+        {
+          "stem": "630",
+          "class": "FIG",
+          "freq": 21,
+          "ppmi_cosine": 0.0552
+        },
+        {
+          "stem": "80",
+          "class": "GEO",
+          "freq": 18,
+          "ppmi_cosine": 0.0546
+        },
+        {
+          "stem": "84",
+          "class": "GEO",
+          "freq": 14,
+          "ppmi_cosine": 0.0544
+        },
+        {
+          "stem": "7",
+          "class": "GEO",
+          "freq": 118,
+          "ppmi_cosine": 0.0541
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "3",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0569
+        },
+        {
+          "stem": "80",
+          "class": "GEO",
+          "freq": 18,
+          "ppmi_cosine": 0.0546
+        },
+        {
+          "stem": "84",
+          "class": "GEO",
+          "freq": 14,
+          "ppmi_cosine": 0.0544
+        },
+        {
+          "stem": "7",
+          "class": "GEO",
+          "freq": 118,
+          "ppmi_cosine": 0.0541
+        },
+        {
+          "stem": "99",
+          "class": "GEO",
+          "freq": 37,
+          "ppmi_cosine": 0.0534
+        }
+      ]
+    },
+    "40": {
+      "gloss": "MOON (mahina)",
+      "freq": 118,
+      "top_8_neighbors": [
+        {
+          "stem": "41",
+          "class": "GEO",
+          "freq": 33,
+          "ppmi_cosine": 0.0755
+        },
+        {
+          "stem": "200.28",
+          "class": "FIG",
+          "freq": 8,
+          "ppmi_cosine": 0.0749
+        },
+        {
+          "stem": "400.4",
+          "class": "FIG",
+          "freq": 12,
+          "ppmi_cosine": 0.0727
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0544
+        },
+        {
+          "stem": "8",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0525
+        },
+        {
+          "stem": "30",
+          "class": "GEO",
+          "freq": 15,
+          "ppmi_cosine": 0.0523
+        },
+        {
+          "stem": "73",
+          "class": "GEO",
+          "freq": 68,
+          "ppmi_cosine": 0.0467
+        },
+        {
+          "stem": "680",
+          "class": "FIG",
+          "freq": 22,
+          "ppmi_cosine": 0.0454
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "41",
+          "class": "GEO",
+          "freq": 33,
+          "ppmi_cosine": 0.0755
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0544
+        },
+        {
+          "stem": "8",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0525
+        },
+        {
+          "stem": "30",
+          "class": "GEO",
+          "freq": 15,
+          "ppmi_cosine": 0.0523
+        },
+        {
+          "stem": "73",
+          "class": "GEO",
+          "freq": 68,
+          "ppmi_cosine": 0.0467
+        }
+      ]
+    },
+    "400": {
+      "gloss": "BIRD (manu)",
+      "freq": 233,
+      "top_8_neighbors": [
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0617
+        },
+        {
+          "stem": "200",
+          "class": "FIG",
+          "freq": 157,
+          "ppmi_cosine": 0.0607
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.0605
+        },
+        {
+          "stem": "71",
+          "class": "GEO",
+          "freq": 74,
+          "ppmi_cosine": 0.0566
+        },
+        {
+          "stem": "70",
+          "class": "GEO",
+          "freq": 101,
+          "ppmi_cosine": 0.0547
+        },
+        {
+          "stem": "4",
+          "class": "GEO",
+          "freq": 236,
+          "ppmi_cosine": 0.0544
+        },
+        {
+          "stem": "205",
+          "class": "FIG",
+          "freq": 52,
+          "ppmi_cosine": 0.0541
+        },
+        {
+          "stem": "730",
+          "class": "FIG",
+          "freq": 27,
+          "ppmi_cosine": 0.0528
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0617
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.0605
+        },
+        {
+          "stem": "71",
+          "class": "GEO",
+          "freq": 74,
+          "ppmi_cosine": 0.0566
+        },
+        {
+          "stem": "70",
+          "class": "GEO",
+          "freq": 101,
+          "ppmi_cosine": 0.0547
+        },
+        {
+          "stem": "4",
+          "class": "GEO",
+          "freq": 236,
+          "ppmi_cosine": 0.0544
+        }
+      ]
+    },
+    "200": {
+      "gloss": "HUMAN (tangata)",
+      "freq": 157,
+      "top_8_neighbors": [
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0637
+        },
+        {
+          "stem": "204",
+          "class": "FIG",
+          "freq": 24,
+          "ppmi_cosine": 0.0612
+        },
+        {
+          "stem": "430",
+          "class": "FIG",
+          "freq": 114,
+          "ppmi_cosine": 0.0609
+        },
+        {
+          "stem": "400",
+          "class": "FIG",
+          "freq": 233,
+          "ppmi_cosine": 0.0607
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.0582
+        },
+        {
+          "stem": "226",
+          "class": "FIG",
+          "freq": 9,
+          "ppmi_cosine": 0.0579
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0579
+        },
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0563
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0637
+        },
+        {
+          "stem": "76",
+          "class": "GEO",
+          "freq": 117,
+          "ppmi_cosine": 0.0582
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.0579
+        },
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0563
+        },
+        {
+          "stem": "27",
+          "class": "GEO",
+          "freq": 56,
+          "ppmi_cosine": 0.0508
+        }
+      ]
+    },
+    "63": {
+      "gloss": "ADZE (toki)",
+      "freq": 45,
+      "top_8_neighbors": [
+        {
+          "stem": "384",
+          "class": "FIG",
+          "freq": 20,
+          "ppmi_cosine": 0.1155
+        },
+        {
+          "stem": "203",
+          "class": "FIG",
+          "freq": 18,
+          "ppmi_cosine": 0.1
+        },
+        {
+          "stem": "745",
+          "class": "FIG",
+          "freq": 20,
+          "ppmi_cosine": 0.08
+        },
+        {
+          "stem": "16",
+          "class": "GEO",
+          "freq": 11,
+          "ppmi_cosine": 0.0787
+        },
+        {
+          "stem": "3",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0691
+        },
+        {
+          "stem": "15",
+          "class": "GEO",
+          "freq": 17,
+          "ppmi_cosine": 0.0646
+        },
+        {
+          "stem": "730",
+          "class": "FIG",
+          "freq": 27,
+          "ppmi_cosine": 0.0621
+        },
+        {
+          "stem": "41",
+          "class": "GEO",
+          "freq": 33,
+          "ppmi_cosine": 0.0602
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "16",
+          "class": "GEO",
+          "freq": 11,
+          "ppmi_cosine": 0.0787
+        },
+        {
+          "stem": "3",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0691
+        },
+        {
+          "stem": "15",
+          "class": "GEO",
+          "freq": 17,
+          "ppmi_cosine": 0.0646
+        },
+        {
+          "stem": "41",
+          "class": "GEO",
+          "freq": 33,
+          "ppmi_cosine": 0.0602
+        },
+        {
+          "stem": "91",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0517
+        }
+      ]
+    },
+    "380": {
+      "gloss": "SEATED_STAFF",
+      "freq": 92,
+      "top_8_neighbors": [
+        {
+          "stem": "211",
+          "class": "FIG",
+          "freq": 8,
+          "ppmi_cosine": 0.068
+        },
+        {
+          "stem": "19",
+          "class": "GEO",
+          "freq": 15,
+          "ppmi_cosine": 0.0638
+        },
+        {
+          "stem": "390.41",
+          "class": "FIG",
+          "freq": 8,
+          "ppmi_cosine": 0.0557
+        },
+        {
+          "stem": "34",
+          "class": "GEO",
+          "freq": 35,
+          "ppmi_cosine": 0.052
+        },
+        {
+          "stem": "70",
+          "class": "GEO",
+          "freq": 101,
+          "ppmi_cosine": 0.0491
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.048
+        },
+        {
+          "stem": "201",
+          "class": "FIG",
+          "freq": 8,
+          "ppmi_cosine": 0.0476
+        },
+        {
+          "stem": "91",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0472
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "19",
+          "class": "GEO",
+          "freq": 15,
+          "ppmi_cosine": 0.0638
+        },
+        {
+          "stem": "34",
+          "class": "GEO",
+          "freq": 35,
+          "ppmi_cosine": 0.052
+        },
+        {
+          "stem": "70",
+          "class": "GEO",
+          "freq": 101,
+          "ppmi_cosine": 0.0491
+        },
+        {
+          "stem": "53",
+          "class": "GEO",
+          "freq": 62,
+          "ppmi_cosine": 0.048
+        },
+        {
+          "stem": "91",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0472
+        }
+      ]
+    },
+    "670": {
+      "gloss": "CALENDAR_ASSOCIATE",
+      "freq": 82,
+      "top_8_neighbors": [
+        {
+          "stem": "326",
+          "class": "FIG",
+          "freq": 23,
+          "ppmi_cosine": 0.0644
+        },
+        {
+          "stem": "755",
+          "class": "FIG",
+          "freq": 51,
+          "ppmi_cosine": 0.0561
+        },
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0552
+        },
+        {
+          "stem": "95",
+          "class": "GEO",
+          "freq": 44,
+          "ppmi_cosine": 0.0549
+        },
+        {
+          "stem": "126",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.053
+        },
+        {
+          "stem": "226",
+          "class": "FIG",
+          "freq": 9,
+          "ppmi_cosine": 0.0509
+        },
+        {
+          "stem": "305",
+          "class": "FIG",
+          "freq": 14,
+          "ppmi_cosine": 0.0496
+        },
+        {
+          "stem": "93",
+          "class": "GEO",
+          "freq": 38,
+          "ppmi_cosine": 0.0489
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "11",
+          "class": "GEO",
+          "freq": 72,
+          "ppmi_cosine": 0.0552
+        },
+        {
+          "stem": "95",
+          "class": "GEO",
+          "freq": 44,
+          "ppmi_cosine": 0.0549
+        },
+        {
+          "stem": "126",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.053
+        },
+        {
+          "stem": "93",
+          "class": "GEO",
+          "freq": 38,
+          "ppmi_cosine": 0.0489
+        },
+        {
+          "stem": "90",
+          "class": "GEO",
+          "freq": 133,
+          "ppmi_cosine": 0.0485
+        }
+      ]
+    },
+    "730": {
+      "gloss": "PLANT_PALM",
+      "freq": 27,
+      "top_8_neighbors": [
+        {
+          "stem": "67",
+          "class": "GEO",
+          "freq": 45,
+          "ppmi_cosine": 0.075
+        },
+        {
+          "stem": "84",
+          "class": "GEO",
+          "freq": 14,
+          "ppmi_cosine": 0.0736
+        },
+        {
+          "stem": "10",
+          "class": "GEO",
+          "freq": 55,
+          "ppmi_cosine": 0.0664
+        },
+        {
+          "stem": "126",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.0626
+        },
+        {
+          "stem": "63",
+          "class": "GEO",
+          "freq": 45,
+          "ppmi_cosine": 0.0621
+        },
+        {
+          "stem": "91",
+          "class": "GEO",
+          "freq": 51,
+          "ppmi_cosine": 0.0618
+        },
+        {
+          "stem": "608",
+          "class": "FIG",
+          "freq": 11,
+          "ppmi_cosine": 0.0595
+        },
+        {
+          "stem": "79",
+          "class": "GEO",
+          "freq": 29,
+          "ppmi_cosine": 0.0582
+        }
+      ],
+      "top_5_geo_neighbors": [
+        {
+          "stem": "67",
+          "class": "GEO",
+          "freq": 45,
+          "ppmi_cosine": 0.075
+        },
+        {
+          "stem": "84",
+          "class": "GEO",
+          "freq": 14,
+          "ppmi_cosine": 0.0736
+        },
+        {
+          "stem": "10",
+          "class": "GEO",
+          "freq": 55,
+          "ppmi_cosine": 0.0664
+        },
+        {
+          "stem": "126",
+          "class": "GEO",
+          "freq": 9,
+          "ppmi_cosine": 0.0626
+        },
+        {
+          "stem": "63",
+          "class": "GEO",
+          "freq": 45,
+          "ppmi_cosine": 0.0621
+        }
+      ]
+    }
+  }
+}
