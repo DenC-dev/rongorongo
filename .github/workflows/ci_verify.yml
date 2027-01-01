@@ -1,0 +1,30 @@
+name: Verify Scripts & Results JSON
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile-check all Python scripts
+        run: |
+          python3 -m py_compile scripts/*.py
+      - name: Validate all JSON result files
+        run: |
+          python3 - << 'EOF'
+          import glob, json, sys
+          files = sorted(glob.glob("results/*.json"))
+          assert files, "No JSON files found in results/"
+          for fp in files:
+              with open(fp, encoding="utf-8") as f:
+                  json.load(f)
+          print(f"Verified {len(files)} JSON files cleanly.")
+          EOF
