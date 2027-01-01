@@ -18,6 +18,12 @@ Every quantitative claim in this repository is tested against three mandatory co
 
 ---
 
+## Open-Source Parser & Interactive Benchmark
+
+- **[`rongorongo_lab.py`](rongorongo_lab.py)** — Standalone Python CLI & library implementing the Wave 54 4-slot morphological parser (`HEAD → Inner → Medial → Outer`), Wave 26/57/58 Metoro + suffix paradigm lexicon, Wave 59 5-class discourse genre classifier, and mandatory `Fwd vs. Bwd` + Monte Carlo falsification engine. Run `python3 rongorongo_lab.py --self-test` or `python3 rongorongo_lab.py --parse "200.6.3-600.1.3-700.76"`.
+
+---
+
 ## Executive Scorecard: Proved vs. Falsified
 
 | Claim / Question | Verdict | Key Quantitative Proof | Report |
@@ -119,4 +125,5 @@ Our Top-50 Grammar Lexicon covers **`63.7%`** of clean signs (`9,195 / 14,428`),
 | **Waves 54–55** | Rigid 4-Slot Morphological Template (`HEAD → Inner 200/1/9 → Medial 6/10 → Outer 3/76/5/74`; `6→3` `55–0`, `p=5.55e-17`) & Automated Stanza Segmentation (`140` stanzas across `13` tablets) | [`WAVES54_TO_55_TEMPLATE_AND_STANZA_GRAMMAR.md`](analysis/WAVES54_TO_55_TEMPLATE_AND_STANZA_GRAMMAR.md) | [`WAVE54`](data/WAVE54_MULTISUFFIX_SLOT_TEMPLATE.csv) · [`WAVE55`](data/WAVE55_STANZA_SEGMENTATION.csv) |
 | **Waves 56–57** | Pre-Contact Origin & Glottographic Proof: 15th-c. 3D Tablet `D` Continuity (`HEAD→SUFF 93.8%, p=1.31e-10`; `Slot1→Slot3 100.0%`), Sproat Classifier (`H2/H1=0.448`, `β=0.654`), & `9` Dual-Function Rebus/Grammaticalized Picture-Words (`3, 9, 76, 1, 52, 8, 63, 40, 5`) | [`WAVES56_TO_57_ORIGIN_AND_GLOTTOGRAPHIC_PROOF.md`](analysis/WAVES56_TO_57_ORIGIN_AND_GLOTTOGRAPHIC_PROOF.md) | [`WAVE56`](data/WAVE56_PRECONTACT_GRAMMAR_CONTINUITY.csv) · [`WAVE57`](data/WAVE57_GLOTTOGRAPHIC_AND_REBUS_AUDIT.csv) |
 | **Waves 58–59** | Inflectional Suffix Paradigm Decoding (`11/15` Slot-3 pairs `99.3%` mutually exclusive; Concord `3/10/6/40/9` vs Class-Locked `1/63/76/8/5`) & Complete 13-Tablet Discourse Genre Map (Recto→Verso shift $\chi^2=10.84, p=0.028$; `G` `3→76`, `H` `Prose→10`) | [`WAVES58_TO_59_SUFFIX_PARADIGM_AND_DISCOURSE_MAP.md`](analysis/WAVES58_TO_59_SUFFIX_PARADIGM_AND_DISCOURSE_MAP.md) | [`WAVE58`](data/WAVE58_SUFFIX_PARADIGM_DECODING.csv) · [`WAVE59`](data/WAVE59_TABLET_DISCOURSE_GENRE_MAP.csv) |
+| **Waves 60–61** | Cross-Tablet Stanza Genealogy (`252` linked pairs, `106` cross-family 3-block echoes, `z=+14.45, p=0.0050`, `A↔R:9`) & Multi-Feature CV Allograph Audit (`126`-dim HOG/Grid AUROC `0.5818`, `600↔670` & `065↔095`) + Open-Source `rongorongo_lab.py` & Interactive Explorer | [`WAVES60_TO_61_STANZA_GENEALOGY_AND_CV_CLUSTERING.md`](analysis/WAVES60_TO_61_STANZA_GENEALOGY_AND_CV_CLUSTERING.md) | [`WAVE60`](data/WAVE60_STANZA_GENEALOGY_NETWORK.csv) · [`WAVE61`](data/WAVE61_CV_ALLOGRAPH_CLUSTERING.csv) · [`rongorongo_lab.py`](rongorongo_lab.py) |
 - **Waves 1–6 (Paleography, Solvers & Corpora):** `WAVE6_SCRIBAL_LINEWRAP_TOPICS.csv` · `STAFF_HONOLULU_T_COMPARISON.csv` · `CALENDAR_PERIODICITY_LAYOUT_SCAN.csv` · `ABUGIDA_SUBGLYPH_HYPOTHESIS_TEST.csv` · `HMM_POS_GRAMMAR_ALIGNMENT.csv` · `GRAMMAR_TRIGRAM_SOLVER_RESULTS.csv` · `SCRIBAL_CONFUSION_MATRIX_CEIPP.csv` · `METORO_1874_ALIGNMENT_AUDIT.csv` · `KOBER_MORPHOSYNTACTIC_PARADIGMS.csv` · `PHONETIC_SOLVER_EXHAUSTION_AUDIT.csv` · `NON_MAORI_POLYNESIAN_BENCHMARK.csv` · `SYLLABARY_REDUCTION_55_CLUSTERS.csv` · `VISUAL_DISTRIBUTIONAL_GLYPH_PAIRS.csv` · `TABLET_STEMMATOLOGY_NETWORK.csv` · `DAMAGED_GLYPH_RESTORATIONS_CEIPP.csv` · `MAMARI_CALENDAR_SEQUENCE_AUDIT.csv` · `PARALLEL_PASSAGES_CEIPP.csv` · `ALLOGRAPH_CANDIDATES_CEIPP.csv` · `TABLET_TYPOLOGY_CEIPP.csv` · `ROUSSEL_1908_LEXICON_EXTRACTED.csv`
