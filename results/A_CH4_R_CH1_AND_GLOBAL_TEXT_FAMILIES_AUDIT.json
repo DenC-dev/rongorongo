@@ -1,0 +1,450 @@
+{
+  "n_chapters_scanned": 45,
+  "n_cross_tablet_pairs_scanned": 906,
+  "a_ch4_vs_r_ch1": {
+    "a_ch4_range": "Aa06-Ab03 (n=428)",
+    "r_ch1_range": "Ra01-Rb05 (n=265)",
+    "shared_3stems_vs_null": {
+      "observed": 4,
+      "null_mean": 0.38,
+      "null_sd": 0.64,
+      "z": 5.66,
+      "emp_p": 0.001
+    },
+    "shared_4stems_vs_null": {
+      "observed": 2,
+      "null_mean": 0.0,
+      "null_sd": 0.05,
+      "z": 36.51,
+      "emp_p": 0.001
+    },
+    "shared_3stems": [
+      "2 - 20 - 80",
+      "20 - 20 - 80",
+      "20 - 80 - 4",
+      "80 - 4 - 1.9.5"
+    ],
+    "shared_4stems": [
+      "2 - 20 - 80 - 4",
+      "20 - 20 - 80 - 4"
+    ],
+    "top_10_enriched_shared_stems": [
+      {
+        "stem": "80",
+        "ar_count": 12,
+        "a_count": 8,
+        "r_count": 4,
+        "rest_count": 6,
+        "log2_fc": 4.49
+      },
+      {
+        "stem": "1.9.5",
+        "ar_count": 5,
+        "a_count": 3,
+        "r_count": 2,
+        "rest_count": 3,
+        "log2_fc": 4.2
+      },
+      {
+        "stem": "25",
+        "ar_count": 7,
+        "a_count": 6,
+        "r_count": 1,
+        "rest_count": 13,
+        "log2_fc": 2.7
+      },
+      {
+        "stem": "20",
+        "ar_count": 21,
+        "a_count": 10,
+        "r_count": 11,
+        "rest_count": 65,
+        "log2_fc": 1.94
+      },
+      {
+        "stem": "93",
+        "ar_count": 7,
+        "a_count": 6,
+        "r_count": 1,
+        "rest_count": 31,
+        "log2_fc": 1.48
+      },
+      {
+        "stem": "254",
+        "ar_count": 9,
+        "a_count": 7,
+        "r_count": 2,
+        "rest_count": 46,
+        "log2_fc": 1.26
+      },
+      {
+        "stem": "4",
+        "ar_count": 38,
+        "a_count": 22,
+        "r_count": 16,
+        "rest_count": 198,
+        "log2_fc": 1.18
+      },
+      {
+        "stem": "306",
+        "ar_count": 7,
+        "a_count": 4,
+        "r_count": 3,
+        "rest_count": 43,
+        "log2_fc": 1.01
+      },
+      {
+        "stem": "280",
+        "ar_count": 17,
+        "a_count": 11,
+        "r_count": 6,
+        "rest_count": 106,
+        "log2_fc": 0.94
+      },
+      {
+        "stem": "40",
+        "ar_count": 16,
+        "a_count": 4,
+        "r_count": 12,
+        "rest_count": 102,
+        "log2_fc": 0.91
+      }
+    ]
+  },
+  "global_cross_tablet_chapter_hits_count": 27,
+  "top_20_cross_tablet_chapter_pairs": [
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "G_ch1 (Gr01-Gr07)",
+      "shared_3stems": 7,
+      "shared_4stems": 5,
+      "sample_4stems": [
+        "1 - 380 - 280 - 1",
+        "1 - 47 - 1 - 380",
+        "380 - 88 - 1 - 47",
+        "47 - 1 - 380 - 280",
+        "88 - 1 - 47 - 1"
+      ],
+      "sample_3stems": [
+        "1 - 380 - 280",
+        "1 - 47 - 1",
+        "1 - 522 - 380",
+        "380 - 280 - 1",
+        "380 - 88 - 1"
+      ]
+    },
+    {
+      "ch1": "H_ch5 (Hv11-Hv12)",
+      "ch2": "R_ch1 (Ra01-Rb05)",
+      "shared_3stems": 6,
+      "shared_4stems": 5,
+      "sample_4stems": [
+        "27 - 77 - 34 - 4",
+        "34 - 4 - 522 - 700",
+        "4 - 522 - 700 - 400",
+        "522 - 700 - 400 - 59",
+        "77 - 34 - 4 - 522"
+      ],
+      "sample_3stems": [
+        "27 - 77 - 34",
+        "34 - 4 - 522",
+        "4 - 522 - 700",
+        "522 - 700 - 400",
+        "700 - 400 - 59"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "R_ch1 (Ra01-Rb05)",
+      "shared_3stems": 7,
+      "shared_4stems": 4,
+      "sample_4stems": [
+        "1 - 561 - 700 - 280",
+        "1.9 - 755 - 50 - 5",
+        "4 - 522 - 700 - 400",
+        "522 - 700 - 400 - 59"
+      ],
+      "sample_3stems": [
+        "1 - 561 - 700",
+        "1.9 - 755 - 50",
+        "4 - 522 - 700",
+        "522 - 700 - 400",
+        "561 - 700 - 280"
+      ]
+    },
+    {
+      "ch1": "C_ch3 (Ca14-Cb04)",
+      "ch2": "N_ch2 (Na03-Na05)",
+      "shared_3stems": 4,
+      "shared_4stems": 3,
+      "sample_4stems": [
+        "1 - 280 - 1 - 280",
+        "1 - 380 - 280 - 1",
+        "380 - 280 - 1 - 280"
+      ],
+      "sample_3stems": [
+        "1 - 280 - 1",
+        "1 - 380 - 280",
+        "280 - 1 - 280",
+        "380 - 280 - 1"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "N_ch2 (Na03-Na05)",
+      "shared_3stems": 6,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "1 - 380 - 280 - 1",
+        "380 - 280 - 1 - 280"
+      ],
+      "sample_3stems": [
+        "1 - 2 - 34",
+        "1 - 380 - 280",
+        "2 - 34 - 2",
+        "280 - 1 - 280",
+        "380 - 200 - 70"
+      ]
+    },
+    {
+      "ch1": "A_ch4 (Aa06-Ab03)",
+      "ch2": "R_ch1 (Ra01-Rb05)",
+      "shared_3stems": 4,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "2 - 20 - 80 - 4",
+        "20 - 20 - 80 - 4"
+      ],
+      "sample_3stems": [
+        "2 - 20 - 80",
+        "20 - 20 - 80",
+        "20 - 80 - 4",
+        "80 - 4 - 1.9.5"
+      ]
+    },
+    {
+      "ch1": "A_ch5 (Ab03-Ab08)",
+      "ch2": "C_ch4 (Cb04-Cb11)",
+      "shared_3stems": 4,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "2 - 5 - 2 - 208",
+        "4 - 2 - 4 - 2"
+      ],
+      "sample_3stems": [
+        "2 - 4 - 2",
+        "2 - 5 - 2",
+        "4 - 2 - 4",
+        "5 - 2 - 208"
+      ]
+    },
+    {
+      "ch1": "H_ch3 (Hr06-Hv08)",
+      "ch2": "S_ch4 (Sb03-Sb04)",
+      "shared_3stems": 4,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "1 - 22 - 700 - 2",
+        "22 - 700 - 2 - 1"
+      ],
+      "sample_3stems": [
+        "1 - 22 - 700",
+        "22 - 700 - 2",
+        "700 - 2 - 1",
+        "700 - 700 - 700"
+      ]
+    },
+    {
+      "ch1": "C_ch3 (Ca14-Cb04)",
+      "ch2": "E_ch4 (Er08-Ev06)",
+      "shared_3stems": 3,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "1 - 380 - 280 - 1",
+        "380 - 280 - 1 - 280"
+      ],
+      "sample_3stems": [
+        "1 - 380 - 280",
+        "280 - 1 - 280",
+        "380 - 280 - 1"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "H_ch5 (Hv11-Hv12)",
+      "shared_3stems": 3,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "4 - 522 - 700 - 400",
+        "522 - 700 - 400 - 59"
+      ],
+      "sample_3stems": [
+        "4 - 522 - 700",
+        "522 - 700 - 400",
+        "700 - 400 - 59"
+      ]
+    },
+    {
+      "ch1": "H_ch1 (Hr01-Hr04)",
+      "ch2": "R_ch1 (Ra01-Rb05)",
+      "shared_3stems": 3,
+      "shared_4stems": 2,
+      "sample_4stems": [
+        "50 - 5 - 2 - 1",
+        "755 - 50 - 5 - 2"
+      ],
+      "sample_3stems": [
+        "5 - 2 - 1",
+        "50 - 5 - 2",
+        "755 - 50 - 5"
+      ]
+    },
+    {
+      "ch1": "A_ch5 (Ab03-Ab08)",
+      "ch2": "C_ch1 (Ca01-Ca06)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "5 - 2 - 2 - 2"
+      ],
+      "sample_3stems": [
+        "1 - 280 - 1",
+        "2 - 2 - 2",
+        "5 - 2 - 2"
+      ]
+    },
+    {
+      "ch1": "C_ch3 (Ca14-Cb04)",
+      "ch2": "G_ch1 (Gr01-Gr07)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "1 - 380 - 280 - 1"
+      ],
+      "sample_3stems": [
+        "1 - 380 - 280",
+        "380 - 280 - 1",
+        "380 - 90 - 1"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "H_ch1 (Hr01-Hr04)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "700 - 280 - 1 - 7"
+      ],
+      "sample_3stems": [
+        "280 - 1 - 7",
+        "700 - 280 - 1",
+        "755 - 50 - 5"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "H_ch3 (Hr06-Hv08)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "2 - 760 - 50 - 2"
+      ],
+      "sample_3stems": [
+        "2 - 760 - 50",
+        "34 - 700 - 204",
+        "760 - 50 - 2"
+      ]
+    },
+    {
+      "ch1": "E_ch4 (Er08-Ev06)",
+      "ch2": "S_ch1 (Sa01-Sa04)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "10 - 1 - 6 - 1"
+      ],
+      "sample_3stems": [
+        "1 - 1 - 380",
+        "1 - 6 - 1",
+        "10 - 1 - 6"
+      ]
+    },
+    {
+      "ch1": "G_ch1 (Gr01-Gr07)",
+      "ch2": "N_ch2 (Na03-Na05)",
+      "shared_3stems": 3,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "1 - 380 - 280 - 1"
+      ],
+      "sample_3stems": [
+        "1 - 1 - 522",
+        "1 - 380 - 280",
+        "380 - 280 - 1"
+      ]
+    },
+    {
+      "ch1": "B_ch4 (Bv08-Bv11)",
+      "ch2": "G_ch1 (Gr01-Gr07)",
+      "shared_3stems": 2,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "260 - 4.711 - 260 - 4.711"
+      ],
+      "sample_3stems": [
+        "260 - 4.711 - 260",
+        "4.711 - 260 - 4.711"
+      ]
+    },
+    {
+      "ch1": "B_ch5 (Bv11-Bv12)",
+      "ch2": "G_ch1 (Gr01-Gr07)",
+      "shared_3stems": 2,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "4 - 522 - 700.400 - 59"
+      ],
+      "sample_3stems": [
+        "4 - 522 - 700.400",
+        "522 - 700.400 - 59"
+      ]
+    },
+    {
+      "ch1": "E_ch2 (Er05-Er06)",
+      "ch2": "H_ch3 (Hr06-Hv08)",
+      "shared_3stems": 2,
+      "shared_4stems": 1,
+      "sample_4stems": [
+        "200.53 - 200 - 53 - 17"
+      ],
+      "sample_3stems": [
+        "200 - 53 - 17",
+        "200.53 - 200 - 53"
+      ]
+    }
+  ],
+  "canonical_text_families_connected_components": [
+    [
+      "A_ch4",
+      "B_ch4",
+      "B_ch5",
+      "C_ch3",
+      "E_ch2",
+      "E_ch4",
+      "G_ch1",
+      "H_ch1",
+      "H_ch3",
+      "H_ch5",
+      "N_ch2",
+      "R_ch1",
+      "S_ch1",
+      "S_ch2",
+      "S_ch4"
+    ],
+    [
+      "A_ch5",
+      "C_ch1",
+      "C_ch4"
+    ]
+  ]
+}

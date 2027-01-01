@@ -1,0 +1,315 @@
+{
+  "per_tablet_380_stats": {
+    "C": {
+      "n_blocks": 131,
+      "n_380": 13,
+      "rate_pct": 9.92,
+      "n_gaps": 12,
+      "median_gap": 5.5,
+      "mean_gap": 9.08,
+      "short_gaps_le4": 3
+    },
+    "E": {
+      "n_blocks": 297,
+      "n_380": 22,
+      "rate_pct": 7.41,
+      "n_gaps": 21,
+      "median_gap": 5,
+      "mean_gap": 6.19,
+      "short_gaps_le4": 10
+    },
+    "G": {
+      "n_blocks": 206,
+      "n_380": 30,
+      "rate_pct": 14.56,
+      "n_gaps": 29,
+      "median_gap": 4,
+      "mean_gap": 4,
+      "short_gaps_le4": 21
+    },
+    "N": {
+      "n_blocks": 60,
+      "n_380": 6,
+      "rate_pct": 10.0,
+      "n_gaps": 5,
+      "median_gap": 7,
+      "mean_gap": 7.2,
+      "short_gaps_le4": 1
+    }
+  },
+  "total_clique_380": 71,
+  "total_outside_380": 21,
+  "clique_380_suffix_profile": {
+    "1": 36,
+    "1.3": 28,
+    "1.10": 5,
+    "BARE": 2
+  },
+  "clique_380_top_blocks": [
+    [
+      "380.1",
+      36
+    ],
+    [
+      "380.1.3",
+      28
+    ],
+    [
+      "380.1.10",
+      5
+    ],
+    [
+      "380",
+      2
+    ]
+  ],
+  "outside_380_suffix_profile": {
+    "1": 11,
+    "BARE": 7,
+    "61": 2,
+    "1.10": 1
+  },
+  "inter_380_gap_distribution": {
+    "2": 7,
+    "3": 12,
+    "4": 16,
+    "5": 9,
+    "6": 9,
+    "7": 4,
+    "8": 3,
+    "9": 2,
+    "10": 1,
+    "13": 1,
+    "14": 1,
+    "22": 1,
+    "49": 1
+  },
+  "periodicity_vs_1000x_null": {
+    "n_gaps": 67,
+    "mean_gap": 5.84,
+    "median_gap": 4,
+    "obs_cv": 1.059,
+    "null_cv_mean": 0.97,
+    "cv_z": 0.81,
+    "cv_emp_p_more_periodic": 0.8102,
+    "obs_adjacent_380_380": 0,
+    "null_adjacent_mean": 7.47,
+    "adjacent_z": -3.09,
+    "adjacent_emp_p_repulsion": 0.001,
+    "obs_gaps_le4": 35,
+    "null_gaps_le4_mean": 24.93,
+    "gaps_le4_z": 3.13
+  },
+  "slot_entropy_around_380": {
+    "-2": {
+      "n": 70,
+      "obs_entropy_bits": 5.177,
+      "null_mean_bits": 5.068,
+      "null_sd_bits": 0.191,
+      "z": 0.57,
+      "emp_p_lower_entropy": 0.7003,
+      "top_8_stems": [
+        [
+          "380",
+          7
+        ],
+        [
+          "607",
+          4
+        ],
+        [
+          "1",
+          4
+        ],
+        [
+          "2",
+          4
+        ],
+        [
+          "6",
+          3
+        ],
+        [
+          "7",
+          3
+        ],
+        [
+          "47",
+          3
+        ],
+        [
+          "280",
+          3
+        ]
+      ]
+    },
+    "-1": {
+      "n": 70,
+      "obs_entropy_bits": 5.015,
+      "null_mean_bits": 5.093,
+      "null_sd_bits": 0.194,
+      "z": -0.4,
+      "emp_p_lower_entropy": 0.3347,
+      "top_8_stems": [
+        [
+          "1",
+          16
+        ],
+        [
+          "700",
+          2
+        ],
+        [
+          "53",
+          2
+        ],
+        [
+          "580",
+          2
+        ],
+        [
+          "522",
+          2
+        ],
+        [
+          "400",
+          2
+        ],
+        [
+          "371",
+          2
+        ],
+        [
+          "66",
+          2
+        ]
+      ]
+    },
+    "1": {
+      "n": 71,
+      "obs_entropy_bits": 5.386,
+      "null_mean_bits": 5.1,
+      "null_sd_bits": 0.196,
+      "z": 1.46,
+      "emp_p_lower_entropy": 0.9211,
+      "top_8_stems": [
+        [
+          "280",
+          5
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "607",
+          4
+        ],
+        [
+          "90",
+          3
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "88",
+          3
+        ],
+        [
+          "200",
+          3
+        ],
+        [
+          "207",
+          2
+        ]
+      ]
+    },
+    "2": {
+      "n": 71,
+      "obs_entropy_bits": 5.098,
+      "null_mean_bits": 5.094,
+      "null_sd_bits": 0.196,
+      "z": 0.02,
+      "emp_p_lower_entropy": 0.5095,
+      "top_8_stems": [
+        [
+          "1",
+          12
+        ],
+        [
+          "380",
+          7
+        ],
+        [
+          "67",
+          2
+        ],
+        [
+          "40",
+          2
+        ],
+        [
+          "70",
+          2
+        ],
+        [
+          "522",
+          2
+        ],
+        [
+          "19",
+          2
+        ],
+        [
+          "684",
+          2
+        ]
+      ]
+    },
+    "3": {
+      "n": 71,
+      "obs_entropy_bits": 4.582,
+      "null_mean_bits": 5.106,
+      "null_sd_bits": 0.194,
+      "z": -2.7,
+      "emp_p_lower_entropy": 0.007,
+      "top_8_stems": [
+        [
+          "380",
+          12
+        ],
+        [
+          "1",
+          11
+        ],
+        [
+          "280",
+          6
+        ],
+        [
+          "607",
+          3
+        ],
+        [
+          "6",
+          2
+        ],
+        [
+          "7",
+          2
+        ],
+        [
+          "50",
+          2
+        ],
+        [
+          "47",
+          2
+        ]
+      ]
+    }
+  }
+}

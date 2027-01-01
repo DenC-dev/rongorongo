@@ -1,0 +1,191 @@
+{
+  "total_rongorongo_stems": 8801,
+  "rongorongo_vs_null": {
+    "X_X": {
+      "observed": 376,
+      "rate_per_1k": 42.72,
+      "null_mean": 128.57,
+      "null_sd": 10.96,
+      "z": 22.58,
+      "emp_p": 0.001
+    },
+    "X_X_X": {
+      "observed": 55,
+      "rate_per_1k": 6.25,
+      "null_mean": 4.75,
+      "null_sd": 2.28,
+      "z": 21.99,
+      "emp_p": 0.001
+    },
+    "AB_AB": {
+      "observed": 92,
+      "rate_per_1k": 10.45,
+      "null_mean": 1.84,
+      "null_sd": 1.34,
+      "z": 67.53,
+      "emp_p": 0.001
+    }
+  },
+  "graphic_class_of_XX": {
+    "xx_fig": 127,
+    "xx_geo": 249,
+    "xx_fig_pct": 33.78,
+    "baseline_fig_pct": 42.02
+  },
+  "top_15_reduplicating_stems": [
+    [
+      "2",
+      38
+    ],
+    [
+      "40",
+      29
+    ],
+    [
+      "1",
+      24
+    ],
+    [
+      "700",
+      21
+    ],
+    [
+      "22",
+      17
+    ],
+    [
+      "4",
+      15
+    ],
+    [
+      "90",
+      13
+    ],
+    [
+      "200",
+      10
+    ],
+    [
+      "20",
+      8
+    ],
+    [
+      "48",
+      8
+    ],
+    [
+      "400",
+      8
+    ],
+    [
+      "5",
+      7
+    ],
+    [
+      "430",
+      6
+    ],
+    [
+      "76",
+      6
+    ],
+    [
+      "440",
+      5
+    ]
+  ],
+  "spoken_rapanui_oral_benchmark": {
+    "n_words": 7190,
+    "adjacent_X_X": 121,
+    "adjacent_X_X_per_1k": 16.83,
+    "adjacent_X_X_X": 3,
+    "adjacent_AB_AB": 33,
+    "adjacent_AB_AB_per_1k": 4.59,
+    "word_internal_full_redup": 224,
+    "word_internal_full_redup_per_1k": 31.15,
+    "combined_redup_per_1k": 47.98
+  },
+  "suffix_specific_identical_stem_chaining": {
+    "1": {
+      "total_same_sfx_chains": 3,
+      "identical_stem_chains": 2,
+      "distinct_stem_chains": 1,
+      "identical_stem_pct": 66.7,
+      "null_identical_mean": 1.4,
+      "z": 0.79,
+      "emp_p": 0.4565
+    },
+    "10": {
+      "total_same_sfx_chains": 21,
+      "identical_stem_chains": 13,
+      "distinct_stem_chains": 8,
+      "identical_stem_pct": 61.9,
+      "null_identical_mean": 4.12,
+      "z": 6.6,
+      "emp_p": 0.001
+    },
+    "3": {
+      "total_same_sfx_chains": 58,
+      "identical_stem_chains": 8,
+      "distinct_stem_chains": 50,
+      "identical_stem_pct": 13.8,
+      "null_identical_mean": 1.82,
+      "z": 4.71,
+      "emp_p": 0.001
+    },
+    "549": {
+      "total_same_sfx_chains": 1,
+      "identical_stem_chains": 0,
+      "distinct_stem_chains": 1,
+      "identical_stem_pct": 0.0,
+      "null_identical_mean": 0,
+      "z": 0.0,
+      "emp_p": 1.0
+    },
+    "6": {
+      "total_same_sfx_chains": 16,
+      "identical_stem_chains": 6,
+      "distinct_stem_chains": 10,
+      "identical_stem_pct": 37.5,
+      "null_identical_mean": 3.01,
+      "z": 1.87,
+      "emp_p": 0.0669
+    },
+    "61": {
+      "total_same_sfx_chains": 2,
+      "identical_stem_chains": 2,
+      "distinct_stem_chains": 0,
+      "identical_stem_pct": 100.0,
+      "null_identical_mean": 0.39,
+      "z": 3.11,
+      "emp_p": 0.016
+    },
+    "63": {
+      "total_same_sfx_chains": 4,
+      "identical_stem_chains": 1,
+      "distinct_stem_chains": 3,
+      "identical_stem_pct": 25.0,
+      "null_identical_mean": 0.44,
+      "z": 0.96,
+      "emp_p": 0.3936
+    },
+    "74": {
+      "total_same_sfx_chains": 6,
+      "identical_stem_chains": 1,
+      "distinct_stem_chains": 5,
+      "identical_stem_pct": 16.7,
+      "null_identical_mean": 0.34,
+      "z": 1.31,
+      "emp_p": 0.3237
+    },
+    "76": {
+      "total_same_sfx_chains": 23,
+      "identical_stem_chains": 4,
+      "distinct_stem_chains": 19,
+      "identical_stem_pct": 17.4,
+      "null_identical_mean": 0.77,
+      "z": 3.59,
+      "emp_p": 0.01
+    }
+  }
+}

@@ -179,5 +179,22 @@ Reproducible computational cross-checks of four primary Rongorongo structural/ep
   - **4-tablet canonical `380`-litany clique (`four_tablet_clique_alignment_audit.py`, `620` blocks across `C_ch3, E_ch4, G_ch1, N_ch2`):** Shared 3-stem formulas hit `14` vs. `4.15 ± 1.92` (`Z = +5.13, emp_p = 0.001`), 4-stem formulas hit `7` vs. `0.19 ± 0.45` (**`Z = +15.20, emp_p = 0.001`**), and `5` 5-stem passages match verbatim. **Stem `380`** concentrates **`70/92 (76.1%)`** of its entire corpus occurrences inside this 4-tablet clique (**`log2FC = +5.39`**), anchoring the exact 4-tablet parallel **`1 - 380 - 280 - 1`** (`Ev04@4`, `Gr05@19`, `Ca14@13`, `Na03@1`), the 3-tablet 5-stem parallel `1 - 380 - 280 - 1 - 280` (`E, C, N`), and the `E ↔ G` 8-stem parallel `380 - 88 - 1 - 47 - 1 - 380 - 280 - 1` (`Ev04@0..7` ↔ `Gr05@15..22`).
   - **Keiti `Er01–Er05` second-calendar hypothesis falsified (`keiti_crescent_chapter_audit.py`):** Despite `10.1%` crescent (`41`) density (`20/198`, `85.0%` bare) and paired adjacency (`7` vs. `1.94`, `Z = +4.05, emp_p = 0.004`), Keiti `Er01–Er05` has `max_run = 2` (vs. Mamari's `8, 6, 6, 4`), only `3.2%` Mamari-calendar marker flanking (vs. `24.3%`), and **`cos = 0.0274`** flanking similarity to `Ca06–Ca09`, embedded instead in a `200 / 63 / 28 / 4 / 430` frame. All non-`Ca06–Ca09` crescent clusters (`Cb11–Cb14`, `Ra01–Rb05`, `Hv10–Hv12`) diverge from Mamari's calendar ecology (`cos = 0.0274–0.1579`), proving sign `41` is polyfunctional across genres.
 
-## 18. Remaining Acquisition Queue
+## 18. Wave 71 (Frontier Wave 10) — `380.1` Cadenced Refrain Grammar & Exhaustive Global Text-Family Map
+- **Scripts:** `litany_380_stanza_template_audit.py`, `a_ch4_r_ch1_and_global_text_families_audit.py`.
+- **Key Verified Findings (Wave 71):**
+  - **`380.1` refrain grammar (`litany_380_stanza_template_audit.py`):** `69/71 (97.2%)` clique `380` tokens carry `.1`, show total self-repulsion (`0` adjacent vs. `7.47` null, `Z = -3.09, p = 0.001`), space at `median = 4` blocks (`mean = 5.84`), precede open content (`slot +1 H = 5.386`), and drop sharply in entropy at `slot +3` (`H = 4.582` vs. `5.106`, `Z = -2.70, p = 0.0070`).
+  - **`A_ch4 ↔ R_ch1` & 906-pair global scan (`a_ch4_r_ch1_and_global_text_families_audit.py`):** `A_ch4 ↔ R_ch1` shares `4` 3-stems (`Z = +5.66`) and `2` 4-stems (`Z = +36.51, p = 0.001`), anchored by stem `80` (`log2FC = +4.49`). Globally, `27` cross-tablet chapter pairs connect 9 of 10 major deduplicated tablets (`A, B, C, E, G, H, N, R, S` — all except Staff `I`) into two canonical text webs.
+
+## 19. Wave 72 (Frontier Wave 11) — Reduplication Grammar, Compound Lexicalization & Heaps' Law Twin
+- **Scripts:** `reduplication_grammar_and_polynesian_match_audit.py`, `hapax_compositionality_and_sign_productivity_audit.py`.
+- **Key Verified Findings (Wave 72):**
+  - **Reduplication match (`reduplication_grammar_and_polynesian_match_audit.py`):** Rongorongo stripped stems (`X-X = 42.72/1k, Z = +22.58`; `X-X-X = 6.25/1k, Z = +21.99`; `AB-AB = 10.45/1k, Z = +67.53`, all `p = 0.001`) match spoken Rapa Nui's combined adjacent + word-internal full reduplication (`47.98/1k`); `.10 → .10` is `61.9%` identical-stem (`Z = +6.60`) vs. `.3 → .3`'s `13.8%`.
+  - **Lexicalized compounds & Heaps' Law twin (`hapax_compositionality_and_sign_productivity_audit.py`):** 2-atom stems (`V = 721` vs. null `894.04`, `Z = -21.51, p = 0.001`) are tightly lexicalized. Heaps' Law `β` and Good-Turing unseen mass match spoken Rapa Nui words almost identically (`β = 0.6491`, unseen `9.21%` vs. Rapa Nui words `β = 0.6438`, unseen `9.49%` vs. CV syllables `β = 0.1974`, unseen `0.17%`).
+
+## 20. Wave 73 (Frontier Wave 12) — Information-Theoretic Decipherment Ceiling
+- **Script:** `information_theoretic_decipherment_ceiling_audit.py`.
+- **Key Verified Findings (Wave 73):**
+  - Only `141` stripped stems (`10.2%` of types, `74.0%` of tokens) appear `>= 10×` and `39` (`49.4%` of tokens) appear `>= 50×`, with `58.6%` hapax types (`9.21%` unseen mass). Excess mutual information in Rongorongo stripped stems (`exMI(1) = 0.256, exMI(2) = 0.223, exMI(5) = 0.105` bits) is less than half that of spoken Rapa Nui oral words (`0.658, 0.524, 0.299` bits), quantifying the exact corpus-internal identifiability boundary beyond which phonetic readings require external bilingual/ethnographic anchors.
+
+## 21. Remaining Acquisition Queue
 - **Wieczorek (2025):** *Waka Kuaka | JPS* 134(3):343–392 (`10.15286/jps.134.3.343-392`), live URL `https://thepolynesiansociety.org/index.php/JPS/article/view/791` (subscriber-only; 10 high-confidence decipherments). Offprint request emailed to `wieczorek@chem.uw.edu.pl` on 2027-01-01; `scripts/wieczorek_2025_benchmark.py` is ready once obtained.
