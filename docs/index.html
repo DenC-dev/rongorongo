@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rongorongo Decipherment Project — Editorial Site &amp; Public Release</title>
+  <style>
+    :root {
+      --paper: #faf8f4;
+      --card: #ffffff;
+      --stone: #f3efe6;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e2dcd0;
+      --accent: #8b3a2b;
+      --sage: #2d6a4f;
+      --rust: #9a3412;
+      --slate: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    h1, h2, h3, .serif {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Cambria, serif;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    .hdr-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 0;
+    }
+    .brand { font-size: 1.25rem; color: var(--ink); margin: 0; }
+    .brand span { color: var(--accent); font-weight: 400; font-size: 0.9rem; margin-left: 8px; }
+    nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .nav-btn:hover { color: var(--ink); background: var(--stone); }
+    .nav-btn.active {
+      color: var(--ink);
+      background: var(--card);
+      border-color: var(--line);
+      font-weight: 600;
+    }
+    main { padding: 34px 0 64px; }
+    .view.hidden { display: none; }
+    .lead {
+      font-family: Georgia, serif;
+      font-size: 1.22rem;
+      line-height: 1.55;
+      color: #292524;
+      max-width: 780px;
+      margin: 0 0 24px;
+    }
+    .kicker {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h2 { font-size: 1.65rem; margin: 0 0 12px; }
+    h3 { font-size: 1.12rem; margin: 0 0 8px; }
+    .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 16px; margin: 22px 0; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; margin: 20px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .stone-box {
+      background: var(--stone);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--stone);
+      color: var(--muted);
+    }
+    .pill.ok { background: #ecfdf5; color: var(--sage); border-color: #a7f3d0; }
+    .pill.warn { background: #fff7ed; color: var(--rust); border-color: #fed7aa; }
+    .btn {
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--stone); }
+    .btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn.accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .block-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+    .slot-box {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      border-radius: 8px;
+      padding: 10px 14px;
+      min-width: 112px;
+      text-align: center;
+    }
+    .slot-num { font-size: 0.7rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+    .slot-code { font-size: 1.15rem; font-weight: 700; margin: 3px 0; }
+    .slot-role { font-size: 0.75rem; color: var(--muted); }
+    textarea {
+      width: 100%;
+      background: var(--paper);
+      border: 1px solid #d6cfc2;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      color: var(--ink);
+      resize: vertical;
+    }
+    .tablet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+    .tablet-tile {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .tablet-tile:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .tablet-tile.selected { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(139, 58, 43, 0.14); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: var(--stone); }
+    .timeline { border-left: 2px solid var(--line); padding-left: 18px; margin: 16px 0; }
+    .tl-item { position: relative; margin-bottom: 18px; }
+    .tl-item::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      position: absolute;
+      left: -24px;
+      top: 6px;
+    }
+    .tl-date { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
+    footer { border-top: 1px solid var(--line); padding: 20px 0; font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hdr-inner">
+      <h1 class="brand serif">Rongorongo Decipherment Project <span>DenC-dev/rongorongo</span></h1>
+      <nav aria-label="Site navigation">
+        <button class="nav-btn active" data-view="overview">Overview</button>
+        <button class="nav-btn" data-view="script">Script</button>
+        <button class="nav-btn" data-view="tablets">Tablets</button>
+        <button class="nav-btn" data-view="results">Results</button>
+        <button class="nav-btn" data-view="method">Method &amp; Record</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="view-overview" class="view">
+      <div class="kicker">Reproducible Computational Epigraphy · Rapa Nui · Swarm Audit 2026-12-31</div>
+      <h2>Testing what Rongorongo’s structure proves—and what remains undeciphered.</h2>
+      <p class="lead">
+        Rongorongo is the undeciphered carved script of Rapa Nui (Easter Island), surviving on 26 wooden objects with no known bilingual inscription. Mirroring the scholarly transparency of the Khitan Decipherment Project, this repository separates structural laws that survive deduplication, graphic-class stratification, and 5-fold cross-tablet validation from claims that collapsed or were falsified under audit.
+      </p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px">
+        <button class="btn accent jump-btn" data-jump="script">Explore How a Block Is Built →</button>
+        <button class="btn jump-btn" data-jump="tablets">Browse the 13 Core Tablets</button>
+        <button class="btn jump-btn" data-jump="results">Inspect the Audited Scorecard</button>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <div class="pill ok" style="margin-bottom:10px">Survived Every Control</div>
+          <h3>Cross-Validated Slot &amp; Boundary Laws</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">
+            In <span class="mono">DEDUP_10</span>, unsupervised 5-fold CV Bradley–Terry slot order hits <strong>80.9%</strong> (z = +15.77; <strong>76.2%</strong> unseen blocks; Tablet D <strong>89.7%</strong>). Pure <span class="mono">GEO→GEO</span> holds at <strong>83.2% / 67.6%</strong> unique, Harris branching entropy recovers <span class="mono">-</span> boundaries on <strong>10/10</strong> tablets (inverted polarity <span class="mono">BE_bwd 0.6352</span>), and cross-family echoes reach <strong>92</strong> types (z = +25.76).
+          </p>
+        </div>
+        <div class="card">
+          <div class="pill warn" style="margin-bottom:10px">Falsified or Retracted</div>
+          <h3>What Collapsed Under Audit</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">
+            W58 Slot-3 exclusion (<strong>99.13%</strong>) fails a position-preserving null (<strong>p = 0.964</strong>). All Metoro→particle phonetic rebus claims (<span class="mono">8=ai</span>, <span class="mono">5=hau</span>, <span class="mono">3</span>, <span class="mono">6</span>) and all 3 external phonetic grids failed controls. Sign <span class="mono">070</span> is suffix-like (<strong>EOS = 0.667</strong>), <span class="mono">1→3</span>/<span class="mono">9→5</span> collapsed, and Recto-vs.-Verso weakened to <strong>p = 0.0683</strong>.
+          </p>
+        </div>
+        <div class="card">
+          <div class="pill" style="margin-bottom:10px">Open Questions</div>
+          <h3>Where Computation Stops</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">
+            Tablet <span class="mono">D</span> proves grammatical uniformity (<strong>89.7%</strong> CV), not physical proof against old-wood driftwood reuse. <span class="mono">GEO→FIG</span> is resolved as <span class="mono">6/10→711</span> plus Horley circumfixes. Real-wood 3D/photo CV is needed beyond 1958 Barthel drawings (AUROC <strong>0.5818</strong>).
+          </p>
+        </div>
+      </div>
+
+      <div class="stone-box" style="margin-top:24px">
+        <div class="kicker" style="margin-bottom:4px">Public Repository Architecture (Khitan-Style Mirror)</div>
+        <div class="mono" style="font-size:0.8rem;color:var(--ink);line-height:1.8">
+          DenC-dev/rongorongo/<br>
+          ├── LICENSE · CITATION.cff · METHOD.md · DATED_RECORD.md · README.md<br>
+          ├── docs/index.html &nbsp;← Static GitHub Pages editorial site (zero CDN)<br>
+          ├── scripts/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← 6 zero-dependency stdlib audit pipelines + rongorongo_lab.py<br>
+          ├── data/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← DEDUP_10, UNIQUE_TYPES, and Swarm audit CSV/JSON outputs<br>
+          └── analysis/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← Canonical Swarm &amp; Dedup audits (+ archive/ for pre-audit waves)
+        </div>
+      </div>
+    </section>
+
+    <section id="view-script" class="view hidden">
+      <div class="kicker">Script Mechanics · Horley (2021) 126-Sign Encoding</div>
+      <h2>How a Compound Block Is Built</h2>
+      <p style="max-width:740px;color:var(--muted);margin-top:0">
+        Rongorongo combines standalone signs and fused compound blocks read left-to-right inside each ligature. Unsupervised 5-fold cross-tablet validation confirms monotonic slot ordering (<span class="mono">80.9%</span>) and reveals why <span class="mono">GEO→FIG</span> reversals are driven by bilateral-arm circumfixes and misbucketed Slot-3 sign <span class="mono">711</span>. Select a block below to inspect its structure.
+      </p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0">
+        <button class="btn active ex-btn" data-ex="root">1 Sign · 280 (Root)</button>
+        <button class="btn ex-btn" data-ex="geo2">2 Signs · 025.010 (GEO→GEO)</button>
+        <button class="btn ex-btn" data-ex="slot3">3 Signs · 009.006.003 (Slot 2→3)</button>
+        <button class="btn ex-btn" data-ex="figgeo">3 Signs · 200.006.003 (FIG→GEO)</button>
+        <button class="btn ex-btn" data-ex="geofig">Solved · 006.711 &amp; Circumfix (GEO→FIG)</button>
+      </div>
+
+      <div id="ex-panel" class="card"></div>
+
+      <div class="card" style="margin-top:20px">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px">
+          <div>
+            <h3 style="margin:0">Inspect a Raw Corpus Line</h3>
+            <div style="font-size:0.8rem;color:var(--muted)">Preloaded with verified <span class="mono">rongopy/ga_lstm/tablets/raw/D.csv</span> line <span class="mono">Db2</span>.</div>
+          </div>
+          <div style="display:flex;gap:6px">
+            <button class="btn line-preset" data-lp="db2">Reset D.csv Db2</button>
+            <button class="btn line-preset" data-lp="sample">Sample 6→3 / 10→3</button>
+          </div>
+        </div>
+        <label for="line-input" style="display:none">Raw Rongorongo line</label>
+        <textarea id="line-input" rows="2" class="mono">590-025.010-009.006.003-606s.003-081.006.003-670.003-095f.095f-606s-073.006-008-059f.006-522f-000!*</textarea>
+        <div id="line-out" class="block-row" style="margin-top:14px"></div>
+      </div>
+    </section>
+
+    <section id="view-tablets" class="view hidden">
+      <div class="kicker">Corpus Architecture · 10 Independent Tablets + 3 Parallel Copies</div>
+      <h2>Surviving Core Tablets</h2>
+      <p style="max-width:740px;color:var(--muted);margin-top:0">
+        Solid outlines mark the <strong>10 independent tablets (<span class="mono">DEDUP_10</span>)</strong> used for statistical inference and 5-fold / 10-tablet LOTO cross-validation. Dashed outlines mark parallel copies (<span class="mono">K</span> copying <span class="mono">G</span>; <span class="mono">P, Q</span> copying <span class="mono">H</span>), excluded from primary significance tests to prevent double-counting. Click any tablet to inspect its metadata.
+      </p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0">
+        <button class="btn active tfilter" data-tf="ALL">All 13 Core</button>
+        <button class="btn tfilter" data-tf="DEDUP">DEDUP_10 Independent (10)</button>
+        <button class="btn tfilter" data-tf="COPY">Parallel Copies K/P/Q (3)</button>
+      </div>
+
+      <div id="tablet-grid" class="tablet-grid"></div>
+      <div id="tablet-inspector" class="card"></div>
+    </section>
+
+    <section id="view-results" class="view hidden">
+      <div class="kicker">Audited Findings · SWARM_MASTER_SYNTHESIS_2026-12-31.md &amp; DEDUP_AUDIT</div>
+      <h2>What Survived vs. What Was Falsified</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px">
+        <button class="btn active rfilter" data-rf="ALL" id="rf-all">All Claims</button>
+        <button class="btn rfilter" data-rf="SURVIVES" id="rf-ok">Survived Controls</button>
+        <button class="btn rfilter" data-rf="WEAK" id="rf-weak">Falsified / Weakened / Open</button>
+      </div>
+      <div class="card" style="padding:0;overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Test / Structural Claim</th>
+              <th>ALL_13 / Raw</th>
+              <th>DEDUP_10 / CV</th>
+              <th>UNIQUE / Null</th>
+              <th>Graphic / Encoding Control</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="results-tbody"></tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top:28px">Matched-Granularity Typology: Rongorongo vs. Old Rapa Nui <em>Kaikai</em> Chants</h3>
+      <p style="font-size:0.86rem;color:var(--muted);margin-top:0">
+        Compound blocks track spoken <em>kaikai</em> words while Horley atoms sit between syllables and words. Harris branching entropy further reveals inverted branching polarity: Rongorongo is backward-branching (<span class="mono">BE_bwd = 0.6352 &gt;&gt; BE_fwd = 0.4996</span>) whereas <em>kaikai</em> is forward-branching (<span class="mono">BE_fwd = 0.6025 &gt; BE_bwd = 0.5372</span>).
+      </p>
+      <div class="card" style="padding:0;overflow-x:auto">
+        <table>
+          <thead>
+            <tr><th>Corpus</th><th>N</th><th>V</th><th>Heaps β</th><th>H1</th><th>H2</th><th>H2/H1</th><th>AA/1k</th><th>ABAB/1k</th><th>TTR@1k</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono"><strong>RR_blocks_DEDUP_10</strong></td><td class="mono">6,658</td><td class="mono">1,361</td><td class="mono">0.696</td><td class="mono">8.370</td><td class="mono">3.729</td><td class="mono"><strong>0.446</strong></td><td class="mono">41.60</td><td class="mono">11.11</td><td class="mono">0.351</td></tr>
+            <tr><td class="mono"><strong>Kaikai_words</strong></td><td class="mono">2,508</td><td class="mono">573</td><td class="mono">0.634</td><td class="mono">7.703</td><td class="mono">2.598</td><td class="mono"><strong>0.337</strong></td><td class="mono">11.56</td><td class="mono">6.78</td><td class="mono">0.365</td></tr>
+            <tr><td class="mono"><strong>RR_atoms_DEDUP_10</strong></td><td class="mono">10,209</td><td class="mono">125</td><td class="mono">0.134</td><td class="mono">5.941</td><td class="mono">4.880</td><td class="mono"><strong>0.821</strong></td><td class="mono">44.47</td><td class="mono"><strong>19.59</strong></td><td class="mono">0.094</td></tr>
+            <tr><td class="mono"><strong>Kaikai_syls</strong></td><td class="mono">4,985</td><td class="mono">49</td><td class="mono">0.078</td><td class="mono">5.057</td><td class="mono">4.231</td><td class="mono"><strong>0.837</strong></td><td class="mono">39.32</td><td class="mono"><strong>40.12</strong></td><td class="mono">0.047</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="view-method" class="view hidden">
+      <div class="kicker">Scientific Standard · METHOD.md &amp; DATED_RECORD.md</div>
+      <h2>Four Mandatory Controls</h2>
+      <div class="grid2">
+        <div class="card">
+          <h3>1. Deduplication (<span class="mono">DEDUP_10</span>)</h3>
+          <p style="font-size:0.86rem;color:var(--muted);margin:0">Exclude parallel copies <span class="mono">K</span> (<span class="mono">G–K</span>) and <span class="mono">P, Q</span> (<span class="mono">H–P–Q</span>) so copied passages are never counted as independent evidence.</p>
+        </div>
+        <div class="card">
+          <h3>2. Unique Block Types (<span class="mono">UNIQUE_TYPES</span>)</h3>
+          <p style="font-size:0.86rem;color:var(--muted);margin:0">Count each distinct compound block string once so stock formulas (<span class="mono">380.1.3</span>, <span class="mono">200.52</span>) cannot inflate binomial p-values.</p>
+        </div>
+        <div class="card">
+          <h3>3. Graphic-Class &amp; Encoding Stratification</h3>
+          <p style="font-size:0.86rem;color:var(--muted);margin:0">Stratify <span class="mono">FIG→GEO</span>, <span class="mono">GEO→GEO</span>, and <span class="mono">GEO→FIG</span> (<span class="mono">SAME_RAW</span> vs. <span class="mono">DIFF_RAW</span>) and verify across <span class="mono">Horley_2021</span>, <span class="mono">Barthel_Raw_Base</span>, and <span class="mono">phspaelti</span>.</p>
+        </div>
+        <div class="card">
+          <h3>4. Directionality (<span class="mono">Fwd &gt; Bwd</span>) &amp; Held-Out CV</h3>
+          <p style="font-size:0.86rem;color:var(--muted);margin:0">Test every model on reversed text, 5-fold / LOTO held-out tablets, and position-preserving Monte Carlo permutation nulls.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:26px">Dated Research Record</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-12-31 · Swarm Deep Audit &amp; Cross-Validated Synthesis (b6a8b47)</div>
+          <div style="font-size:0.88rem;color:var(--ink)">Five pure-stdlib scripts confirmed unsupervised 5-fold CV Bradley–Terry slot order (<strong>80.9%</strong>, z = +15.77; unseen blocks <strong>76.2%</strong>; Tablet D <strong>89.7%</strong>), resolved <span class="mono">GEO→FIG</span> as <span class="mono">6/10→711</span> + Horley circumfixes, and proved Barthel <span class="mono">-</span> boundaries on <strong>10/10</strong> tablets with inverted branching polarity vs. <em>kaikai</em>. Retracted W58 semantic taboo (position-preserving null <strong>p = 0.964</strong>), falsified all Metoro→particle rebuses and 3 external phonetic grids, and reclassified sign <span class="mono">070</span> as suffix-like (<strong>EOS = 0.667</strong>).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-12-31 · Dedup &amp; Graphic Control Audit</div>
+          <div style="font-size:0.88rem;color:var(--ink)">Re-ran Waves 42, 54, and 56–60 via <span class="mono">scripts/rerun_waves_dedup_audit.py</span>. Confirmed core 4-slot order (<span class="mono">90.7% / 85.5%</span> unique), <span class="mono">GEO→GEO</span> order (<span class="mono">83.2% / 67.6%</span>), and cross-family echoes (<span class="mono">92</span> types, z = +25.76). Retracted formula-inflated claims on <span class="mono">1→3</span> (<span class="mono">4:1</span>) and <span class="mono">9→5</span> (<span class="mono">4:0</span>).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-12-31 · Open-Source Parser, CV Baseline &amp; Pre-Phonetic Grammar</div>
+          <div style="font-size:0.88rem;color:var(--ink)">Released <span class="mono">rongorongo_lab.py</span> (<span class="mono">--self-test</span> passing), benchmarked 126-dim CV descriptors on 1958 Barthel drawings (<span class="mono">AUROC = 0.5818</span>), falsified blind SA (<span class="mono">Fwd &lt; Bwd</span>), the 2026 sub-glyph abugida claim, and <span class="mono">001 = te</span>, while verifying Animate (<span class="mono">+076</span>) vs. Inanimate (<span class="mono">+010</span>) morphology.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
+      <span>Rongorongo Decipherment Project · Public Release Edition (MIT / CC-BY-4.0)</span>
+      <span class="mono">Audited against DEDUP_10 · UNIQUE_TYPES · 5-Fold CV · Swarm 2026-12-31</span>
+    </div>
+  </footer>
+
+  <script>
+    const EXAMPLES = {
+      root: {
+        title: "Single-Sign Root — 280 (honu, turtle)",
+        note: "Concrete figurative root verified in Metoro (1874) pictorial alignment. Functions primarily as a standalone logogram root rather than a productive outer suffix.",
+        slots: [{n:"Sign 1", c:"280", r:"FIG · Standalone Root (pictorial: honu)"}]
+      },
+      geo2: {
+        title: "Pure Geometric Compound — 025.010 (GEO → GEO)",
+        note: "Both signs are geometric (1–99), removing the big-figure-plus-appendage drawing confound. Pure GEO→GEO HEAD→SUFF holds at 83.2% in DEDUP_10 and 67.6% by unique block type (p = 0.0034).",
+        slots: [{n:"1 · Head", c:"025", r:"GEO · Root (pure)"}, {n:"2 · Medial", c:"010", r:"GEO · Bound Inanimate"}]
+      },
+      slot3: {
+        title: "Three-Sign Geometric Stack — 009.006.003 (GEO → Slot 2 → Slot 3)",
+        note: "Attested verbatim on 15th-century Tablet D (Db2). The 6→3 ordering survives unique-type testing at 11:0 (p = 0.0010) in DEDUP_10, and sign 3 locks in Slot 3 Outer (3/59 unique, p = 1.7e-14). Metoro pictorial glosses do NOT imply phonetic rebuses.",
+        slots: [{n:"1 · Head", c:"009", r:"GEO · Head"}, {n:"2 · Slot 2", c:"006", r:"GEO · Medial Suffix"}, {n:"3 · Slot 3", c:"003", r:"GEO · Outer Suffix"}]
+      },
+      figgeo: {
+        title: "Figurative-Headed Block — 200.006.003 (FIG → GEO)",
+        note: "FIG→GEO slot ordering is 100% consistent across the corpus, reflecting both head-initial structure and the graphic convention of encoding large base figures before right-side appendages.",
+        slots: [{n:"1 · Head", c:"200", r:"FIG · Human Figure"}, {n:"2 · Slot 2", c:"006", r:"GEO · Medial"}, {n:"3 · Slot 3", c:"003", r:"GEO · Outer"}]
+      },
+      geofig: {
+        title: "GEO → FIG Reversal Solved — 006.711 &amp; Bilateral Circumfixes",
+        note: "Swarm Audit resolution: 100% of OK GEO→FIG pairs in DEDUP_10 (8/8) are 6/10→711 (711 is a pure Slot-3 outer suffix misbucketed as FIG because 711 ≥ 200). Of the 10 violations, 6/10 are SAME_RAW Horley bilateral-arm circumfix expansions (211, 214, 215, 252, 255 → X FIG X), and 4/10 are genuine DIFF_RAW sequences.",
+        slots: [{n:"1 · Left", c:"006", r:"GEO · Slot-2 Medial"}, {n:"2 · Right", c:"711", r:"Slot-3 Outer (misbucketed FIG)"}]
+      }
+    };
+
+    const TABLETS = [
+      {id:"A", name:"Tahua", wood:"European Ash Oar (19th c.)", lines:16, dedup:true, w:118, h:34, rv:"Recto: Prose (50%) · Verso: Prose (50%) · Aa7 colon-stack flip noted in phspaelti"},
+      {id:"B", name:"Aruku Kurenga", wood:"Pacific Rosewood (Thespesia)", lines:22, dedup:true, w:96, h:36, rv:"Recto: Prose (60%) · Verso: Prose (41.7%)"},
+      {id:"C", name:"Mamari", wood:"Pacific Rosewood (Thespesia)", lines:28, dedup:true, w:84, h:42, rv:"Recto: Couplet Hymn (35.7%) · Verso: Prose (42.9%) · Lunar Calendar (Rule C 30 nights in phspaelti C.xml)"},
+      {id:"D", name:"Echancrée", wood:"Podocarpus driftwood (~1450–1509 CE)", lines:14, dedup:true, w:76, h:34, rv:"Out-of-sample CV slot order: 89.7% (26/29, z=+3.96) despite 94.4% unseen blocks · Old-wood reuse remains open"},
+      {id:"E", name:"Keiti", wood:"Native wood (destroyed 1914)", lines:17, dedup:true, w:82, h:34, rv:"Recto: Couplet Hymn (55.6%) · Verso: Prose (50%)"},
+      {id:"G", name:"Small Santiago", wood:"Pacific Rosewood (Thespesia)", lines:16, dedup:true, w:72, h:30, rv:"Recto: Ritual-3 (50%) · Verso: Animate-76 Roster (87.5%)"},
+      {id:"H", name:"Great Santiago", wood:"Pacific Rosewood (Thespesia)", lines:24, dedup:true, w:110, h:36, rv:"Recto: Prose (58.3%) · Verso: Inanimate-10 (50%)"},
+      {id:"N", name:"Small Vienna", wood:"Native wood", lines:10, dedup:true, w:64, h:28, rv:"Recto: Prose (40%) · Verso: Couplet Hymn (40%) · Shares SLOT3↔SLOT3 swap with G"},
+      {id:"R", name:"Small Washington", wood:"Native wood", lines:16, dedup:true, w:68, h:30, rv:"Recto: Couplet Hymn (37.5%) · Verso: Couplet Hymn (37.5%)"},
+      {id:"S", name:"Great Washington", wood:"Podocarpus driftwood", lines:16, dedup:true, w:108, h:34, rv:"Recto: Prose (62.5%) · Verso: Couplet Hymn (37.5%)"},
+      {id:"K", name:"London (Copy of G)", wood:"Parallel copy of G", lines:10, dedup:false, w:66, h:28, rv:"Excluded from DEDUP_10 · Parallel to Small Santiago G"},
+      {id:"P", name:"Great St. Petersburg", wood:"Parallel copy of H", lines:22, dedup:false, w:104, h:36, rv:"Excluded from DEDUP_10 · Drove 10/22 (45.5%) of ALL_13 GEO→FIG violations"},
+      {id:"Q", name:"Small St. Petersburg", wood:"C14 19th c. (Parallel of H)", lines:18, dedup:false, w:90, h:34, rv:"Excluded from DEDUP_10 · Parallel to Great Santiago H"}
+    ];
+
+    const RESULTS = [
+      {claim:"Swarm CV: Unsupervised 5-fold Bradley–Terry slot order", a13:"Zero hardcoded slots", d10:"80.9% (568/702, z=+15.77)", uniq:"76.2% unseen blocks (ρ=0.9285)", geo:"DIFF_RAW 79.2%; Tablet D 89.7%; finds 37 & 77", st:"SURVIVES"},
+      {claim:"Swarm: GEO→FIG reversal resolution", a13:"Copy P = 45.5% viols", d10:"8/8 OK = 6/10→711", uniq:"6/10 viol = SAME_RAW circumfix", geo:"711 is Slot-3 outer; 600 91% terminal", st:"SURVIVES"},
+      {claim:"Swarm: Harris branching-entropy `-` boundary discovery", a13:"Dash-stripped LOTO", d10:"10/10 tablets (-PMI 0.5884)", uniq:"z=+15.1, circ_z=+14.4", geo:"Inverted polarity: RR BE_bwd 0.6352 vs kaikai BE_fwd 0.6025", st:"SURVIVES"},
+      {claim:"Swarm: Cross-encoding robustness (W42 / W58 / W60)", a13:"Horley 88.8% / z=+23.7", d10:"Barthel_Raw 85.8% / z=+26.2", uniq:"phspaelti 85.2% / z=+5.67", geo:"Dropping ligature dots collapses W42 to 57.3%", st:"SURVIVES"},
+      {claim:"W42: Inside-ligature HEAD→SUFF (L→R)", a13:"88.8% (1294/163)", d10:"88.8% (983/124)", uniq:"82.1% (335/73, p=3.4e-41)", geo:"GEO→GEO 83.2% / 67.6% (p=0.0034)", st:"SURVIVES"},
+      {claim:"W54: Outer locks 3 / 76 & pairs 6→3, 10→3, 6→74", a13:"55:0, 21:0, 22:0", d10:"34:0, 20:0, 19:0", uniq:"11:0, 11:0, 9:0; 3(3/59), 76(1/26)", geo:"Survives unique-type control", st:"SURVIVES"},
+      {claim:"W60: Cross-family 3-block echoes", a13:"131 (z=+29.01)", d10:"92 (z=+25.76, p=0.005)", uniq:"92 unique shingle types", geo:"Top: E↔H:9, H↔R:9, A↔H:8, B↔G:8", st:"SURVIVES"},
+      {claim:"W58: Slot-3 semantic taboo (position-preserving null)", a13:"99.33% (5/742)", d10:"99.13% (5/572)", uniq:"pos_E = 2.64, p = 0.964", geo:"Pure single-slot competition, NOT semantic taboo", st:"WEAK"},
+      {claim:"Swarm: Metoro→particle phonetic rebus (8=ai, 5=hau, 3, 6)", a13:"0/23 exact (p=1.00)", d10:"BWD > FWD vs kaikai", uniq:"0/12 Roussel homophony sig.", geo:"FALSIFIED across all 4 permutation nulls", st:"WEAK"},
+      {claim:"Swarm: External phonetic grids (Alba, kmasterfleek, rr-lab)", a13:"Circular / Fwd < Bwd", d10:"Alba KAIKAI 1.60% < 2.73%", uniq:"rr-lab len≥4 p=0.774", geo:"FALSIFIED on clean DEDUP_10 controls", st:"WEAK"},
+      {claim:"Swarm: Sign 070 as block-initial opener", a13:"Wave 11–13 opener", d10:"rel_pos=0.697, EOS=0.667", uniq:"Only 004 is opener (BOS=0.739)", geo:"Reclassified as suffix-like / block-final", st:"WEAK"},
+      {claim:"W54: Pairs 1→3 & 9→5", a13:"55:1, 31:0", d10:"33:1, 29:0", uniq:"4:1 (p=0.375) · 4:0 (p=0.125)", geo:"Formula-inflated (retracted)", st:"WEAK"},
+      {claim:"W56: Tablet D pre-contact origin", a13:"90.7% (39/4), 17/0", d10:"89.7% CV (26/29)", uniq:"94.4% unseen L≥3 blocks", geo:"Proves uniformity only; old-wood reuse open", st:"WEAK"},
+      {claim:"W59: Recto vs. Verso corpus-wide genre χ²", a13:"χ²=10.03, p=0.040", d10:"χ²=8.73, p=0.0683", uniq:"—", geo:"Borderline n.s. after dedup", st:"WEAK"}
+    ];
+
+    const SLOT2 = new Set(["6","10","61","62"]);
+    const SLOT3 = new Set(["3","76","5","74","711","8","52","63","37","77"]);
+
+    function setView(v) {
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
+      document.querySelectorAll(".view").forEach(s => s.classList.toggle("hidden", s.id !== "view-" + v));
+    }
+
+    function renderExample(k) {
+      const ex = EXAMPLES[k];
+      document.getElementById("ex-panel").innerHTML = `
+        <h3 style="margin:0 0 6px">${ex.title}</h3>
+        <p style="font-size:0.86rem;color:var(--muted);margin:0 0 12px">${ex.note}</p>
+        <div class="block-row">
+          ${ex.slots.map(s => `<div class="slot-box"><div class="slot-num">${s.n}</div><div class="slot-code mono">${s.c}</div><div class="slot-role">${s.r}</div></div>`).join("")}
+        </div>`;
+    }
+
+    function parseRawLine() {
+      const raw = document.getElementById("line-input").value.trim();
+      const groups = raw.split("-").filter(Boolean);
+      document.getElementById("line-out").innerHTML = groups.map(g => {
+        const parts = g.split(/[.:]+/).map(x => x.replace(/[!?*()]/g, "").trim()).filter(Boolean);
+        const norm = parts.map(p => { const m = p.match(/^0*(\d+)/); return m ? m[1] : p; });
+        const tags = norm.map((num, idx) => {
+          const n = parseInt(num, 10);
+          const gcls = isNaN(n) ? "?" : (n === 0 ? "GAP" : (n <= 99 ? "GEO" : "FIG"));
+          let role = idx === 0 ? "HEAD" : (SLOT3.has(num) ? "Slot 3" : (SLOT2.has(num) ? "Slot 2" : "Mod"));
+          return `<div style="font-size:0.72rem;color:var(--muted)">${idx+1}. <span class="mono" style="color:var(--ink);font-weight:700">${parts[idx]}</span> · ${gcls} (${role})</div>`;
+        }).join("");
+        return `<div class="slot-box" style="text-align:left;min-width:130px"><div class="slot-code mono" style="font-size:0.9rem">${g}</div>${tags}</div>`;
+      }).join("");
+    }
+
+    function renderTablets(filter) {
+      const list = TABLETS.filter(t => filter === "ALL" || (filter === "DEDUP" ? t.dedup : !t.dedup));
+      const grid = document.getElementById("tablet-grid");
+      grid.innerHTML = list.map(t => `
+        <button class="tablet-tile" data-tid="${t.id}">
+          <svg width="100%" height="46" viewBox="0 0 130 46" aria-hidden="true">
+            <rect x="${(130 - t.w)/2}" y="${(46 - t.h)/2}" width="${t.w}" height="${t.h}" rx="7"
+              fill="${t.dedup ? '#f3efe6' : '#faf8f4'}"
+              stroke="${t.dedup ? '#8b3a2b' : '#a8a29e'}"
+              stroke-width="1.6" ${t.dedup ? '' : 'stroke-dasharray="4 3"'} />
+          </svg>
+          <div style="font-weight:700;font-size:0.86rem;margin-top:4px">${t.id} · ${t.name}</div>
+          <div style="font-size:0.73rem;color:var(--muted)">${t.lines} lines · ${t.dedup ? 'DEDUP_10' : 'Parallel copy'}</div>
+        </button>`).join("");
+      grid.querySelectorAll(".tablet-tile").forEach(btn => {
+        btn.addEventListener("click", () => selectTablet(btn.dataset.tid));
+      });
+      if (list.length) selectTablet(list[0].id);
+    }
+
+    function selectTablet(id) {
+      const t = TABLETS.find(x => x.id === id);
+      document.querySelectorAll(".tablet-tile").forEach(b => b.classList.toggle("selected", b.dataset.tid === id));
+      document.getElementById("tablet-inspector").innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px">
+          <h3 style="margin:0">Tablet ${t.id} — ${t.name}</h3>
+          <span class="pill ${t.dedup ? 'ok' : 'warn'}">${t.dedup ? 'Included in DEDUP_10' : 'Excluded Parallel Copy'}</span>
+        </div>
+        <div style="font-size:0.86rem;color:var(--muted)"><strong>Wood / Provenance:</strong> ${t.wood} · <strong>Core Lines:</strong> ${t.lines}</div>
+        <div style="font-size:0.86rem;color:var(--ink);margin-top:6px">${t.rv}</div>`;
+    }
+
+    function renderResults(filter) {
+      const rows = RESULTS.filter(r => filter === "ALL" || r.st === filter);
+      document.getElementById("results-tbody").innerHTML = rows.map(r => `
+        <tr>
+          <td><strong>${r.claim}</strong></td>
+          <td class="mono">${r.a13}</td>
+          <td class="mono">${r.d10}</td>
+          <td class="mono">${r.uniq}</td>
+          <td>${r.geo}</td>
+          <td><span class="pill ${r.st === 'SURVIVES' ? 'ok' : 'warn'}">${r.st === 'SURVIVES' ? 'Survived' : 'Falsified / Open'}</span></td>
+        </tr>`).join("");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("rf-all").textContent = "All Claims (" + RESULTS.length + ")";
+      document.getElementById("rf-ok").textContent = "Survived Controls (" + RESULTS.filter(r => r.st === "SURVIVES").length + ")";
+      document.getElementById("rf-weak").textContent = "Falsified / Weakened / Open (" + RESULTS.filter(r => r.st === "WEAK").length + ")";
+
+      document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+      document.querySelectorAll(".jump-btn").forEach(b => b.addEventListener("click", () => setView(b.dataset.jump)));
+
+      document.querySelectorAll(".ex-btn").forEach(b => b.addEventListener("click", () => {
+        document.querySelectorAll(".ex-btn").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        renderExample(b.dataset.ex);
+      }));
+      renderExample("root");
+
+      document.getElementById("line-input").addEventListener("input", parseRawLine);
+      document.querySelectorAll(".line-preset").forEach(b => b.addEventListener("click", () => {
+        document.getElementById("line-input").value = b.dataset.lp === "db2"
+          ? "590-025.010-009.006.003-606s.003-081.006.003-670.003-095f.095f-606s-073.006-008-059f.006-522f-000!*"
+          : "200.006.003-025.010.003-073.006.074-006.711";
+        parseRawLine();
+      }));
+      parseRawLine();
+
+      document.querySelectorAll(".tfilter").forEach(b => b.addEventListener("click", () => {
+        document.querySelectorAll(".tfilter").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        renderTablets(b.dataset.tf);
+      }));
+      renderTablets("ALL");
+
+      document.querySelectorAll(".rfilter").forEach(b => b.addEventListener("click", () => {
+        document.querySelectorAll(".rfilter").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        renderResults(b.dataset.rf);
+      }));
+      renderResults("ALL");
+    });
+  </script>
+</body>
+</html>
