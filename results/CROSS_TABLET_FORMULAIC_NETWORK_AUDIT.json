@@ -1,0 +1,1039 @@
+{
+  "n_objects_loaded": 23,
+  "dedup_tablets": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "L",
+    "M",
+    "N",
+    "O",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "X"
+  ],
+  "dedup_cross_tablet_3stem_vs_1000x_null": {
+    "observed": 137,
+    "null_mean": 32.13,
+    "null_sd": 5.6,
+    "z": 18.72,
+    "emp_p": 0.001
+  },
+  "dedup_cross_tablet_4stem_vs_1000x_null": {
+    "observed": 32,
+    "null_mean": 0.43,
+    "null_sd": 0.67,
+    "z": 47.33,
+    "emp_p": 0.001
+  },
+  "top_25_universal_3stem_formulas": [
+    {
+      "formula": [
+        "700",
+        "700",
+        "700"
+      ],
+      "tablets": [
+        "C",
+        "G",
+        "H",
+        "R",
+        "S"
+      ],
+      "n_tablets": 5
+    },
+    {
+      "formula": [
+        "1",
+        "380",
+        "280"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "n_tablets": 4
+    },
+    {
+      "formula": [
+        "2",
+        "2",
+        "2"
+      ],
+      "tablets": [
+        "A",
+        "C",
+        "H",
+        "I"
+      ],
+      "n_tablets": 4
+    },
+    {
+      "formula": [
+        "380",
+        "280",
+        "1"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "n_tablets": 4
+    },
+    {
+      "formula": [
+        "1",
+        "1",
+        "7"
+      ],
+      "tablets": [
+        "D",
+        "G",
+        "H"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "1",
+        "280",
+        "1"
+      ],
+      "tablets": [
+        "A",
+        "C",
+        "N"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "1.9",
+        "755",
+        "50"
+      ],
+      "tablets": [
+        "E",
+        "R",
+        "S"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "2",
+        "34",
+        "2"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "N"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "280",
+        "1",
+        "280"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "N"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "280",
+        "2",
+        "280"
+      ],
+      "tablets": [
+        "B",
+        "G",
+        "S"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "4",
+        "522",
+        "700"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "4",
+        "522",
+        "700.400"
+      ],
+      "tablets": [
+        "B",
+        "G",
+        "M"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "48",
+        "48",
+        "48"
+      ],
+      "tablets": [
+        "A",
+        "L",
+        "V"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "522",
+        "700",
+        "400"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "522",
+        "700.400",
+        "59"
+      ],
+      "tablets": [
+        "B",
+        "G",
+        "M"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "7",
+        "400",
+        "7"
+      ],
+      "tablets": [
+        "D",
+        "H",
+        "S"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "700",
+        "400",
+        "59"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "755",
+        "50",
+        "5"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "1",
+        "1",
+        "380"
+      ],
+      "tablets": [
+        "E",
+        "S"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "1",
+        "4"
+      ],
+      "tablets": [
+        "A",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "1",
+        "522"
+      ],
+      "tablets": [
+        "G",
+        "N"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "1",
+        "74"
+      ],
+      "tablets": [
+        "G",
+        "I"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "10",
+        "1"
+      ],
+      "tablets": [
+        "A",
+        "H"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "2",
+        "34"
+      ],
+      "tablets": [
+        "E",
+        "N"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "22",
+        "700"
+      ],
+      "tablets": [
+        "H",
+        "S"
+      ],
+      "n_tablets": 2
+    }
+  ],
+  "top_25_universal_4stem_formulas": [
+    {
+      "formula": [
+        "1",
+        "380",
+        "280",
+        "1"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "n_tablets": 4
+    },
+    {
+      "formula": [
+        "380",
+        "280",
+        "1",
+        "280"
+      ],
+      "tablets": [
+        "C",
+        "E",
+        "N"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "4",
+        "522",
+        "700",
+        "400"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "4",
+        "522",
+        "700.400",
+        "59"
+      ],
+      "tablets": [
+        "B",
+        "G",
+        "M"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "522",
+        "700",
+        "400",
+        "59"
+      ],
+      "tablets": [
+        "E",
+        "H",
+        "R"
+      ],
+      "n_tablets": 3
+    },
+    {
+      "formula": [
+        "1",
+        "22",
+        "700",
+        "2"
+      ],
+      "tablets": [
+        "H",
+        "S"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "280",
+        "1",
+        "280"
+      ],
+      "tablets": [
+        "C",
+        "N"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "47",
+        "1",
+        "380"
+      ],
+      "tablets": [
+        "E",
+        "G"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1",
+        "561",
+        "700",
+        "280"
+      ],
+      "tablets": [
+        "E",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "1.9",
+        "755",
+        "50",
+        "5"
+      ],
+      "tablets": [
+        "E",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "10",
+        "1",
+        "6",
+        "1"
+      ],
+      "tablets": [
+        "E",
+        "S"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "2",
+        "20",
+        "80",
+        "4"
+      ],
+      "tablets": [
+        "A",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "2",
+        "5",
+        "2",
+        "208"
+      ],
+      "tablets": [
+        "A",
+        "C"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "2",
+        "760",
+        "50",
+        "2"
+      ],
+      "tablets": [
+        "E",
+        "H"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "20",
+        "20",
+        "80",
+        "4"
+      ],
+      "tablets": [
+        "A",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "200.53",
+        "200",
+        "53",
+        "17"
+      ],
+      "tablets": [
+        "E",
+        "H"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "22",
+        "700",
+        "2",
+        "1"
+      ],
+      "tablets": [
+        "H",
+        "S"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "260",
+        "4.711",
+        "260",
+        "4.711"
+      ],
+      "tablets": [
+        "B",
+        "G"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "27",
+        "77",
+        "34",
+        "4"
+      ],
+      "tablets": [
+        "H",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "280",
+        "2",
+        "280",
+        "30"
+      ],
+      "tablets": [
+        "G",
+        "S"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "34",
+        "4",
+        "522",
+        "700"
+      ],
+      "tablets": [
+        "H",
+        "R"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "380",
+        "88",
+        "1",
+        "47"
+      ],
+      "tablets": [
+        "E",
+        "G"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "4",
+        "2",
+        "4",
+        "2"
+      ],
+      "tablets": [
+        "A",
+        "C"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "4",
+        "4",
+        "4",
+        "7"
+      ],
+      "tablets": [
+        "A",
+        "H"
+      ],
+      "n_tablets": 2
+    },
+    {
+      "formula": [
+        "47",
+        "1",
+        "380",
+        "280"
+      ],
+      "tablets": [
+        "E",
+        "G"
+      ],
+      "n_tablets": 2
+    }
+  ],
+  "top_25_tablet_pairs_by_shared_3stems": [
+    {
+      "pair": "H-P",
+      "shared_3stems": 235
+    },
+    {
+      "pair": "H-Q",
+      "shared_3stems": 188
+    },
+    {
+      "pair": "P-Q",
+      "shared_3stems": 122
+    },
+    {
+      "pair": "G-K",
+      "shared_3stems": 45
+    },
+    {
+      "pair": "E-H",
+      "shared_3stems": 12
+    },
+    {
+      "pair": "H-R",
+      "shared_3stems": 11
+    },
+    {
+      "pair": "A-H",
+      "shared_3stems": 10
+    },
+    {
+      "pair": "A-C",
+      "shared_3stems": 10
+    },
+    {
+      "pair": "E-P",
+      "shared_3stems": 9
+    },
+    {
+      "pair": "E-G",
+      "shared_3stems": 9
+    },
+    {
+      "pair": "A-P",
+      "shared_3stems": 8
+    },
+    {
+      "pair": "C-H",
+      "shared_3stems": 8
+    },
+    {
+      "pair": "C-N",
+      "shared_3stems": 7
+    },
+    {
+      "pair": "B-H",
+      "shared_3stems": 7
+    },
+    {
+      "pair": "E-R",
+      "shared_3stems": 7
+    },
+    {
+      "pair": "A-R",
+      "shared_3stems": 6
+    },
+    {
+      "pair": "C-R",
+      "shared_3stems": 6
+    },
+    {
+      "pair": "E-N",
+      "shared_3stems": 6
+    },
+    {
+      "pair": "A-Q",
+      "shared_3stems": 5
+    },
+    {
+      "pair": "B-G",
+      "shared_3stems": 5
+    },
+    {
+      "pair": "B-K",
+      "shared_3stems": 5
+    },
+    {
+      "pair": "C-E",
+      "shared_3stems": 5
+    },
+    {
+      "pair": "H-S",
+      "shared_3stems": 5
+    },
+    {
+      "pair": "G-S",
+      "shared_3stems": 4
+    },
+    {
+      "pair": "B-Q",
+      "shared_3stems": 4
+    }
+  ],
+  "minor_fragment_anchors_after_collapse": {
+    "J": {
+      "n_blocks": 1,
+      "n_shared_3stem_formulas_with_majors": 0,
+      "top_matched_majors": [],
+      "sample_formulas": []
+    },
+    "L": {
+      "n_blocks": 44,
+      "n_shared_3stem_formulas_with_majors": 1,
+      "top_matched_majors": [
+        [
+          "A",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "48",
+            "48",
+            "48"
+          ],
+          "matched_majors": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "M": {
+      "n_blocks": 45,
+      "n_shared_3stem_formulas_with_majors": 3,
+      "top_matched_majors": [
+        [
+          "B",
+          2
+        ],
+        [
+          "G",
+          2
+        ],
+        [
+          "K",
+          2
+        ],
+        [
+          "H",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "4",
+            "522",
+            "700.400"
+          ],
+          "matched_majors": [
+            "B",
+            "G",
+            "K"
+          ]
+        },
+        {
+          "formula_3stem": [
+            "522",
+            "700.400",
+            "59"
+          ],
+          "matched_majors": [
+            "B",
+            "G",
+            "K"
+          ]
+        },
+        {
+          "formula_3stem": [
+            "2",
+            "5",
+            "4"
+          ],
+          "matched_majors": [
+            "H"
+          ]
+        }
+      ]
+    },
+    "O": {
+      "n_blocks": 79,
+      "n_shared_3stem_formulas_with_majors": 3,
+      "top_matched_majors": [
+        [
+          "H",
+          1
+        ],
+        [
+          "Q",
+          1
+        ],
+        [
+          "R",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "755",
+            "90",
+            "200"
+          ],
+          "matched_majors": [
+            "H"
+          ]
+        },
+        {
+          "formula_3stem": [
+            "700",
+            "755",
+            "90"
+          ],
+          "matched_majors": [
+            "Q"
+          ]
+        },
+        {
+          "formula_3stem": [
+            "4",
+            "6",
+            "6.700"
+          ],
+          "matched_majors": [
+            "R"
+          ]
+        }
+      ]
+    },
+    "T": {
+      "n_blocks": 110,
+      "n_shared_3stem_formulas_with_majors": 2,
+      "top_matched_majors": [
+        [
+          "H",
+          1
+        ],
+        [
+          "I",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "700",
+            "470",
+            "2"
+          ],
+          "matched_majors": [
+            "H"
+          ]
+        },
+        {
+          "formula_3stem": [
+            "90",
+            "90",
+            "90"
+          ],
+          "matched_majors": [
+            "I"
+          ]
+        }
+      ]
+    },
+    "U": {
+      "n_blocks": 20,
+      "n_shared_3stem_formulas_with_majors": 1,
+      "top_matched_majors": [
+        [
+          "B",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "4",
+            "2",
+            "595"
+          ],
+          "matched_majors": [
+            "B"
+          ]
+        }
+      ]
+    },
+    "V": {
+      "n_blocks": 20,
+      "n_shared_3stem_formulas_with_majors": 1,
+      "top_matched_majors": [
+        [
+          "A",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "48",
+            "48",
+            "48"
+          ],
+          "matched_majors": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "X": {
+      "n_blocks": 23,
+      "n_shared_3stem_formulas_with_majors": 1,
+      "top_matched_majors": [
+        [
+          "A",
+          1
+        ]
+      ],
+      "sample_formulas": [
+        {
+          "formula_3stem": [
+            "8",
+            "400",
+            "1"
+          ],
+          "matched_majors": [
+            "A"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1079 @@
+{
+  "n_parallel_pairs": 17,
+  "total_aligned_windows": 482,
+  "single_atom_substitutions": {
+    "total_tokens": 232,
+    "unique_pairs": 137,
+    "same_graphic_class_tokens": 200,
+    "same_graphic_class_rate": 0.8621,
+    "fig_fig_tokens": 101,
+    "geo_geo_tokens": 99,
+    "cross_class_tokens": 32,
+    "top_35_equivalences": [
+      {
+        "pair": "2 <-> 21",
+        "count": 24,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 24
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr02@12[2] <-> Pr02@6[21]",
+          "Hr08@28[2] <-> Pr07@49[21]",
+          "Hv01@9[2] <-> Pv03@35[21]"
+        ]
+      },
+      {
+        "pair": "700 <-> 710",
+        "count": 16,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 16
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr10@38[700] <-> Pr10@27[710]",
+          "Hv06@50[700] <-> Pv08@29[710]",
+          "Hv08@22[700] <-> Pv09@41[710]"
+        ]
+      },
+      {
+        "pair": "400 <-> 600",
+        "count": 10,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 8,
+          "KEITI_SANTIAGO_EGK": 2
+        },
+        "n_families": 2,
+        "examples": [
+          "Hr02@54[600] <-> Qr02@23[400]",
+          "Hr04@49[600] <-> Qr04@25[400]",
+          "Hr09@38[400.755.6] <-> Qr09@35[600.755.6]"
+        ]
+      },
+      {
+        "pair": "280 <-> 290",
+        "count": 7,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 4,
+          "KEITI_SANTIAGO_EGK": 2,
+          "CROSS_FAMILY": 1
+        },
+        "n_families": 3,
+        "examples": [
+          "Hr07@4[280] <-> Pr06@34[290]",
+          "Hv02@1[280] <-> Pv04@14[290]",
+          "Pr06@34[290] <-> Qr06@35[280]"
+        ]
+      },
+      {
+        "pair": "50 <-> 132",
+        "count": 7,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 7
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv05@34[200.50] <-> Qv08@16[200.132]",
+          "Hv05@36[200.50] <-> Qv08@18[200.132]",
+          "Hv05@37[1.240.50] <-> Qv08@19[1.240.132]"
+        ]
+      },
+      {
+        "pair": "254 <-> 256",
+        "count": 5,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 5
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr01@24[254] <-> Pr01@23[256]",
+          "Hv06@48[254] <-> Pv08@27[256]",
+          "Hv07@34[254] <-> Pv09@4[256]"
+        ]
+      },
+      {
+        "pair": "1 <-> 20",
+        "count": 4,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 4
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr10@41[1] <-> Pr10@28[20]",
+          "Hr10@45[20] <-> Pr10@30[1]",
+          "Pr10@30[1] <-> Qv01@24[20]"
+        ]
+      },
+      {
+        "pair": "20 <-> 90",
+        "count": 4,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 4
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr10@43[90] <-> Pr10@28[20]",
+          "Hr10@43[90] <-> Qv01@22[20]",
+          "Pr10@26[20] <-> Qv01@28[90]"
+        ]
+      },
+      {
+        "pair": "56 <-> 84",
+        "count": 3,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 3
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr01@20[84] <-> Pr01@19[56]",
+          "Hv04@27[84] <-> Pv06@26[56]",
+          "Pv06@26[56] <-> Qv07@14[84]"
+        ]
+      },
+      {
+        "pair": "3 <-> 48",
+        "count": 3,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 3
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr05@42[66.48] <-> Pr05@23[66.3]",
+          "Hr05@42[66.48] <-> Qr05@30[66.3]",
+          "Pr05@23[66.3] <-> Qr05@31[66.48]"
+        ]
+      },
+      {
+        "pair": "1 <-> 11",
+        "count": 3,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 3
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv01@22[11] <-> Pv04@6[1]",
+          "Pv03@18[1] <-> Qv04@3[11]",
+          "Pv04@6[1] <-> Qv04@16[11]"
+        ]
+      },
+      {
+        "pair": "45 <-> 46",
+        "count": 3,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 3
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv05@30[46] <-> Pv07@14[45]",
+          "Hv05@32[46] <-> Pv07@16[45]",
+          "Hv05@28[46] <-> Qv08@10[45]"
+        ]
+      },
+      {
+        "pair": "431 <-> 631",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr02@37[631] <-> Pr02@29[431]",
+          "Pr02@29[431] <-> Qr02@6[631]"
+        ]
+      },
+      {
+        "pair": "201 <-> 202",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr03@25[201.3] <-> Pr03@18[202.3]",
+          "Hr03@25[201.3] <-> Qr03@12[202.3]"
+        ]
+      },
+      {
+        "pair": "214 <-> 216",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr07@8[216] <-> Pr06@38[214]",
+          "Pr06@38[214] <-> Qr06@39[216]"
+        ]
+      },
+      {
+        "pair": "9 <-> 591",
+        "count": 2,
+        "class": "CROSS_CLASS",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr08@42[591] <-> Pr08@8[9]",
+          "Pr08@8[9] <-> Qr08@13[591]"
+        ]
+      },
+      {
+        "pair": "600 <-> 605",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr10@31[605.32] <-> Pr10@1[600.32]",
+          "Hr11@21[605.4] <-> Qv02@27[600.4]"
+        ]
+      },
+      {
+        "pair": "90 <-> 700",
+        "count": 2,
+        "class": "CROSS_CLASS",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr10@43[90] <-> Pr10@32[700]",
+          "Pr10@32[700] <-> Qv01@28[90]"
+        ]
+      },
+      {
+        "pair": "316 <-> 356",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv02@26[316] <-> Pv04@39[356]",
+          "Pv04@39[356] <-> Qv05@7[316]"
+        ]
+      },
+      {
+        "pair": "8 <-> 81",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv06@22[8] <-> Pv08@1[81]",
+          "Pr04@58[81] <-> Qr04@41[8]"
+        ]
+      },
+      {
+        "pair": "244 <-> 246",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv07@48[1.244] <-> Pv09@17[1.246]",
+          "Pr04@16[244] <-> Qr04@8[246]"
+        ]
+      },
+      {
+        "pair": "110 <-> 200",
+        "count": 2,
+        "class": "CROSS_CLASS",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr05@57[110] <-> Qr05@51[200]",
+          "Hr06@1[200] <-> Qr05@43[110]"
+        ]
+      },
+      {
+        "pair": "10 <-> 74",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr09@3[1.10] <-> Qr08@29[1.74]",
+          "Hr09@4[1.10] <-> Qr08@30[1.74]"
+        ]
+      },
+      {
+        "pair": "214 <-> 215",
+        "count": 2,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr09@36[214] <-> Qr09@33[215]",
+          "Pr09@7[214] <-> Qr09@33[215]"
+        ]
+      },
+      {
+        "pair": "90 <-> 91",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1,
+          "KEITI_SANTIAGO_EGK": 1
+        },
+        "n_families": 2,
+        "examples": [
+          "Hr11@13[91] <-> Qv02@19[90]",
+          "Gr07@10[91] <-> Kv04@13[90]"
+        ]
+      },
+      {
+        "pair": "93 <-> 95",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv02@20[93] <-> Qv05@1[95]",
+          "Pv03@6[95] <-> Qv03@40[93]"
+        ]
+      },
+      {
+        "pair": "10 <-> 62",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Hv04@14[2.62] <-> Qv07@1[2.10]",
+          "Pv01@7[5.10] <-> Qv02@33[5.62]"
+        ]
+      },
+      {
+        "pair": "40 <-> 41",
+        "count": 2,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Pv02@31[360.41] <-> Qv03@21[360.40]",
+          "Pv02@32[360.41] <-> Qv03@22[360.40]"
+        ]
+      },
+      {
+        "pair": "90 <-> 376",
+        "count": 2,
+        "class": "CROSS_CLASS",
+        "families": {
+          "KEITI_SANTIAGO_EGK": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Ev04@28[376] <-> Kv03@0[90]",
+          "Ev04@28[376] <-> Gr06@11[90]"
+        ]
+      },
+      {
+        "pair": "44 <-> 670",
+        "count": 2,
+        "class": "CROSS_CLASS",
+        "families": {
+          "CROSS_FAMILY": 2
+        },
+        "n_families": 1,
+        "examples": [
+          "Aa06@64[200.670] <-> Hv10@21[200.44]",
+          "Aa06@64[200.670] <-> Pv11@20[200.44]"
+        ]
+      },
+      {
+        "pair": "1 <-> 25",
+        "count": 1,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr01@14[1] <-> Pr01@12[25]"
+        ]
+      },
+      {
+        "pair": "66 <-> 74",
+        "count": 1,
+        "class": "GEO<->GEO",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr02@8[66] <-> Pr02@2[74]"
+        ]
+      },
+      {
+        "pair": "21 <-> 382",
+        "count": 1,
+        "class": "CROSS_CLASS",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr02@16[21] <-> Pr02@10[382]"
+        ]
+      },
+      {
+        "pair": "309 <-> 349",
+        "count": 1,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr02@42[309] <-> Pr02@34[349]"
+        ]
+      },
+      {
+        "pair": "307 <-> 607",
+        "count": 1,
+        "class": "FIG<->FIG",
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "n_families": 1,
+        "examples": [
+          "Hr03@17[607] <-> Pr03@10[307]"
+        ]
+      }
+    ]
+  },
+  "ligature_internal_affix_indels": {
+    "total_tokens": 67,
+    "by_position": {
+      "SUFFIX": 62,
+      "PREFIX": 4,
+      "INTERNAL": 1
+    },
+    "top_15_signs_overall": [
+      [
+        "10",
+        12
+      ],
+      [
+        "3",
+        7
+      ],
+      [
+        "549",
+        5
+      ],
+      [
+        "1",
+        4
+      ],
+      [
+        "63",
+        4
+      ],
+      [
+        "6",
+        3
+      ],
+      [
+        "62",
+        3
+      ],
+      [
+        "61",
+        3
+      ],
+      [
+        "711",
+        2
+      ],
+      [
+        "37",
+        2
+      ],
+      [
+        "763",
+        2
+      ],
+      [
+        "7",
+        2
+      ],
+      [
+        "69",
+        1
+      ],
+      [
+        "440",
+        1
+      ],
+      [
+        "163",
+        1
+      ]
+    ],
+    "top_25_sign_position_indels": [
+      {
+        "sign": "10",
+        "position": "SUFFIX",
+        "count": 12,
+        "families": {
+          "GREAT_TRADITION_HPQ": 5,
+          "KEITI_SANTIAGO_EGK": 1,
+          "CROSS_FAMILY": 6
+        },
+        "examples": [
+          "Hv04@42[2.10] <-> Qv09@1[2]",
+          "Hv05@51[2.10] <-> Qv09@1[2]",
+          "Hv06@25[2.10] <-> Qv09@1[2]"
+        ]
+      },
+      {
+        "sign": "3",
+        "position": "SUFFIX",
+        "count": 7,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2,
+          "KEITI_SANTIAGO_EGK": 1,
+          "CROSS_FAMILY": 4
+        },
+        "examples": [
+          "Hr12@4[734.3] <-> Pv01@21[734]",
+          "Pv01@2[7] <-> Qv02@28[7.3]",
+          "Ev04@5[380.1] <-> Gr05@20[380.1.3]"
+        ]
+      },
+      {
+        "sign": "549",
+        "position": "SUFFIX",
+        "count": 5,
+        "families": {
+          "GREAT_TRADITION_HPQ": 5
+        },
+        "examples": [
+          "Hr05@48[66.6.549] <-> Pr05@30[66.6]",
+          "Hv02@5[6.549] <-> Pv04@18[6]",
+          "Hv05@47[205.549] <-> Pv07@30[205]"
+        ]
+      },
+      {
+        "sign": "63",
+        "position": "SUFFIX",
+        "count": 4,
+        "families": {
+          "CROSS_FAMILY": 4
+        },
+        "examples": [
+          "Ca06@5[2] <-> Hv05@12[2.63]",
+          "Ca11@10[2] <-> Hv05@12[2.63]",
+          "Ca11@28[2] <-> Hv05@12[2.63]"
+        ]
+      },
+      {
+        "sign": "6",
+        "position": "SUFFIX",
+        "count": 3,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1,
+          "CROSS_FAMILY": 2
+        },
+        "examples": [
+          "Hr04@45[700] <-> Pr04@30[700.6]",
+          "Ab06@40[2.6] <-> Ca10@20[2]",
+          "Aa07@81[1.6] <-> Rb06@22[1]"
+        ]
+      },
+      {
+        "sign": "62",
+        "position": "SUFFIX",
+        "count": 3,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1,
+          "CROSS_FAMILY": 2
+        },
+        "examples": [
+          "Hr11@0[700.62] <-> Pr10@32[700]",
+          "Ca05@24[700] <-> Hr11@0[700.62]",
+          "Ca07@0[40] <-> Hv11@40[40.62]"
+        ]
+      },
+      {
+        "sign": "61",
+        "position": "SUFFIX",
+        "count": 3,
+        "families": {
+          "KEITI_SANTIAGO_EGK": 2,
+          "CROSS_FAMILY": 1
+        },
+        "examples": [
+          "Ev04@4[1.61] <-> Gr05@19[1]",
+          "Ev05@12[1.61] <-> Gr05@19[1]",
+          "Aa03@5[4.61] <-> Br10@7[4]"
+        ]
+      },
+      {
+        "sign": "1",
+        "position": "SUFFIX",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "Pr04@12[600] <-> Qv01@14[600.1]",
+          "Pr10@8[600] <-> Qv01@14[600.1]"
+        ]
+      },
+      {
+        "sign": "1",
+        "position": "PREFIX",
+        "count": 2,
+        "families": {
+          "KEITI_SANTIAGO_EGK": 2
+        },
+        "examples": [
+          "Gr03@22[3] <-> Kr04@12[1.3]",
+          "Gr06@20[1.3] <-> Kv03@10[3]"
+        ]
+      },
+      {
+        "sign": "37",
+        "position": "SUFFIX",
+        "count": 2,
+        "families": {
+          "CROSS_FAMILY": 2
+        },
+        "examples": [
+          "Ab01@25[5.37] <-> Ca06@1[5]",
+          "Ca01@3[50.10.37] <-> Hr01@3[50.10]"
+        ]
+      },
+      {
+        "sign": "763",
+        "position": "SUFFIX",
+        "count": 2,
+        "families": {
+          "CROSS_FAMILY": 2
+        },
+        "examples": [
+          "Ab05@40[4] <-> Ca11@30[4.763]",
+          "Ab05@42[4] <-> Ca11@30[4.763]"
+        ]
+      },
+      {
+        "sign": "7",
+        "position": "SUFFIX",
+        "count": 2,
+        "families": {
+          "CROSS_FAMILY": 2
+        },
+        "examples": [
+          "Aa03@28[600.7] <-> Hv04@3[600]",
+          "Aa03@28[600.7] <-> Pv06@1[600]"
+        ]
+      },
+      {
+        "sign": "69",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr05@3[1.69] <-> Pr04@52[1]"
+        ]
+      },
+      {
+        "sign": "440",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr05@32[20.440] <-> Pr05@14[20]"
+        ]
+      },
+      {
+        "sign": "163",
+        "position": "PREFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr06@49[163.386] <-> Pr06@17[386]"
+        ]
+      },
+      {
+        "sign": "52",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr08@29[760] <-> Pr07@53[760.52]"
+        ]
+      },
+      {
+        "sign": "711",
+        "position": "INTERNAL",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hv09@52[324.711.711] <-> Pv11@0[324.711]"
+        ]
+      },
+      {
+        "sign": "55",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr03@6[200.55] <-> Qr02@35[200]"
+        ]
+      },
+      {
+        "sign": "206",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr03@12[4.4.206] <-> Qr02@41[4.4]"
+        ]
+      },
+      {
+        "sign": "710",
+        "position": "PREFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Hr04@58[30] <-> Qr04@33[710.30]"
+        ]
+      },
+      {
+        "sign": "600",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Pr03@19[4.600] <-> Qr03@13[4]"
+        ]
+      },
+      {
+        "sign": "711",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "Pr05@22[66.95] <-> Qr05@29[66.95.711]"
+        ]
+      },
+      {
+        "sign": "450",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "KEITI_SANTIAGO_EGK": 1
+        },
+        "examples": [
+          "Ev03@40[2] <-> Kv04@11[2.450]"
+        ]
+      },
+      {
+        "sign": "124",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "KEITI_SANTIAGO_EGK": 1
+        },
+        "examples": [
+          "Ev07@32[22] <-> Gv02@34[22.124]"
+        ]
+      },
+      {
+        "sign": "42",
+        "position": "SUFFIX",
+        "count": 1,
+        "families": {
+          "CROSS_FAMILY": 1
+        },
+        "examples": [
+          "Ab08@36[5] <-> Br08@6[5.42]"
+        ]
+      }
+    ]
+  },
+  "standalone_block_indels": {
+    "total_tokens": 59,
+    "unique_blocks": 41,
+    "top_20_blocks": [
+      {
+        "block": "21",
+        "count": 4,
+        "families": {
+          "GREAT_TRADITION_HPQ": 4
+        },
+        "examples": [
+          "H:Hr02@16[+21] vs P:Pr02@9",
+          "P:Pr09@5[+21] vs H:Hr09@34",
+          "Q:Qr05@7[+21] vs H:Hr05@20"
+        ]
+      },
+      {
+        "block": "220.9",
+        "count": 3,
+        "families": {
+          "GREAT_TRADITION_HPQ": 3
+        },
+        "examples": [
+          "P:Pr05@9[+220.9] vs H:Hr05@28",
+          "H:Hr05@28[+220.9] vs P:Pr05@9",
+          "P:Pr05@9[+220.9] vs Q:Qr05@16"
+        ]
+      },
+      {
+        "block": "2.10.3",
+        "count": 3,
+        "families": {
+          "CROSS_FAMILY": 3
+        },
+        "examples": [
+          "A:Ab06@76[+2.10.3] vs C:Ca06@4",
+          "A:Ab06@76[+2.10.3] vs C:Ca11@9",
+          "A:Ab06@76[+2.10.3] vs C:Ca11@27"
+        ]
+      },
+      {
+        "block": "200.81",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hr05@7[+200.81] vs P:Pr04@56",
+          "H:Hr05@7[+200.81] vs Q:Qr04@39"
+        ]
+      },
+      {
+        "block": "21.5",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hr05@24[+21.5] vs P:Pr05@3",
+          "Q:Qr05@12[+21.5] vs P:Pr05@5"
+        ]
+      },
+      {
+        "block": "15",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1,
+          "CROSS_FAMILY": 1
+        },
+        "examples": [
+          "H:Hr06@12[+15] vs P:Pr05@57",
+          "P:Pr05@61[+15] vs A:Aa01@28"
+        ]
+      },
+      {
+        "block": "90",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hr10@43[+90] vs P:Pr10@31",
+          "Q:Qv01@28[+90] vs P:Pr10@31"
+        ]
+      },
+      {
+        "block": "20",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hr10@45[+20] vs P:Pr10@31",
+          "P:Pv02@16[+20] vs Q:Qv03@2"
+        ]
+      },
+      {
+        "block": "700.62",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1,
+          "CROSS_FAMILY": 1
+        },
+        "examples": [
+          "H:Hr11@0[+700.62] vs P:Pr10@31",
+          "H:Hr11@0[+700.62] vs C:Ca05@23"
+        ]
+      },
+      {
+        "block": "5.62.144",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hr11@28[+5.62.144] vs P:Pv01@6",
+          "H:Hr11@28[+5.62.144] vs Q:Qv02@32"
+        ]
+      },
+      {
+        "block": "48",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "P:Pv02@1[+48] vs H:Hr12@5",
+          "H:Hv09@36[+48] vs P:Pv10@45"
+        ]
+      },
+      {
+        "block": "700",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "Q:Qv04@15[+700] vs H:Hv01@5",
+          "H:Hv06@27[+700] vs Q:Qv09@2"
+        ]
+      },
+      {
+        "block": "381",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "H:Hv04@32[+381] vs Q:Qv07@18",
+          "P:Pv06@31[+381] vs Q:Qv07@18"
+        ]
+      },
+      {
+        "block": "600.1",
+        "count": 2,
+        "families": {
+          "GREAT_TRADITION_HPQ": 2
+        },
+        "examples": [
+          "Q:Qv01@14[+600.1] vs P:Pr04@11",
+          "Q:Qv01@14[+600.1] vs P:Pr10@7"
+        ]
+      },
+      {
+        "block": "382",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "H:Hr02@18[+382] vs P:Pr02@11"
+        ]
+      },
+      {
+        "block": "205",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "P:Pr05@16[+205] vs H:Hr05@34"
+        ]
+      },
+      {
+        "block": "346",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "H:Hv03@34[+346] vs P:Pv05@35"
+        ]
+      },
+      {
+        "block": "6",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "P:Pv06@34[+6] vs H:Hv04@34"
+        ]
+      },
+      {
+        "block": "670",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "H:Hv04@48[+670] vs P:Pv06@17"
+        ]
+      },
+      {
+        "block": "41",
+        "count": 1,
+        "families": {
+          "GREAT_TRADITION_HPQ": 1
+        },
+        "examples": [
+          "H:Hv07@30[+41] vs P:Pv09@0"
+        ]
+      }
+    ]
+  }
+}

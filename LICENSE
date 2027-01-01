@@ -1,0 +1,44 @@
+Dual License for DenC-dev/rongorongo
+====================================
+
+This repository uses a dual license separating software/scripts from
+research prose, documentation, and original derived data tables:
+
+1. CODE & SCRIPTS (`scripts/`, `rongorongo_lab.py`, `rongorongo_explorer.html`,
+   `docs/index.html`, and helper shell/Python tools) are licensed under the
+   MIT License (below).
+2. DOCUMENTATION, ANALYSIS REPORTS & ORIGINAL DERIVED DATA (`README.md`,
+   `METHOD.md`, `DATED_RECORD.md`, `analysis/`, `docs/`, and original CSV/JSON
+   outputs in `data/`) are licensed under the Creative Commons Attribution 4.0
+   International License (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+3. THIRD-PARTY SOURCES & CORPORA: External transcriptions, sign inventories,
+   lexicons, and published datasets referenced or fetched via `scripts/`
+   (e.g., Barthel 1958, CEIPP, Horley 2021 / `rongopy`, `phspaelti`, Roussel
+   1908, Metoro 1874, IDS Rapa Nui) remain under their respective original
+   licenses and copyrights. Attribution is documented in `docs/BIBLIOGRAPHY.md`
+   and `METHOD.md`.
+
+--------------------------------------------------------------------
+MIT License (applies to all code and scripts in this repository)
+--------------------------------------------------------------------
+
+Copyright (c) 2026 DenC-dev / Rongorongo Computational Research Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

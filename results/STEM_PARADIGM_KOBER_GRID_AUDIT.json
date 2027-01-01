@@ -1,0 +1,899 @@
+{
+  "corpus_compression": {
+    "total_blocks": 8801,
+    "raw_atom_types": 605,
+    "canon_atom_types": 594,
+    "raw_block_types": 1934,
+    "canon_block_types": 1864,
+    "unique_stems_after_stripping": 1383,
+    "block_type_compression_pct": 28.49,
+    "active_stems_ge10": 141,
+    "active_stems_ge2_states": 119,
+    "active_stems_ge3_states": 91,
+    "active_stems_ge4_states": 55,
+    "active_stems_ge5_states": 30
+  },
+  "paradigm_richness_vs_1000x_null": {
+    "stems_with_ge4_states": {
+      "observed": 55,
+      "null_mean": 92.06,
+      "null_sd": 4.01,
+      "z": -9.24,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    "stems_with_ge5_states": {
+      "observed": 30,
+      "null_mean": 64.22,
+      "null_sd": 3.91,
+      "z": -8.76,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    }
+  },
+  "fig_vs_geo_declension_split": {
+    "BARE": {
+      "total_tokens": 7341,
+      "fig_tokens": 3081,
+      "geo_tokens": 4260,
+      "fig_token_share": 0.4197,
+      "fig_stem_types": 733,
+      "geo_stem_types": 567
+    },
+    "76": {
+      "total_tokens": 535,
+      "fig_tokens": 261,
+      "geo_tokens": 274,
+      "fig_token_share": 0.4879,
+      "fig_stem_types": 97,
+      "geo_stem_types": 80
+    },
+    "10": {
+      "total_tokens": 224,
+      "fig_tokens": 50,
+      "geo_tokens": 174,
+      "fig_token_share": 0.2232,
+      "fig_stem_types": 27,
+      "geo_stem_types": 45
+    },
+    "3": {
+      "total_tokens": 230,
+      "fig_tokens": 123,
+      "geo_tokens": 107,
+      "fig_token_share": 0.5348,
+      "fig_stem_types": 50,
+      "geo_stem_types": 54
+    },
+    "6": {
+      "total_tokens": 183,
+      "fig_tokens": 23,
+      "geo_tokens": 160,
+      "fig_token_share": 0.1257,
+      "fig_stem_types": 21,
+      "geo_stem_types": 30
+    },
+    "63": {
+      "total_tokens": 37,
+      "fig_tokens": 21,
+      "geo_tokens": 16,
+      "fig_token_share": 0.5676,
+      "fig_stem_types": 15,
+      "geo_stem_types": 7
+    },
+    "74": {
+      "total_tokens": 76,
+      "fig_tokens": 33,
+      "geo_tokens": 43,
+      "fig_token_share": 0.4342,
+      "fig_stem_types": 26,
+      "geo_stem_types": 19
+    },
+    "549": {
+      "total_tokens": 6,
+      "fig_tokens": 3,
+      "geo_tokens": 3,
+      "fig_token_share": 0.5,
+      "fig_stem_types": 3,
+      "geo_stem_types": 3
+    },
+    "61": {
+      "total_tokens": 45,
+      "fig_tokens": 12,
+      "geo_tokens": 33,
+      "fig_token_share": 0.2667,
+      "fig_stem_types": 7,
+      "geo_stem_types": 23
+    },
+    "1": {
+      "total_tokens": 124,
+      "fig_tokens": 91,
+      "geo_tokens": 33,
+      "fig_token_share": 0.7339,
+      "fig_stem_types": 21,
+      "geo_stem_types": 13
+    }
+  },
+  "suffix_pair_co_selection_vs_1000x_null": [
+    {
+      "pair": ".76 & .10",
+      "shared_stems_ge2": 14,
+      "jaccard": 0.2029,
+      "observed": 14,
+      "null_mean": 34.37,
+      "null_sd": 3.01,
+      "z": -6.77,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".76 & .1",
+      "shared_stems_ge2": 4,
+      "jaccard": 0.0606,
+      "observed": 4,
+      "null_mean": 20.46,
+      "null_sd": 2.44,
+      "z": -6.76,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".10 & .6",
+      "shared_stems_ge2": 6,
+      "jaccard": 0.1818,
+      "observed": 6,
+      "null_mean": 21.96,
+      "null_sd": 2.58,
+      "z": -6.19,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".10 & .1",
+      "shared_stems_ge2": 3,
+      "jaccard": 0.1071,
+      "observed": 3,
+      "null_mean": 16.06,
+      "null_sd": 2.31,
+      "z": -5.65,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".6 & .1",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.0833,
+      "observed": 2,
+      "null_mean": 14.6,
+      "null_sd": 2.3,
+      "z": -5.47,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".76 & .3",
+      "shared_stems_ge2": 16,
+      "jaccard": 0.2162,
+      "observed": 16,
+      "null_mean": 31.78,
+      "null_sd": 3.04,
+      "z": -5.19,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".76 & .6",
+      "shared_stems_ge2": 14,
+      "jaccard": 0.2188,
+      "observed": 14,
+      "null_mean": 29.51,
+      "null_sd": 3.01,
+      "z": -5.15,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".3 & .1",
+      "shared_stems_ge2": 5,
+      "jaccard": 0.1515,
+      "observed": 5,
+      "null_mean": 15.32,
+      "null_sd": 2.26,
+      "z": -4.57,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".3 & .6",
+      "shared_stems_ge2": 9,
+      "jaccard": 0.2432,
+      "observed": 9,
+      "null_mean": 20.61,
+      "null_sd": 2.57,
+      "z": -4.53,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".10 & .3",
+      "shared_stems_ge2": 12,
+      "jaccard": 0.3077,
+      "observed": 12,
+      "null_mean": 23.31,
+      "null_sd": 2.6,
+      "z": -4.34,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".6 & .74",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.0909,
+      "observed": 2,
+      "null_mean": 8.46,
+      "null_sd": 1.81,
+      "z": -3.56,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".3 & .74",
+      "shared_stems_ge2": 3,
+      "jaccard": 0.0909,
+      "observed": 3,
+      "null_mean": 8.79,
+      "null_sd": 1.78,
+      "z": -3.26,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".10 & .74",
+      "shared_stems_ge2": 3,
+      "jaccard": 0.1154,
+      "observed": 3,
+      "null_mean": 9.11,
+      "null_sd": 1.91,
+      "z": -3.2,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.001
+    },
+    {
+      "pair": ".76 & .74",
+      "shared_stems_ge2": 6,
+      "jaccard": 0.0968,
+      "observed": 6,
+      "null_mean": 10.96,
+      "null_sd": 1.9,
+      "z": -2.61,
+      "emp_p_ge": 1.0,
+      "emp_p_le": 0.008
+    },
+    {
+      "pair": ".74 & .1",
+      "shared_stems_ge2": 3,
+      "jaccard": 0.2308,
+      "observed": 3,
+      "null_mean": 6.88,
+      "null_sd": 1.78,
+      "z": -2.18,
+      "emp_p_ge": 0.996,
+      "emp_p_le": 0.019
+    },
+    {
+      "pair": ".6 & .63",
+      "shared_stems_ge2": 1,
+      "jaccard": 0.0526,
+      "observed": 1,
+      "null_mean": 3.33,
+      "null_sd": 1.31,
+      "z": -1.78,
+      "emp_p_ge": 0.992,
+      "emp_p_le": 0.0639
+    },
+    {
+      "pair": ".10 & .63",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.087,
+      "observed": 2,
+      "null_mean": 3.54,
+      "null_sd": 1.31,
+      "z": -1.18,
+      "emp_p_ge": 0.952,
+      "emp_p_le": 0.2138
+    },
+    {
+      "pair": ".3 & .63",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.0667,
+      "observed": 2,
+      "null_mean": 3.45,
+      "null_sd": 1.28,
+      "z": -1.13,
+      "emp_p_ge": 0.9481,
+      "emp_p_le": 0.2298
+    },
+    {
+      "pair": ".76 & .63",
+      "shared_stems_ge2": 3,
+      "jaccard": 0.0492,
+      "observed": 3,
+      "null_mean": 4.02,
+      "null_sd": 1.35,
+      "z": -0.75,
+      "emp_p_ge": 0.8831,
+      "emp_p_le": 0.3606
+    },
+    {
+      "pair": ".63 & .1",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.2,
+      "observed": 2,
+      "null_mean": 2.84,
+      "null_sd": 1.23,
+      "z": -0.68,
+      "emp_p_ge": 0.8711,
+      "emp_p_le": 0.4196
+    },
+    {
+      "pair": ".63 & .74",
+      "shared_stems_ge2": 2,
+      "jaccard": 0.25,
+      "observed": 2,
+      "null_mean": 1.97,
+      "null_sd": 1.1,
+      "z": 0.02,
+      "emp_p_ge": 0.6583,
+      "emp_p_le": 0.7043
+    }
+  ],
+  "syntactic_frame_shift_test": {
+    "BARE": {
+      "n_qualifying_stems_ge5": 141,
+      "mean_cross_stem_context_cosine": 0.1945,
+      "n_stem_pairs": 9870,
+      "mean_within_stem_vs_bare_cosine": null,
+      "n_stems_with_bare_ge5": 0
+    },
+    "76": {
+      "n_qualifying_stems_ge5": 28,
+      "mean_cross_stem_context_cosine": 0.1151,
+      "n_stem_pairs": 378,
+      "mean_within_stem_vs_bare_cosine": 0.1558,
+      "n_stems_with_bare_ge5": 28
+    },
+    "10": {
+      "n_qualifying_stems_ge5": 15,
+      "mean_cross_stem_context_cosine": 0.1099,
+      "n_stem_pairs": 105,
+      "mean_within_stem_vs_bare_cosine": 0.3182,
+      "n_stems_with_bare_ge5": 15
+    },
+    "3": {
+      "n_qualifying_stems_ge5": 11,
+      "mean_cross_stem_context_cosine": 0.0707,
+      "n_stem_pairs": 55,
+      "mean_within_stem_vs_bare_cosine": 0.1927,
+      "n_stems_with_bare_ge5": 11
+    },
+    "6": {
+      "n_qualifying_stems_ge5": 5,
+      "mean_cross_stem_context_cosine": 0.2842,
+      "n_stem_pairs": 10,
+      "mean_within_stem_vs_bare_cosine": 0.3284,
+      "n_stems_with_bare_ge5": 5
+    },
+    "63": {
+      "n_qualifying_stems_ge5": 2,
+      "mean_cross_stem_context_cosine": 0.0,
+      "n_stem_pairs": 1,
+      "mean_within_stem_vs_bare_cosine": 0.3202,
+      "n_stems_with_bare_ge5": 2
+    },
+    "74": {
+      "n_qualifying_stems_ge5": 1,
+      "mean_cross_stem_context_cosine": null,
+      "n_stem_pairs": 0,
+      "mean_within_stem_vs_bare_cosine": 0.3212,
+      "n_stems_with_bare_ge5": 1
+    },
+    "549": {
+      "n_qualifying_stems_ge5": 0,
+      "mean_cross_stem_context_cosine": null,
+      "n_stem_pairs": 0,
+      "mean_within_stem_vs_bare_cosine": null,
+      "n_stems_with_bare_ge5": 0
+    },
+    "61": {
+      "n_qualifying_stems_ge5": 0,
+      "mean_cross_stem_context_cosine": null,
+      "n_stem_pairs": 0,
+      "mean_within_stem_vs_bare_cosine": null,
+      "n_stems_with_bare_ge5": 0
+    },
+    "1": {
+      "n_qualifying_stems_ge5": 5,
+      "mean_cross_stem_context_cosine": 0.0534,
+      "n_stem_pairs": 10,
+      "mean_within_stem_vs_bare_cosine": 0.2335,
+      "n_stems_with_bare_ge5": 5
+    }
+  },
+  "kober_complete_paradigm_grids": {
+    "stems_with_BARE_6_10_3": {
+      "count": 15,
+      "stems": [
+        "2",
+        "1",
+        "4",
+        "400",
+        "700",
+        "200",
+        "5",
+        "6",
+        "50",
+        "20",
+        "8",
+        "11",
+        "73",
+        "10",
+        "65"
+      ]
+    },
+    "stems_with_BARE_76_6_10": {
+      "count": 17,
+      "stems": [
+        "2",
+        "1",
+        "4",
+        "400",
+        "700",
+        "200",
+        "5",
+        "6",
+        "20",
+        "8",
+        "11",
+        "73",
+        "10",
+        "67",
+        "65",
+        "72",
+        "420"
+      ]
+    },
+    "stems_with_all5_BARE_76_6_10_3": {
+      "count": 14,
+      "stems": [
+        "2",
+        "1",
+        "4",
+        "400",
+        "700",
+        "200",
+        "5",
+        "6",
+        "20",
+        "8",
+        "11",
+        "73",
+        "10",
+        "65"
+      ]
+    }
+  },
+  "top_30_paradigm_stems": [
+    {
+      "stem": "1",
+      "class": "GEO",
+      "total_tokens": 376,
+      "n_suffix_states": 8,
+      "suffix_counts": {
+        "BARE": 288,
+        "10": 33,
+        "6": 22,
+        "76": 11,
+        "63": 10,
+        "3": 5,
+        "61": 4,
+        "74": 3
+      }
+    },
+    {
+      "stem": "200",
+      "class": "FIG",
+      "total_tokens": 157,
+      "n_suffix_states": 8,
+      "suffix_counts": {
+        "BARE": 121,
+        "1": 11,
+        "10": 7,
+        "76": 7,
+        "63": 6,
+        "74": 2,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "stem": "6",
+      "class": "GEO",
+      "total_tokens": 147,
+      "n_suffix_states": 8,
+      "suffix_counts": {
+        "BARE": 105,
+        "74": 23,
+        "1": 5,
+        "76": 4,
+        "6": 3,
+        "10": 3,
+        "3": 3,
+        "549": 1
+      }
+    },
+    {
+      "stem": "10",
+      "class": "GEO",
+      "total_tokens": 55,
+      "n_suffix_states": 8,
+      "suffix_counts": {
+        "BARE": 28,
+        "1": 12,
+        "6": 7,
+        "76": 3,
+        "3": 2,
+        "61": 1,
+        "63": 1,
+        "10": 1
+      }
+    },
+    {
+      "stem": "4",
+      "class": "GEO",
+      "total_tokens": 236,
+      "n_suffix_states": 7,
+      "suffix_counts": {
+        "BARE": 170,
+        "6": 49,
+        "10": 5,
+        "3": 5,
+        "76": 5,
+        "61": 1,
+        "74": 1
+      }
+    },
+    {
+      "stem": "2",
+      "class": "GEO",
+      "total_tokens": 381,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 336,
+        "10": 21,
+        "76": 15,
+        "6": 4,
+        "3": 4,
+        "63": 1
+      }
+    },
+    {
+      "stem": "400",
+      "class": "FIG",
+      "total_tokens": 233,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 219,
+        "76": 8,
+        "3": 3,
+        "63": 1,
+        "6": 1,
+        "10": 1
+      }
+    },
+    {
+      "stem": "700",
+      "class": "FIG",
+      "total_tokens": 196,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 161,
+        "76": 19,
+        "10": 10,
+        "61": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "stem": "5",
+      "class": "GEO",
+      "total_tokens": 149,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 135,
+        "10": 6,
+        "76": 4,
+        "3": 2,
+        "6": 1,
+        "63": 1
+      }
+    },
+    {
+      "stem": "50",
+      "class": "GEO",
+      "total_tokens": 88,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 74,
+        "10": 6,
+        "3": 4,
+        "6": 2,
+        "74": 1,
+        "61": 1
+      }
+    },
+    {
+      "stem": "11",
+      "class": "GEO",
+      "total_tokens": 72,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 57,
+        "10": 8,
+        "76": 4,
+        "6": 1,
+        "3": 1,
+        "74": 1
+      }
+    },
+    {
+      "stem": "73",
+      "class": "GEO",
+      "total_tokens": 68,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "6": 35,
+        "BARE": 25,
+        "76": 5,
+        "3": 1,
+        "61": 1,
+        "10": 1
+      }
+    },
+    {
+      "stem": "65",
+      "class": "GEO",
+      "total_tokens": 44,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 30,
+        "3": 9,
+        "10": 2,
+        "6": 1,
+        "74": 1,
+        "76": 1
+      }
+    },
+    {
+      "stem": "74",
+      "class": "GEO",
+      "total_tokens": 28,
+      "n_suffix_states": 6,
+      "suffix_counts": {
+        "BARE": 23,
+        "10": 1,
+        "76": 1,
+        "74": 1,
+        "1": 1,
+        "3": 1
+      }
+    },
+    {
+      "stem": "22",
+      "class": "GEO",
+      "total_tokens": 185,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 174,
+        "10": 6,
+        "76": 3,
+        "61": 1,
+        "3": 1
+      }
+    },
+    {
+      "stem": "280",
+      "class": "FIG",
+      "total_tokens": 123,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 112,
+        "76": 6,
+        "63": 2,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "stem": "7",
+      "class": "GEO",
+      "total_tokens": 118,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 106,
+        "10": 8,
+        "76": 2,
+        "74": 1,
+        "3": 1
+      }
+    },
+    {
+      "stem": "40",
+      "class": "GEO",
+      "total_tokens": 118,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 107,
+        "3": 7,
+        "10": 2,
+        "74": 1,
+        "76": 1
+      }
+    },
+    {
+      "stem": "380",
+      "class": "FIG",
+      "total_tokens": 92,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "1": 47,
+        "3": 28,
+        "BARE": 9,
+        "10": 6,
+        "61": 2
+      }
+    },
+    {
+      "stem": "20",
+      "class": "GEO",
+      "total_tokens": 86,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 52,
+        "10": 22,
+        "6": 5,
+        "3": 5,
+        "76": 2
+      }
+    },
+    {
+      "stem": "8",
+      "class": "GEO",
+      "total_tokens": 72,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 65,
+        "3": 3,
+        "6": 2,
+        "10": 1,
+        "76": 1
+      }
+    },
+    {
+      "stem": "48",
+      "class": "GEO",
+      "total_tokens": 69,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 54,
+        "10": 7,
+        "76": 6,
+        "1": 1,
+        "74": 1
+      }
+    },
+    {
+      "stem": "9",
+      "class": "GEO",
+      "total_tokens": 55,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 43,
+        "76": 5,
+        "6": 3,
+        "3": 2,
+        "61": 2
+      }
+    },
+    {
+      "stem": "59",
+      "class": "GEO",
+      "total_tokens": 51,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 41,
+        "76": 6,
+        "6": 2,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "stem": "306",
+      "class": "FIG",
+      "total_tokens": 50,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 31,
+        "3": 15,
+        "76": 2,
+        "10": 1,
+        "74": 1
+      }
+    },
+    {
+      "stem": "67",
+      "class": "GEO",
+      "total_tokens": 45,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 31,
+        "10": 7,
+        "76": 5,
+        "1": 1,
+        "6": 1
+      }
+    },
+    {
+      "stem": "69",
+      "class": "GEO",
+      "total_tokens": 30,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 21,
+        "76": 5,
+        "6": 2,
+        "74": 1,
+        "3": 1
+      }
+    },
+    {
+      "stem": "208",
+      "class": "FIG",
+      "total_tokens": 27,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 19,
+        "76": 5,
+        "63": 1,
+        "1": 1,
+        "10": 1
+      }
+    },
+    {
+      "stem": "730",
+      "class": "FIG",
+      "total_tokens": 27,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 22,
+        "76": 2,
+        "74": 1,
+        "6": 1,
+        "1": 1
+      }
+    },
+    {
+      "stem": "86",
+      "class": "GEO",
+      "total_tokens": 14,
+      "n_suffix_states": 5,
+      "suffix_counts": {
+        "BARE": 10,
+        "1": 1,
+        "63": 1,
+        "76": 1,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,2488 @@
+{
+  "inventory": {
+    "A": {
+      "lines": 0,
+      "blocks": 0,
+      "atoms": 0,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": false
+    },
+    "B": {
+      "lines": 22,
+      "blocks": 959,
+      "atoms": 1291,
+      "sign_76_count": 8,
+      "sign_76_pct": 0.62,
+      "is_new_object": false
+    },
+    "C": {
+      "lines": 28,
+      "blocks": 770,
+      "atoms": 981,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": false
+    },
+    "D": {
+      "lines": 13,
+      "blocks": 179,
+      "atoms": 238,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": false
+    },
+    "E": {
+      "lines": 17,
+      "blocks": 661,
+      "atoms": 878,
+      "sign_76_count": 5,
+      "sign_76_pct": 0.57,
+      "is_new_object": false
+    },
+    "F": {
+      "lines": 8,
+      "blocks": 41,
+      "atoms": 45,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "G": {
+      "lines": 16,
+      "blocks": 499,
+      "atoms": 706,
+      "sign_76_count": 45,
+      "sign_76_pct": 6.37,
+      "is_new_object": false
+    },
+    "H": {
+      "lines": 24,
+      "blocks": 1225,
+      "atoms": 1596,
+      "sign_76_count": 8,
+      "sign_76_pct": 0.5,
+      "is_new_object": false
+    },
+    "I": {
+      "lines": 14,
+      "blocks": 1663,
+      "atoms": 2336,
+      "sign_76_count": 564,
+      "sign_76_pct": 24.14,
+      "is_new_object": false
+    },
+    "J": {
+      "lines": 1,
+      "blocks": 1,
+      "atoms": 2,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "K": {
+      "lines": 10,
+      "blocks": 147,
+      "atoms": 219,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": false
+    },
+    "L": {
+      "lines": 1,
+      "blocks": 44,
+      "atoms": 51,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "M": {
+      "lines": 6,
+      "blocks": 45,
+      "atoms": 48,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "N": {
+      "lines": 10,
+      "blocks": 167,
+      "atoms": 233,
+      "sign_76_count": 1,
+      "sign_76_pct": 0.43,
+      "is_new_object": false
+    },
+    "O": {
+      "lines": 7,
+      "blocks": 79,
+      "atoms": 92,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "P": {
+      "lines": 22,
+      "blocks": 1153,
+      "atoms": 1542,
+      "sign_76_count": 6,
+      "sign_76_pct": 0.39,
+      "is_new_object": false
+    },
+    "Q": {
+      "lines": 18,
+      "blocks": 691,
+      "atoms": 891,
+      "sign_76_count": 6,
+      "sign_76_pct": 0.67,
+      "is_new_object": false
+    },
+    "R": {
+      "lines": 16,
+      "blocks": 363,
+      "atoms": 455,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": false
+    },
+    "S": {
+      "lines": 16,
+      "blocks": 602,
+      "atoms": 769,
+      "sign_76_count": 3,
+      "sign_76_pct": 0.39,
+      "is_new_object": false
+    },
+    "T": {
+      "lines": 9,
+      "blocks": 110,
+      "atoms": 146,
+      "sign_76_count": 32,
+      "sign_76_pct": 21.92,
+      "is_new_object": true
+    },
+    "U": {
+      "lines": 2,
+      "blocks": 20,
+      "atoms": 24,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "V": {
+      "lines": 1,
+      "blocks": 20,
+      "atoms": 26,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "W": {
+      "lines": 0,
+      "blocks": 0,
+      "atoms": 0,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "X": {
+      "lines": 6,
+      "blocks": 23,
+      "atoms": 24,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "Y": {
+      "lines": 0,
+      "blocks": 0,
+      "atoms": 0,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    },
+    "Z": {
+      "lines": 0,
+      "blocks": 0,
+      "atoms": 0,
+      "sign_76_count": 0,
+      "sign_76_pct": 0.0,
+      "is_new_object": true
+    }
+  },
+  "totals": {
+    "objects": 26,
+    "blocks": 9462,
+    "atoms": 12593,
+    "new_blocks": 383,
+    "new_atoms": 458
+  },
+  "block_1_1_top": [
+    {
+      "pair": [
+        "400",
+        "600"
+      ],
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "57-40 _ 200.15-65.10",
+        "600-600 _ 710-20",
+        "65-200 _ 700-671"
+      ]
+    },
+    {
+      "pair": [
+        "2",
+        "21"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "50.10-9 _ 760-50",
+        "66-22.344 _ 1.63-70"
+      ]
+    },
+    {
+      "pair": [
+        "700",
+        "710"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "710-20 _ 1-710",
+        "84-34 _ 204-755"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "1.86"
+      ],
+      "frames": 1,
+      "tablets": [
+        "S"
+      ],
+      "examples": [
+        "700-2 _ 22-700"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "11"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "27-700 _ 78.308-34"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "25"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "260.1-280 _ 65-1"
+      ]
+    },
+    {
+      "pair": [
+        "1.200.50",
+        "1.240.50"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "1-200.50 _ 22-200.50"
+      ]
+    },
+    {
+      "pair": [
+        "1.52",
+        "4.52"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "4-45 _ 45-4"
+      ]
+    },
+    {
+      "pair": [
+        "110",
+        "13"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "110",
+        "141.59"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "110",
+        "200"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "117",
+        "44"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P"
+      ],
+      "examples": [
+        "144-599 _ 702-81"
+      ]
+    },
+    {
+      "pair": [
+        "117",
+        "48"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "144-591 _ 700-81"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "141.59"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "200"
+      ],
+      "frames": 1,
+      "tablets": [
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "27"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P"
+      ],
+      "examples": [
+        "22-81.61 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "141.59",
+        "200"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "22-551 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "17",
+        "21"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "11.10-48 _ 11.10-230"
+      ]
+    },
+    {
+      "pair": [
+        "2",
+        "200.52"
+      ],
+      "frames": 1,
+      "tablets": [
+        "D"
+      ],
+      "examples": [
+        "200.52-600 _ 200.52-600"
+      ]
+    },
+    {
+      "pair": [
+        "2",
+        "460"
+      ],
+      "frames": 1,
+      "tablets": [
+        "D"
+      ],
+      "examples": [
+        "200.52-600 _ 200.52-600"
+      ]
+    },
+    {
+      "pair": [
+        "20",
+        "20.440"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "440-440 _ 205-205"
+      ]
+    },
+    {
+      "pair": [
+        "200.52",
+        "460"
+      ],
+      "frames": 1,
+      "tablets": [
+        "D"
+      ],
+      "examples": [
+        "200.52-600 _ 200.52-600"
+      ]
+    },
+    {
+      "pair": [
+        "206",
+        "70"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "61.1.61-386 _ 91-91"
+      ]
+    },
+    {
+      "pair": [
+        "207.69",
+        "561"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "R"
+      ],
+      "examples": [
+        "2-1 _ 700-280"
+      ]
+    },
+    {
+      "pair": [
+        "208.73",
+        "300.22"
+      ],
+      "frames": 1,
+      "tablets": [
+        "B"
+      ],
+      "examples": [
+        "59-600 _ 430-59"
+      ]
+    },
+    {
+      "pair": [
+        "214",
+        "216"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "40-50 _ 1-366.76"
+      ]
+    },
+    {
+      "pair": [
+        "254",
+        "256"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "280-200.48 _ 755.3-734.3"
+      ]
+    },
+    {
+      "pair": [
+        "280",
+        "290"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "500-440 _ 2-40"
+      ]
+    },
+    {
+      "pair": [
+        "290",
+        "4.763"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-2 _ 2-10.70"
+      ]
+    },
+    {
+      "pair": [
+        "3",
+        "430"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "72-2 _ 72-2"
+      ]
+    },
+    {
+      "pair": [
+        "3.40",
+        "40"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "40-40 _ 390.41-378"
+      ]
+    },
+    {
+      "pair": [
+        "301",
+        "381"
+      ],
+      "frames": 1,
+      "tablets": [
+        "B"
+      ],
+      "examples": [
+        "95-66 _ 6.74-307"
+      ]
+    },
+    {
+      "pair": [
+        "307",
+        "607"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "200.4-22 _ 62.6-1"
+      ]
+    },
+    {
+      "pair": [
+        "309",
+        "464"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "6.3-180 _ 6.3-360.50"
+      ]
+    },
+    {
+      "pair": [
+        "316",
+        "356"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "40-140 _ 301-4.64"
+      ]
+    },
+    {
+      "pair": [
+        "381",
+        "385"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "534-591 _ 50-600"
+      ]
+    },
+    {
+      "pair": [
+        "386.8",
+        "551"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "15-22 _ 110-15"
+      ]
+    },
+    {
+      "pair": [
+        "4.10",
+        "4.52"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "22.243-1 _ 381-22.346"
+      ]
+    },
+    {
+      "pair": [
+        "4.64",
+        "451"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "22-8 _ 15-22"
+      ]
+    },
+    {
+      "pair": [
+        "400",
+        "430"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "40-6 _ 47-2"
+      ]
+    }
+  ],
+  "block_1_2_top": [
+    {
+      "single": "40",
+      "bigram": "40-40",
+      "frames": 5,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "40-40 _ 390.41-378",
+        "40-40 _ 40-390.41",
+        "40-40 _ 40-40"
+      ]
+    },
+    {
+      "single": "440",
+      "bigram": "440-440",
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "220.9-220.9 _ 440-440",
+        "440-440 _ 20-205",
+        "440-440 _ 305-305"
+      ]
+    },
+    {
+      "single": "4.64",
+      "bigram": "4-64",
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "22-8 _ 15-22",
+        "430.76-76.63 _ 670-700"
+      ]
+    },
+    {
+      "single": "700",
+      "bigram": "700-700",
+      "frames": 2,
+      "tablets": [
+        "R"
+      ],
+      "examples": [
+        "280-3 _ 700-700",
+        "700-700 _ 244.1-682"
+      ]
+    },
+    {
+      "single": "790",
+      "bigram": "790-790",
+      "frames": 2,
+      "tablets": [
+        "G"
+      ],
+      "examples": [
+        "222-124 _ 790-790",
+        "790-790 _ 222.76-290"
+      ]
+    },
+    {
+      "single": "90",
+      "bigram": "90-90",
+      "frames": 2,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "67.76-149 _ 90-90",
+        "90-90 _ 9.76-600"
+      ]
+    },
+    {
+      "single": "1",
+      "bigram": "1-66",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "66.48-66 _ 66-100"
+      ]
+    },
+    {
+      "single": "1.10",
+      "bigram": "48-1.10",
+      "frames": 1,
+      "tablets": [
+        "L"
+      ],
+      "examples": [
+        "48-48 _ 380.48-216"
+      ]
+    },
+    {
+      "single": "1.6",
+      "bigram": "1.6-381",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-2 _ 381-381"
+      ]
+    },
+    {
+      "single": "1.6",
+      "bigram": "2-1.6",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-2 _ 381-381"
+      ]
+    },
+    {
+      "single": "1.6",
+      "bigram": "381-1.6",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "381-381 _ 774.67.774-70"
+      ]
+    },
+    {
+      "single": "1.6",
+      "bigram": "700-1.6",
+      "frames": 1,
+      "tablets": [
+        "G"
+      ],
+      "examples": [
+        "700-700 _ 700-430"
+      ]
+    },
+    {
+      "single": "1.6.711",
+      "bigram": "1.6-1.6.109",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "50.711-606 _ 50-755"
+      ]
+    },
+    {
+      "single": "10.70",
+      "bigram": "2-10.70",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-290 _ 760-40"
+      ]
+    },
+    {
+      "single": "10.70",
+      "bigram": "290-10.70",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-2 _ 760-40"
+      ]
+    },
+    {
+      "single": "102",
+      "bigram": "48.10-102",
+      "frames": 1,
+      "tablets": [
+        "V"
+      ],
+      "examples": [
+        "48.10-48.10 _ 700-700"
+      ]
+    },
+    {
+      "single": "102.3",
+      "bigram": "3-102.3",
+      "frames": 1,
+      "tablets": [
+        "S"
+      ],
+      "examples": [
+        "3-3 _ 141-286"
+      ]
+    },
+    {
+      "single": "121",
+      "bigram": "121-600",
+      "frames": 1,
+      "tablets": [
+        "Q"
+      ],
+      "examples": [
+        "42-600 _ 600-600"
+      ]
+    },
+    {
+      "single": "124",
+      "bigram": "124-790",
+      "frames": 1,
+      "tablets": [
+        "G"
+      ],
+      "examples": [
+        "62.73-222 _ 790-790"
+      ]
+    },
+    {
+      "single": "149",
+      "bigram": "149-90",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "300-67.76 _ 90-90"
+      ]
+    },
+    {
+      "single": "175",
+      "bigram": "175-2",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "90-76 _ 2-2"
+      ]
+    },
+    {
+      "single": "19.69",
+      "bigram": "19-69",
+      "frames": 1,
+      "tablets": [
+        "G",
+        "K"
+      ],
+      "examples": [
+        "79-450 _ 380.1.3-162"
+      ]
+    },
+    {
+      "single": "2",
+      "bigram": "2-48.10",
+      "frames": 1,
+      "tablets": [
+        "V"
+      ],
+      "examples": [
+        "51-200.200.11 _ 48.10-48.10"
+      ]
+    },
+    {
+      "single": "2.10.245",
+      "bigram": "2.10-254",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "79-1.600 _ 79-1.600"
+      ]
+    },
+    {
+      "single": "20",
+      "bigram": "440-20",
+      "frames": 1,
+      "tablets": [
+        "P"
+      ],
+      "examples": [
+        "440-440 _ 205-205"
+      ]
+    },
+    {
+      "single": "20",
+      "bigram": "440-20.440",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "440-440 _ 205-205"
+      ]
+    },
+    {
+      "single": "20.10",
+      "bigram": "2-20.10",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "2-2 _ 522.76-27"
+      ]
+    },
+    {
+      "single": "20.3",
+      "bigram": "20-3",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "504.3-144 _ 200-6.3"
+      ]
+    },
+    {
+      "single": "20.440",
+      "bigram": "440-20",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "440-440 _ 205-205"
+      ]
+    },
+    {
+      "single": "20.440",
+      "bigram": "440-20.440",
+      "frames": 1,
+      "tablets": [
+        "H"
+      ],
+      "examples": [
+        "440-440 _ 205-205"
+      ]
+    },
+    {
+      "single": "20.6",
+      "bigram": "21-20.6",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "200-372 _ 214-1"
+      ]
+    },
+    {
+      "single": "200",
+      "bigram": "200-4",
+      "frames": 1,
+      "tablets": [
+        "H"
+      ],
+      "examples": [
+        "5-36 _ 4-4"
+      ]
+    },
+    {
+      "single": "200.5",
+      "bigram": "200-5",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ],
+      "examples": [
+        "631-208 _ 21.5-2"
+      ]
+    },
+    {
+      "single": "200.63",
+      "bigram": "200.63-346",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "301-200.1 _ 215-1.52"
+      ]
+    },
+    {
+      "single": "202",
+      "bigram": "202-21",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "1.63-70 _ 382-382"
+      ]
+    },
+    {
+      "single": "204.76",
+      "bigram": "5-204.76",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "5-5 _ 22-536"
+      ]
+    },
+    {
+      "single": "206",
+      "bigram": "206-700.10",
+      "frames": 1,
+      "tablets": [
+        "S"
+      ],
+      "examples": [
+        "1.670-206 _ 700.10-700.10"
+      ]
+    },
+    {
+      "single": "208.73",
+      "bigram": "26-6",
+      "frames": 1,
+      "tablets": [
+        "B"
+      ],
+      "examples": [
+        "59-600 _ 430-59"
+      ]
+    },
+    {
+      "single": "21.10",
+      "bigram": "421-21.10",
+      "frames": 1,
+      "tablets": [
+        "P"
+      ],
+      "examples": [
+        "316-8 _ 21.10-144"
+      ]
+    },
+    {
+      "single": "214",
+      "bigram": "214-700",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "600-1 _ 700-700"
+      ]
+    }
+  ],
+  "block_0_1_top": [
+    {
+      "sign": "2",
+      "frames": 9,
+      "tablets": [
+        "C",
+        "I"
+      ],
+      "examples": [
+        "1.6-5 _ 2-2",
+        "2-2 _ 1.6-381",
+        "2-2 _ 20.10-522.76"
+      ]
+    },
+    {
+      "sign": "40",
+      "frames": 8,
+      "tablets": [
+        "C",
+        "R"
+      ],
+      "examples": [
+        "20-670 _ 40-40",
+        "40-40 _ 390.41-378",
+        "40-40 _ 40-390.41"
+      ]
+    },
+    {
+      "sign": "700",
+      "frames": 8,
+      "tablets": [
+        "C",
+        "G",
+        "R"
+      ],
+      "examples": [
+        "1-214 _ 700-700",
+        "27.330-48 _ 700-700",
+        "280-3 _ 700-700"
+      ]
+    },
+    {
+      "sign": "440",
+      "frames": 7,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "220.9-220.9 _ 440-440",
+        "220.9-440 _ 440-440",
+        "440-440 _ 20-205"
+      ]
+    },
+    {
+      "sign": "600",
+      "frames": 4,
+      "tablets": [
+        "C",
+        "H",
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "254-301 _ 15-301",
+        "600-121 _ 600-600",
+        "600-600 _ 710-20"
+      ]
+    },
+    {
+      "sign": "790",
+      "frames": 4,
+      "tablets": [
+        "G"
+      ],
+      "examples": [
+        "124-790 _ 790-790",
+        "222-124 _ 790-790",
+        "790-790 _ 222.76-290"
+      ]
+    },
+    {
+      "sign": "90",
+      "frames": 4,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "149-90 _ 90-90",
+        "67.76-149 _ 90-90",
+        "90-90 _ 9.76-600"
+      ]
+    },
+    {
+      "sign": "22",
+      "frames": 3,
+      "tablets": [
+        "H",
+        "I"
+      ],
+      "examples": [
+        "2.69-739 _ 22-22",
+        "22-22 _ 600-72",
+        "604-76 _ 532-700"
+      ]
+    },
+    {
+      "sign": "21",
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "200-372 _ 20.6-214",
+        "70-202 _ 382-382"
+      ]
+    },
+    {
+      "sign": "3",
+      "frames": 2,
+      "tablets": [
+        "S"
+      ],
+      "examples": [
+        "2-34 _ 3-3",
+        "3-3 _ 102.3-141"
+      ]
+    },
+    {
+      "sign": "300.44",
+      "frames": 2,
+      "tablets": [
+        "E"
+      ],
+      "examples": [
+        "300.44-300.44 _ 300.53-200",
+        "4.430-22.380 _ 300.44-300.44"
+      ]
+    },
+    {
+      "sign": "381",
+      "frames": 2,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-1.6 _ 381-381",
+        "381-381 _ 1.6-774.67.774"
+      ]
+    },
+    {
+      "sign": "4",
+      "frames": 2,
+      "tablets": [
+        "H"
+      ],
+      "examples": [
+        "36-200 _ 4-4",
+        "4-4 _ 7-21"
+      ]
+    },
+    {
+      "sign": "48",
+      "frames": 2,
+      "tablets": [
+        "L"
+      ],
+      "examples": [
+        "48-48 _ 1.10-380.48",
+        "780-72 _ 48-48"
+      ]
+    },
+    {
+      "sign": "48.10",
+      "frames": 2,
+      "tablets": [
+        "V"
+      ],
+      "examples": [
+        "200.200.11-2 _ 48.10-48.10",
+        "48.10-48.10 _ 102-700"
+      ]
+    },
+    {
+      "sign": "5",
+      "frames": 2,
+      "tablets": [
+        "I"
+      ],
+      "examples": [
+        "5-5 _ 204.76-22",
+        "87-529 _ 5-5"
+      ]
+    },
+    {
+      "sign": "57",
+      "frames": 2,
+      "tablets": [
+        "V"
+      ],
+      "examples": [
+        "200-748 _ 57-57",
+        "57-57 _ 70-61.61"
+      ]
+    },
+    {
+      "sign": "605.700",
+      "frames": 2,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "53-380.1 _ 605.700-605.700",
+        "605.700-605.700 _ 670-380.1"
+      ]
+    },
+    {
+      "sign": "700.10",
+      "frames": 2,
+      "tablets": [
+        "S"
+      ],
+      "examples": [
+        "206-206 _ 700.10-700.10",
+        "700.10-700.10 _ 700.61-53"
+      ]
+    },
+    {
+      "sign": "15",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "22-8.6 _ 22-8"
+      ]
+    },
+    {
+      "sign": "20",
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "208-20 _ 4-21"
+      ]
+    },
+    {
+      "sign": "290",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "2-2 _ 10.70-760"
+      ]
+    },
+    {
+      "sign": "3.40",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "40-40 _ 390.41-378"
+      ]
+    },
+    {
+      "sign": "30",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "S"
+      ],
+      "examples": [
+        "22-607 _ 607-1"
+      ]
+    },
+    {
+      "sign": "346",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ],
+      "examples": [
+        "200.1-200.63 _ 215-1.52"
+      ]
+    },
+    {
+      "sign": "400",
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ],
+      "examples": [
+        "600-600 _ 710-20"
+      ]
+    },
+    {
+      "sign": "421",
+      "frames": 1,
+      "tablets": [
+        "P"
+      ],
+      "examples": [
+        "316-8 _ 21.10-21.10"
+      ]
+    },
+    {
+      "sign": "47",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ],
+      "examples": [
+        "6-400 _ 2-2"
+      ]
+    },
+    {
+      "sign": "521",
+      "frames": 1,
+      "tablets": [
+        "G",
+        "N"
+      ],
+      "examples": [
+        "280-1 _ 280-1"
+      ]
+    },
+    {
+      "sign": "616",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "R"
+      ],
+      "examples": [
+        "700-280 _ 1-7"
+      ]
+    }
+  ],
+  "atom_1_1_top": [
+    {
+      "pair": [
+        "2",
+        "21"
+      ],
+      "frames": 6,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "254",
+        "256"
+      ],
+      "frames": 4,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "400",
+        "600"
+      ],
+      "frames": 4,
+      "tablets": [
+        "G",
+        "H",
+        "K",
+        "P",
+        "Q",
+        "R"
+      ]
+    },
+    {
+      "pair": [
+        "10",
+        "62"
+      ],
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "132",
+        "50"
+      ],
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "430",
+        "431"
+      ],
+      "frames": 3,
+      "tablets": [
+        "E",
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "48",
+        "49"
+      ],
+      "frames": 3,
+      "tablets": [
+        "B",
+        "E",
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "8",
+        "81"
+      ],
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "10",
+        "52"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "205",
+        "215"
+      ],
+      "frames": 2,
+      "tablets": [
+        "B",
+        "H",
+        "N",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "220",
+        "320"
+      ],
+      "frames": 2,
+      "tablets": [
+        "B",
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "280",
+        "290"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "301",
+        "394"
+      ],
+      "frames": 2,
+      "tablets": [
+        "B"
+      ]
+    },
+    {
+      "pair": [
+        "45",
+        "46"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "56",
+        "84"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "591",
+        "9"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "700",
+        "710"
+      ],
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "700",
+        "76"
+      ],
+      "frames": 2,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "11"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "2"
+      ],
+      "frames": 1,
+      "tablets": [
+        "B"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "20"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "22"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "25"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "3"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C",
+        "K"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "4"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "430"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "I",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "45"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "1",
+        "70"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "10",
+        "48"
+      ],
+      "frames": 1,
+      "tablets": [
+        "C"
+      ]
+    },
+    {
+      "pair": [
+        "10",
+        "540"
+      ],
+      "frames": 1,
+      "tablets": [
+        "S"
+      ]
+    },
+    {
+      "pair": [
+        "109",
+        "711"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "110",
+        "13"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "110",
+        "200"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "117",
+        "44"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "117",
+        "48"
+      ],
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "200"
+      ],
+      "frames": 1,
+      "tablets": [
+        "Q"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "27"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "70"
+      ],
+      "frames": 1,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "pair": [
+        "13",
+        "700"
+      ],
+      "frames": 1,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "pair": [
+        "133",
+        "381"
+      ],
+      "frames": 1,
+      "tablets": [
+        "P"
+      ]
+    }
+  ],
+  "atom_1_2_reduplications": [
+    {
+      "single": "40",
+      "bigram": "40-40",
+      "frames": 5,
+      "tablets": [
+        "C"
+      ]
+    },
+    {
+      "single": "440",
+      "bigram": "440-440",
+      "frames": 4,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "single": "200",
+      "bigram": "200-200",
+      "frames": 2,
+      "tablets": [
+        "R"
+      ]
+    },
+    {
+      "single": "700",
+      "bigram": "700-700",
+      "frames": 2,
+      "tablets": [
+        "R"
+      ]
+    },
+    {
+      "single": "790",
+      "bigram": "790-790",
+      "frames": 2,
+      "tablets": [
+        "G"
+      ]
+    },
+    {
+      "single": "90",
+      "bigram": "90-90",
+      "frames": 2,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "single": "100",
+      "bigram": "22-22",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "single": "2",
+      "bigram": "2-2",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ]
+    },
+    {
+      "single": "3",
+      "bigram": "40-40",
+      "frames": 1,
+      "tablets": [
+        "C"
+      ]
+    },
+    {
+      "single": "371",
+      "bigram": "19-19",
+      "frames": 1,
+      "tablets": [
+        "G",
+        "K"
+      ]
+    },
+    {
+      "single": "4",
+      "bigram": "4-4",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P"
+      ]
+    },
+    {
+      "single": "600",
+      "bigram": "600-600",
+      "frames": 1,
+      "tablets": [
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "single": "66",
+      "bigram": "66-66",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "single": "7",
+      "bigram": "1-1",
+      "frames": 1,
+      "tablets": [
+        "H",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "single": "70",
+      "bigram": "23-23",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "single": "700",
+      "bigram": "23-23",
+      "frames": 1,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "single": "90",
+      "bigram": "19-19",
+      "frames": 1,
+      "tablets": [
+        "G",
+        "K"
+      ]
+    }
+  ],
+  "atom_0_1_top": [
+    {
+      "sign": "600",
+      "frames": 15,
+      "tablets": [
+        "B",
+        "C",
+        "D",
+        "H",
+        "I",
+        "N",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "2",
+      "frames": 11,
+      "tablets": [
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "sign": "3",
+      "frames": 11,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "H",
+        "K",
+        "Q",
+        "S"
+      ]
+    },
+    {
+      "sign": "200",
+      "frames": 10,
+      "tablets": [
+        "C",
+        "H",
+        "P",
+        "Q",
+        "R"
+      ]
+    },
+    {
+      "sign": "90",
+      "frames": 10,
+      "tablets": [
+        "I",
+        "S",
+        "T"
+      ]
+    },
+    {
+      "sign": "40",
+      "frames": 9,
+      "tablets": [
+        "C",
+        "I",
+        "R"
+      ]
+    },
+    {
+      "sign": "700",
+      "frames": 9,
+      "tablets": [
+        "C",
+        "G",
+        "I",
+        "R"
+      ]
+    },
+    {
+      "sign": "440",
+      "frames": 8,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "5",
+      "frames": 6,
+      "tablets": [
+        "B",
+        "C",
+        "H",
+        "I",
+        "M"
+      ]
+    },
+    {
+      "sign": "1",
+      "frames": 5,
+      "tablets": [
+        "C",
+        "G",
+        "H",
+        "K",
+        "P",
+        "Q",
+        "S"
+      ]
+    },
+    {
+      "sign": "4",
+      "frames": 5,
+      "tablets": [
+        "C",
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "52",
+      "frames": 5,
+      "tablets": [
+        "C",
+        "E",
+        "H",
+        "N",
+        "P"
+      ]
+    },
+    {
+      "sign": "21",
+      "frames": 4,
+      "tablets": [
+        "H",
+        "I",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "22",
+      "frames": 4,
+      "tablets": [
+        "H",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "sign": "6",
+      "frames": 4,
+      "tablets": [
+        "B",
+        "C",
+        "E",
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "790",
+      "frames": 4,
+      "tablets": [
+        "G"
+      ]
+    },
+    {
+      "sign": "10",
+      "frames": 3,
+      "tablets": [
+        "E",
+        "P",
+        "Q",
+        "S"
+      ]
+    },
+    {
+      "sign": "381",
+      "frames": 3,
+      "tablets": [
+        "C",
+        "H",
+        "P"
+      ]
+    },
+    {
+      "sign": "421",
+      "frames": 3,
+      "tablets": [
+        "G",
+        "P"
+      ]
+    },
+    {
+      "sign": "48",
+      "frames": 3,
+      "tablets": [
+        "I",
+        "L"
+      ]
+    },
+    {
+      "sign": "549",
+      "frames": 3,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "57",
+      "frames": 3,
+      "tablets": [
+        "C",
+        "V"
+      ]
+    },
+    {
+      "sign": "62",
+      "frames": 3,
+      "tablets": [
+        "D",
+        "E",
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "670",
+      "frames": 3,
+      "tablets": [
+        "B",
+        "H",
+        "N",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "76",
+      "frames": 3,
+      "tablets": [
+        "I"
+      ]
+    },
+    {
+      "sign": "305",
+      "frames": 2,
+      "tablets": [
+        "B",
+        "H",
+        "I",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "320",
+      "frames": 2,
+      "tablets": [
+        "B",
+        "H",
+        "R"
+      ]
+    },
+    {
+      "sign": "60",
+      "frames": 2,
+      "tablets": [
+        "H",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "sign": "66",
+      "frames": 2,
+      "tablets": [
+        "H",
+        "Q"
+      ]
+    },
+    {
+      "sign": "67",
+      "frames": 2,
+      "tablets": [
+        "Q"
+      ]
+    }
+  ]
+}

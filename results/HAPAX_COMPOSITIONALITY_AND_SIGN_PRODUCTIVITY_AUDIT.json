@@ -1,0 +1,156 @@
+{
+  "two_atom_stem_compositionality": {
+    "N_tokens": 1067,
+    "V_observed": 721,
+    "V_null_indep_mean": 894.04,
+    "V_null_sd": 8.05,
+    "V_z": -21.51,
+    "V_emp_p_more_lexicalized": 0.001,
+    "hapax_observed": 553,
+    "hapax_null_mean": 777.2,
+    "hapax_z": -16.74
+  },
+  "core_suffix_baayen_productivity": {
+    "1": {
+      "N_tokens": 122,
+      "V_stems": 33,
+      "n1_hapax_stems": 23,
+      "baayen_P": 0.1885,
+      "hapax_type_share": 0.697
+    },
+    "10": {
+      "N_tokens": 213,
+      "V_stems": 68,
+      "n1_hapax_stems": 47,
+      "baayen_P": 0.2207,
+      "hapax_type_share": 0.6912
+    },
+    "3": {
+      "N_tokens": 192,
+      "V_stems": 98,
+      "n1_hapax_stems": 69,
+      "baayen_P": 0.3594,
+      "hapax_type_share": 0.7041
+    },
+    "549": {
+      "N_tokens": 5,
+      "V_stems": 5,
+      "n1_hapax_stems": 5,
+      "baayen_P": 1.0,
+      "hapax_type_share": 1.0
+    },
+    "6": {
+      "N_tokens": 180,
+      "V_stems": 50,
+      "n1_hapax_stems": 33,
+      "baayen_P": 0.1833,
+      "hapax_type_share": 0.66
+    },
+    "61": {
+      "N_tokens": 43,
+      "V_stems": 30,
+      "n1_hapax_stems": 21,
+      "baayen_P": 0.4884,
+      "hapax_type_share": 0.7
+    },
+    "63": {
+      "N_tokens": 35,
+      "V_stems": 21,
+      "n1_hapax_stems": 18,
+      "baayen_P": 0.5143,
+      "hapax_type_share": 0.8571
+    },
+    "74": {
+      "N_tokens": 73,
+      "V_stems": 42,
+      "n1_hapax_stems": 35,
+      "baayen_P": 0.4795,
+      "hapax_type_share": 0.8333
+    },
+    "76": {
+      "N_tokens": 520,
+      "V_stems": 175,
+      "n1_hapax_stems": 102,
+      "baayen_P": 0.1962,
+      "hapax_type_share": 0.5829
+    }
+  },
+  "secondary_slot2_modifier_baayen_productivity": {
+    "9": {
+      "N_tokens": 61,
+      "V_heads": 39,
+      "n1_hapax_heads": 26,
+      "baayen_P": 0.4262,
+      "hapax_type_share": 0.6667
+    },
+    "42": {
+      "N_tokens": 30,
+      "V_heads": 20,
+      "n1_hapax_heads": 13,
+      "baayen_P": 0.4333,
+      "hapax_type_share": 0.65
+    },
+    "711": {
+      "N_tokens": 28,
+      "V_heads": 18,
+      "n1_hapax_heads": 13,
+      "baayen_P": 0.4643,
+      "hapax_type_share": 0.7222
+    },
+    "8": {
+      "N_tokens": 27,
+      "V_heads": 21,
+      "n1_hapax_heads": 17,
+      "baayen_P": 0.6296,
+      "hapax_type_share": 0.8095
+    },
+    "2": {
+      "N_tokens": 27,
+      "V_heads": 21,
+      "n1_hapax_heads": 17,
+      "baayen_P": 0.6296,
+      "hapax_type_share": 0.8095
+    },
+    "4": {
+      "N_tokens": 44,
+      "V_heads": 21,
+      "n1_hapax_heads": 12,
+      "baayen_P": 0.2727,
+      "hapax_type_share": 0.5714
+    }
+  },
+  "heaps_law_and_good_turing_comparison": {
+    "RR_stripped_stems": {
+      "N": 8801,
+      "V": 1383,
+      "n1_hapax": 811,
+      "good_turing_unseen_mass": 0.0921,
+      "hapax_type_share": 0.5864,
+      "heaps_beta": 0.6491
+    },
+    "RR_canonized_atoms": {
+      "N": 11698,
+      "V": 594,
+      "n1_hapax": 171,
+      "good_turing_unseen_mass": 0.0146,
+      "hapax_type_share": 0.2879,
+      "heaps_beta": 0.4075
+    },
+    "RapaNui_oral_words": {
+      "N": 7190,
+      "V": 1344,
+      "n1_hapax": 682,
+      "good_turing_unseen_mass": 0.0949,
+      "hapax_type_share": 0.5074,
+      "heaps_beta": 0.6438
+    },
+    "RapaNui_CV_syllables": {
+      "N": 14159,
+      "V": 85,
+      "n1_hapax": 24,
+      "good_turing_unseen_mass": 0.0017,
+      "hapax_type_share": 0.2824,
+      "heaps_beta": 0.1974
+    }
+  }
+}

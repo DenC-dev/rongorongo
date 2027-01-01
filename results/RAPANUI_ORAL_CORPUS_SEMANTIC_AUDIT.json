@@ -1,0 +1,160 @@
+{
+  "oral_corpus_word_counts": {
+    "rapanui_chants": 4951,
+    "rochal_recitations": 1365,
+    "thomson_1891_chants": 874
+  },
+  "total_oral_words": 7190,
+  "domain_counts": {
+    "FISH": {
+      "rr_dedup": 251,
+      "rapanui_oral": 22
+    },
+    "TURTLE": {
+      "rr_dedup": 242,
+      "rapanui_oral": 3
+    },
+    "LIZARD": {
+      "rr_dedup": 143,
+      "rapanui_oral": 21
+    },
+    "MOON": {
+      "rr_dedup": 183,
+      "rapanui_oral": 8
+    },
+    "BIRD": {
+      "rr_dedup": 469,
+      "rapanui_oral": 44
+    },
+    "HUMAN": {
+      "rr_dedup": 313,
+      "rapanui_oral": 40
+    },
+    "ADZE": {
+      "rr_dedup": 90,
+      "rapanui_oral": 0
+    },
+    "SEAL": {
+      "rr_dedup": 40,
+      "rapanui_oral": 8
+    }
+  },
+  "active_domains": [
+    "FISH",
+    "TURTLE",
+    "LIZARD",
+    "MOON",
+    "BIRD",
+    "HUMAN",
+    "SEAL"
+  ],
+  "mantel_pmi_test": {
+    "obs_r": -0.0705,
+    "null_mean_r": -0.0001,
+    "emp_p": 0.6583
+  },
+  "top_rr_pmi_pairs": [
+    [
+      1.205,
+      12,
+      "ADZE-SEAL"
+    ],
+    [
+      1.075,
+      48,
+      "MOON-ADZE"
+    ],
+    [
+      0.897,
+      15,
+      "LIZARD-SEAL"
+    ],
+    [
+      0.853,
+      70,
+      "HUMAN-ADZE"
+    ],
+    [
+      0.693,
+      28,
+      "HUMAN-SEAL"
+    ],
+    [
+      0.454,
+      19,
+      "FISH-SEAL"
+    ],
+    [
+      0.147,
+      130,
+      "MOON-BIRD"
+    ],
+    [
+      0.07,
+      169,
+      "FISH-BIRD"
+    ],
+    [
+      0.016,
+      157,
+      "TURTLE-BIRD"
+    ],
+    [
+      0.002,
+      201,
+      "BIRD-HUMAN"
+    ]
+  ],
+  "top_rn_pmi_pairs": [
+    [
+      0.558,
+      6,
+      "BIRD-HUMAN"
+    ],
+    [
+      0.0,
+      0,
+      "TURTLE-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "MOON-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "LIZARD-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "HUMAN-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "FISH-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "BIRD-ADZE"
+    ],
+    [
+      0.0,
+      0,
+      "ADZE-SEAL"
+    ],
+    [
+      -0.032,
+      2,
+      "LIZARD-BIRD"
+    ],
+    [
+      -0.146,
+      0,
+      "TURTLE-SEAL"
+    ]
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "C": [
+    {
+      "line": "Ca06",
+      "blocks": 30,
+      "crescents": 6,
+      "mamari_markers": {
+        "375": 1,
+        "390": 2,
+        "670": 1,
+        "711": 1,
+        "8": 1
+      }
+    },
+    {
+      "line": "Ca07",
+      "blocks": 33,
+      "crescents": 19,
+      "mamari_markers": {
+        "378": 3,
+        "390": 3,
+        "670": 3,
+        "711": 3,
+        "74": 1,
+        "8": 3
+      }
+    },
+    {
+      "line": "Ca08",
+      "blocks": 30,
+      "crescents": 17,
+      "mamari_markers": {
+        "378": 3,
+        "390": 3,
+        "670": 3,
+        "711": 3,
+        "8": 3
+      }
+    },
+    {
+      "line": "Ca09",
+      "blocks": 27,
+      "crescents": 3,
+      "mamari_markers": {
+        "670": 2
+      }
+    }
+  ],
+  "H": [
+    {
+      "line": "Hv10",
+      "blocks": 67,
+      "crescents": 4,
+      "mamari_markers": {
+        "375": 1,
+        "74": 2
+      }
+    },
+    {
+      "line": "Hv11",
+      "blocks": 53,
+      "crescents": 5,
+      "mamari_markers": {
+        "74": 3
+      }
+    }
+  ],
+  "P": [
+    {
+      "line": "Pv09",
+      "blocks": 52,
+      "crescents": 0,
+      "mamari_markers": {
+        "74": 3
+      }
+    },
+    {
+      "line": "Pv10",
+      "blocks": 58,
+      "crescents": 1,
+      "mamari_markers": {
+        "670": 1
+      }
+    },
+    {
+      "line": "Pv11",
+      "blocks": 41,
+      "crescents": 0,
+      "mamari_markers": {
+        "711": 1,
+        "74": 1
+      }
+    }
+  ],
+  "Q": [
+    {
+      "line": "Qv09",
+      "blocks": 5,
+      "crescents": 0,
+      "mamari_markers": {
+        "670": 1,
+        "8": 1
+      }
+    }
+  ],
+  "A": [
+    {
+      "line": "Ab06",
+      "blocks": 96,
+      "crescents": 4,
+      "mamari_markers": {
+        "390": 1,
+        "670": 1,
+        "74": 3
+      }
+    },
+    {
+      "line": "Ab07",
+      "blocks": 82,
+      "crescents": 5,
+      "mamari_markers": {
+        "390": 1,
+        "670": 1,
+        "74": 3,
+        "8": 1
+      }
+    }
+  ],
+  "B": [
+    {
+      "line": "Bv02",
+      "blocks": 46,
+      "crescents": 7,
+      "mamari_markers": {
+        "74": 3
+      }
+    }
+  ],
+  "R": [
+    {
+      "line": "Ra02",
+      "blocks": 26,
+      "crescents": 3,
+      "mamari_markers": {}
+    }
+  ]
+}

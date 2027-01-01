@@ -1,0 +1,657 @@
+{
+  "x76_chains": {
+    "G": [
+      {
+        "line": "Gv01",
+        "stem": "33.10",
+        "middle": "43",
+        "gap": 1,
+        "echo": "33"
+      },
+      {
+        "line": "Gv02",
+        "stem": "92",
+        "middle": "22.124",
+        "gap": 1,
+        "echo": "92"
+      },
+      {
+        "line": "Gv03",
+        "stem": "692",
+        "middle": "92-151",
+        "gap": 2,
+        "echo": "692"
+      },
+      {
+        "line": "Gv04",
+        "stem": "5",
+        "middle": "40.74-48-9",
+        "gap": 3,
+        "echo": "5"
+      },
+      {
+        "line": "Gv06",
+        "stem": "280",
+        "middle": "200",
+        "gap": 1,
+        "echo": "280"
+      },
+      {
+        "line": "Gv06",
+        "stem": "730",
+        "middle": "200",
+        "gap": 1,
+        "echo": "730"
+      },
+      {
+        "line": "Gv06",
+        "stem": "517",
+        "middle": "200",
+        "gap": 1,
+        "echo": "517"
+      },
+      {
+        "line": "Gv06",
+        "stem": "222",
+        "middle": "62.73",
+        "gap": 1,
+        "echo": "222"
+      }
+    ],
+    "I": [
+      {
+        "line": "Ia01",
+        "stem": "700",
+        "middle": "71",
+        "gap": 1,
+        "echo": "700"
+      },
+      {
+        "line": "Ia03",
+        "stem": "205",
+        "middle": "71",
+        "gap": 1,
+        "echo": "205"
+      },
+      {
+        "line": "Ia04",
+        "stem": "71",
+        "middle": "10.79",
+        "gap": 1,
+        "echo": "71"
+      },
+      {
+        "line": "Ia10",
+        "stem": "700",
+        "middle": "6",
+        "gap": 1,
+        "echo": "700"
+      },
+      {
+        "line": "Ia10",
+        "stem": "600",
+        "middle": "61.700.61",
+        "gap": 1,
+        "echo": "600"
+      },
+      {
+        "line": "Ia11",
+        "stem": "306",
+        "middle": "305",
+        "gap": 1,
+        "echo": "306"
+      },
+      {
+        "line": "Ia12",
+        "stem": "90",
+        "middle": "530",
+        "gap": 1,
+        "echo": "90"
+      },
+      {
+        "line": "Ia13",
+        "stem": "600",
+        "middle": "71-21-90",
+        "gap": 3,
+        "echo": "600"
+      },
+      {
+        "line": "Ia14",
+        "stem": "70",
+        "middle": "20.10",
+        "gap": 1,
+        "echo": "70"
+      }
+    ],
+    "T": [
+      {
+        "line": "Ta02",
+        "stem": "126",
+        "middle": "305-380.70-739",
+        "gap": 3,
+        "echo": "126"
+      },
+      {
+        "line": "Ta08",
+        "stem": "23",
+        "middle": "530-79",
+        "gap": 2,
+        "echo": "23"
+      }
+    ]
+  },
+  "solver": {
+    "joint_10_62_candidates": [
+      {
+        "syll": "a",
+        "starts": [
+          [
+            "aga, agaga",
+            "a-nga",
+            "work; to work, to make, to build, to create: O te atua i-aga-ai i te ragi, i te henua. God"
+          ],
+          [
+            "agi, agiagi",
+            "a-ngi",
+            "to know, to make sure of something, to become acquainted with; certain, true: he agi-\u00e1, th"
+          ],
+          [
+            "aho",
+            "a-ho",
+            "ancient name of the sturdy fishing-line made from the fibers of the hauhau (Triumfetta sem"
+          ],
+          [
+            "aku",
+            "a-ku",
+            "a fish."
+          ],
+          [
+            "ao",
+            "a-o",
+            "command, power, mandate, reign: tagata ao, person in power, in command, ruler. dusk, night"
+          ]
+        ],
+        "ends": [
+          [
+            "hoa",
+            "ho-a",
+            "master, owner; tagata hoa papaku, owner or relative of a dead; hoa manu, \"bird master,\" th"
+          ],
+          [
+            "hua",
+            "hu-a",
+            "testicle. figuratively: son; hua tahi, only son (no brothers, but may have sisters); fruit"
+          ],
+          [
+            "kua",
+            "ku-a",
+            "used preceding persons' names, or inserted between the article and the person's name, to m"
+          ],
+          [
+            "mea",
+            "me-a",
+            "tonsil, gill (of fish). red (probably because it is the colour of gills); light red, rose;"
+          ],
+          [
+            "nua",
+            "nu-a",
+            "mother; this seems a more ancient word than matu'a poreko. blanket, clothing, cape formerl"
+          ]
+        ]
+      },
+      {
+        "syll": "u",
+        "starts": [
+          [
+            "uku",
+            "u-ku",
+            "word used in spell-casting: e manu koe, uku, you will turn into a bird."
+          ],
+          [
+            "Upa",
+            "u-pa",
+            "name of an ancient character famous for his boasting, swaggering, obnoxious manners."
+          ],
+          [
+            "ure tiatia moana",
+            "u-re",
+            "whirlwind which descend quickly and violently onto the ocean; whirlpool, eddy."
+          ],
+          [
+            "Uru manu",
+            "u-ru",
+            "those who do not belong to the Miru tribe and who, for that reason, are held in lesser est"
+          ],
+          [
+            "\u00fa-\u00fa",
+            "u-u",
+            "to make a sound through one's closed mouth (like someone in his sleep, or someone in pain)"
+          ]
+        ],
+        "ends": [
+          [
+            "au hopu",
+            "a-u",
+            "bonito fish."
+          ],
+          [
+            "hau",
+            "ha-u",
+            "thread, line, string, ribbon; this is the name of the fibres of the hauhau tree formerly u"
+          ],
+          [
+            "heu",
+            "he-u",
+            "offspring of parents from two different tribes, person of mixed descent, e.g. father Miru "
+          ],
+          [
+            "mou",
+            "mo-u",
+            "to keep quiet, to be silent. to die: ku-mou-\u00e1 te tagata era, that man has died."
+          ],
+          [
+            "\u00fa-\u00fa",
+            "u-u",
+            "to make a sound through one's closed mouth (like someone in his sleep, or someone in pain)"
+          ]
+        ]
+      },
+      {
+        "syll": "ru",
+        "starts": [
+          [
+            "ruhi",
+            "ru-hi",
+            "a large, tasty, dark-coloured fish. west-southwest wind."
+          ],
+          [
+            "ruku, rukuruku",
+            "ru-ku",
+            "to dive; to fish underwater; diving; i-turu-era au ki tai, he-\u00fbi koai te tagata era, e-ruk"
+          ],
+          [
+            "ruru",
+            "ru-ru",
+            "a sea bird, black feathers, white wings."
+          ]
+        ],
+        "ends": [
+          [
+            "huru",
+            "hu-ru",
+            "custom, tradition, behaviour, manners, situation, circumstances; poki huru hare, child who"
+          ],
+          [
+            "puru",
+            "pu-ru",
+            "to lock up (a person or an animal); to protect oneself with a shield: he-puru hai papae; t"
+          ],
+          [
+            "ruru",
+            "ru-ru",
+            "a sea bird, black feathers, white wings."
+          ],
+          [
+            "turu",
+            "tu-ru",
+            "to come down, to go down, to descend; ka-turu-age koe ki tai, go down to the sea now; turu"
+          ],
+          [
+            "Uru manu",
+            "u-ru",
+            "those who do not belong to the Miru tribe and who, for that reason, are held in lesser est"
+          ]
+        ]
+      },
+      {
+        "syll": "ra",
+        "starts": [
+          [
+            "ra'e",
+            "ra-'e",
+            "first (always follows the noun): te tagata ra'e, the first man; (the other ordinal numeral"
+          ],
+          [
+            "rago",
+            "ra-ngo",
+            "stretcher. of two people, to lock arms together in order to carry a child or a sick person"
+          ],
+          [
+            "rako",
+            "ra-ko",
+            "to make prayers, supplications for something: tagata rako \u00fba, those who, in ancient times,"
+          ]
+        ],
+        "ends": [
+          [
+            "hora",
+            "ho-ra",
+            "ancient name of summer ( toga-hora, winter summer)."
+          ],
+          [
+            "hura",
+            "hu-ra",
+            "to fish with a small funnel-shaped net tied to the end of a pole. This fishing is done fro"
+          ],
+          [
+            "kar\u00e1",
+            "ka-ra",
+            "wing of bird."
+          ],
+          [
+            "mara",
+            "ma-ra",
+            "to start rotting, going bad (e.g. a lobster, a fish). See also mamara."
+          ],
+          [
+            "pura pura",
+            "pu-ra",
+            "descendent; koau he purapura o Miru, I am a descendent of the Miru tribe."
+          ]
+        ]
+      },
+      {
+        "syll": "hu",
+        "starts": [
+          [
+            "hua",
+            "hu-a",
+            "testicle. figuratively: son; hua tahi, only son (no brothers, but may have sisters); fruit"
+          ],
+          [
+            "huh\u00fa",
+            "hu-hu",
+            "garland of bird-feathers; such were used to adorn the boat of the king ( ariki henua )."
+          ],
+          [
+            "hura",
+            "hu-ra",
+            "to fish with a small funnel-shaped net tied to the end of a pole. This fishing is done fro"
+          ],
+          [
+            "huru",
+            "hu-ru",
+            "custom, tradition, behaviour, manners, situation, circumstances; poki huru hare, child who"
+          ],
+          [
+            "huti",
+            "hu-ti",
+            "to manage the handling of the kupega fishing-net; person who directs the handling of the n"
+          ]
+        ],
+        "ends": [
+          [
+            "huh\u00fa",
+            "hu-hu",
+            "garland of bird-feathers; such were used to adorn the boat of the king ( ariki henua )."
+          ],
+          [
+            "ihu",
+            "i-hu",
+            "nose; ihu more. snub nose, snub-nosed person. ihuihu cape, reef; ihuihu - many reefs, dang"
+          ],
+          [
+            "nohu",
+            "no-hu",
+            "a fish (small, pink); poki rima nohu, nickname of those who catch only small fish like the"
+          ]
+        ]
+      },
+      {
+        "syll": "ro",
+        "starts": [
+          [
+            "rona",
+            "ro-na",
+            "figure made of wood, or stone, or painted, representing a bird, a birdman, a lizard, etc."
+          ],
+          [
+            "roro",
+            "ro-ro",
+            "brain; tagata roro piro, idiot, literally: man of rotten brain."
+          ]
+        ],
+        "ends": [
+          [
+            "hiro",
+            "hi-ro",
+            "a deity invoked when praying for rain (meaning uncertain) to twine tree fibres ( hauhau, m"
+          ],
+          [
+            "koro",
+            "ko-ro",
+            "father (seems to be an older word than matu'a tam\u00e2roa ). feast, festival; this is the gene"
+          ],
+          [
+            "maro",
+            "ma-ro",
+            "a sort of small banner or pennant of bird feathers tied to a stick."
+          ],
+          [
+            "oro",
+            "o-ro",
+            "to flit in the air (of a bird), turning and flying up and down. to file, to scratch, to sc"
+          ],
+          [
+            "roro",
+            "ro-ro",
+            "brain; tagata roro piro, idiot, literally: man of rotten brain."
+          ]
+        ]
+      },
+      {
+        "syll": "ko",
+        "starts": [
+          [
+            "kope",
+            "ko-pe",
+            "lad, lass, youth, young man or woman; He-oho te kope ra'e Ko Ira The first youth, Ko Ira, "
+          ],
+          [
+            "koro",
+            "ko-ro",
+            "father (seems to be an older word than matu'a tam\u00e2roa ). feast, festival; this is the gene"
+          ]
+        ],
+        "ends": [
+          [
+            "kiko",
+            "ki-ko",
+            "meat, flesh: kiko moa, kiko manu, kiko \u00eeka, kiko kio'e, flesh of chicken, bird, fish, rat."
+          ],
+          [
+            "muko",
+            "mu-ko",
+            "joint father-in-law or mother-in-law."
+          ],
+          [
+            "nako",
+            "na-ko",
+            "marrow. fat; nako-\u00e1 te tagata era, that man is fat."
+          ],
+          [
+            "oko, okooko",
+            "o-ko",
+            "to take all, leaving nothing behind; te ga ipoki ku-okooko-\u00e1 i te hoga'a m\u00e1mari, the child"
+          ],
+          [
+            "rako",
+            "ra-ko",
+            "to make prayers, supplications for something: tagata rako \u00fba, those who, in ancient times,"
+          ]
+        ]
+      },
+      {
+        "syll": "tu",
+        "starts": [
+          [
+            "Tu'a Hotu Iti",
+            "tu-'a",
+            "Ancient name of the area extending from the north-east to the south-east of the island."
+          ],
+          [
+            "tui",
+            "tu-i",
+            "to sew mats, to make strings. the three stars of Orion's Belt."
+          ],
+          [
+            "turu",
+            "tu-ru",
+            "to come down, to go down, to descend; ka-turu-age koe ki tai, go down to the sea now; turu"
+          ],
+          [
+            "tu'u haviki",
+            "tu-'u",
+            "easily angered person."
+          ]
+        ],
+        "ends": [
+          [
+            "atu",
+            "a-tu",
+            "particle of meaning opposite to that of \"mai\" ; it refers to the second or third person, e"
+          ],
+          [
+            "hetu",
+            "he-tu",
+            "to (make) sound; figuratively: famous, renowned. to crumble into embers (of a bonfire)"
+          ]
+        ]
+      },
+      {
+        "syll": "hi",
+        "starts": [
+          [
+            "hika",
+            "hi-ka",
+            "to make (a fire) in the old manner (by rubbing a stick against a board): he hika i te ahi "
+          ],
+          [
+            "hina",
+            "hi-na",
+            "gey or white hair. Korohua hina tea, ruau hina tea, hoary old man, hoary old woman."
+          ],
+          [
+            "hiro",
+            "hi-ro",
+            "a deity invoked when praying for rain (meaning uncertain) to twine tree fibres ( hauhau, m"
+          ],
+          [
+            "hiva",
+            "hi-va",
+            "name of the country from where, according to tradition, came the Polynesian immigration of"
+          ]
+        ],
+        "ends": [
+          [
+            "pohi",
+            "po-hi",
+            "to shout, to challenge, to threaten; ka-pohi ki te ga poki, ina ek\u00f3 pogeha, tell the child"
+          ],
+          [
+            "ruhi",
+            "ru-hi",
+            "a large, tasty, dark-coloured fish. west-southwest wind."
+          ]
+        ]
+      },
+      {
+        "syll": "ta",
+        "starts": [
+          [
+            "tahe",
+            "ta-he",
+            "fish sperm."
+          ],
+          [
+            "taki tu'uhaho",
+            "ta-ki",
+            "name which used to be applied to people who would wander far from their homes."
+          ],
+          [
+            "Tare",
+            "ta-re",
+            "a spirit from the other world, considered benevolent and whose name was associated with th"
+          ]
+        ],
+        "ends": [
+          [
+            "\u00e2ta",
+            "a-ta",
+            "shadow: he-veveri te poki, ana tikea toona \u00e2ta, the child is frightened at seeing his shad"
+          ],
+          [
+            "mata",
+            "ma-ta",
+            "tribe, people; te mata t\u00fbai-era-\u00e1, the ancient tribes. eye; mata ite, eyewitness. mesh: ma"
+          ]
+        ]
+      },
+      {
+        "syll": "o",
+        "starts": [
+          [
+            "oho",
+            "o-ho",
+            "to go: ka-oho! go! go away! (i.e. \"goodbye\" said by the person staying behind); ka-oho-mai"
+          ],
+          [
+            "oko, okooko",
+            "o-ko",
+            "to take all, leaving nothing behind; te ga ipoki ku-okooko-\u00e1 i te hoga'a m\u00e1mari, the child"
+          ],
+          [
+            "oro",
+            "o-ro",
+            "to flit in the air (of a bird), turning and flying up and down. to file, to scratch, to sc"
+          ]
+        ],
+        "ends": [
+          [
+            "ao",
+            "a-o",
+            "command, power, mandate, reign: tagata ao, person in power, in command, ruler. dusk, night"
+          ],
+          [
+            "keo",
+            "ke-o",
+            "in human beings, upper part of the sternum, shaped like a fork; in birds, wish-bone."
+          ]
+        ]
+      },
+      {
+        "syll": "na",
+        "starts": [
+          [
+            "nako",
+            "na-ko",
+            "marrow. fat; nako-\u00e1 te tagata era, that man is fat."
+          ],
+          [
+            "nape",
+            "na-pe",
+            "to give a name to a person or to a thing: he-nape te igoa."
+          ]
+        ],
+        "ends": [
+          [
+            "hina",
+            "hi-na",
+            "gey or white hair. Korohua hina tea, ruau hina tea, hoary old man, hoary old woman."
+          ],
+          [
+            "kena",
+            "ke-na",
+            "a sea bird, with a white breast and black wings, considered a symbol of good luck and nobl"
+          ],
+          [
+            "rona",
+            "ro-na",
+            "figure made of wood, or stone, or painted, representing a bird, a birdman, a lizard, etc."
+          ]
+        ]
+      }
+    ],
+    "cv_redup_count": 34
+  }
+}

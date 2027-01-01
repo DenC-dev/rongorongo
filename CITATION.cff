@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, its reproducible audit scripts, or its derived datasets, please cite it as below."
+type: software
+title: "Rongorongo Computational Research Lab: Falsification-First Structural Epigraphy"
+abstract: >-
+  Reproducible computational epigraphy, structural linguistics, and
+  falsification-first statistical audits of the undeciphered Rongorongo
+  script of Rapa Nui (Easter Island). Evaluates morphological slot ordering,
+  compound boundary discovery, graphic-class controls, deduplicated corpus
+  statistics (DEDUP_10 and UNIQUE_TYPES), and phonetic/rebus null models
+  using pure standard-library Python scripts.
+authors:
+  - alias: "DenC-dev"
+    name: "DenC-dev"
+repository-code: "https://github.com/DenC-dev/rongorongo"
+url: "https://github.com/DenC-dev/rongorongo"
+license: "MIT"
+version: "2026.12.31"
+date-released: "2026-12-31"
+keywords:
+  - rongorongo
+  - rapa-nui
+  - computational-epigraphy
+  - undeciphered-scripts
+  - structural-linguistics
+  - falsification
+  - reproducible-research

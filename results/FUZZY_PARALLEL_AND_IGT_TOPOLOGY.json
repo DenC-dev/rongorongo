@@ -1,0 +1,465 @@
+{
+  "fuzzy_fragment_anchors": [
+    {
+      "frag": "M",
+      "frag_line": "Ma02",
+      "major": "B",
+      "major_line": "Bv12",
+      "score": 16,
+      "exact_matches": 5,
+      "aln_len": 6,
+      "frag_seg": "5-4-522-700-400-59",
+      "major_seg": "6-4-522-700-400-59"
+    },
+    {
+      "frag": "M",
+      "frag_line": "Ma02",
+      "major": "E",
+      "major_line": "Ev06",
+      "score": 15,
+      "exact_matches": 5,
+      "aln_len": 5,
+      "frag_seg": "4-522-700-400-59",
+      "major_seg": "4-522-700-400-59"
+    },
+    {
+      "frag": "M",
+      "frag_line": "Ma02",
+      "major": "G",
+      "major_line": "Gr02",
+      "score": 15,
+      "exact_matches": 5,
+      "aln_len": 5,
+      "frag_seg": "4-522-700-400-59",
+      "major_seg": "4-522-700-400-59"
+    },
+    {
+      "frag": "M",
+      "frag_line": "Ma02",
+      "major": "H",
+      "major_line": "Hv12",
+      "score": 15,
+      "exact_matches": 5,
+      "aln_len": 5,
+      "frag_seg": "4-522-700-400-59",
+      "major_seg": "4-522-700-400-59"
+    },
+    {
+      "frag": "O",
+      "frag_line": "Oa06",
+      "major": "A",
+      "major_line": "Aa01",
+      "score": 15,
+      "exact_matches": 5,
+      "aln_len": 8,
+      "frag_seg": "22-4-22-8-6-8-6",
+      "major_seg": "22-5-22-8-6-22-8-4"
+    }
+  ],
+  "topology_comparison": {
+    "Tablet_I": {
+      "name": "Tablet_I",
+      "n_segments": 561,
+      "exact_3block_pct": 53.1,
+      "unique_slot1": 162,
+      "unique_slot2": 181,
+      "unique_slot3": 204,
+      "top5_slot1_share": 0.38,
+      "top5_slot2_share": 0.214,
+      "top5_slot3_share": 0.203,
+      "jaccard_1_2": 0.234,
+      "jaccard_1_3": 0.336,
+      "jaccard_2_3": 0.254,
+      "self_sandwich_X_Y_X": 8,
+      "chain_2_to_next1": 1,
+      "chain_3_to_next1": 6,
+      "consecutive_same_slot1": 26,
+      "top5_s1": [
+        [
+          "76",
+          95
+        ],
+        [
+          "90",
+          60
+        ],
+        [
+          "430",
+          26
+        ],
+        [
+          "700",
+          18
+        ],
+        [
+          "71",
+          14
+        ]
+      ],
+      "top5_s2": [
+        [
+          "71",
+          36
+        ],
+        [
+          "11",
+          22
+        ],
+        [
+          "70",
+          19
+        ],
+        [
+          "532",
+          16
+        ],
+        [
+          "600",
+          15
+        ]
+      ],
+      "top5_s3": [
+        [
+          "90",
+          26
+        ],
+        [
+          "600",
+          20
+        ],
+        [
+          "700",
+          17
+        ],
+        [
+          "2",
+          12
+        ],
+        [
+          "27",
+          8
+        ]
+      ]
+    },
+    "Tablet_G": {
+      "name": "Tablet_G",
+      "n_segments": 43,
+      "exact_3block_pct": 20.9,
+      "unique_slot1": 34,
+      "unique_slot2": 36,
+      "unique_slot3": 32,
+      "top5_slot1_share": 0.326,
+      "top5_slot2_share": 0.244,
+      "top5_slot3_share": 0.25,
+      "jaccard_1_2": 0.077,
+      "jaccard_1_3": 0.138,
+      "jaccard_2_3": 0.153,
+      "self_sandwich_X_Y_X": 4,
+      "chain_2_to_next1": 0,
+      "chain_3_to_next1": 1,
+      "consecutive_same_slot1": 4,
+      "top5_s1": [
+        [
+          "76",
+          6
+        ],
+        [
+          "430",
+          3
+        ],
+        [
+          "5",
+          2
+        ],
+        [
+          "222",
+          2
+        ],
+        [
+          "59",
+          1
+        ]
+      ],
+      "top5_s2": [
+        [
+          "200",
+          5
+        ],
+        [
+          "70",
+          2
+        ],
+        [
+          "187",
+          1
+        ],
+        [
+          "113",
+          1
+        ],
+        [
+          "33.10",
+          1
+        ]
+      ],
+      "top5_s3": [
+        [
+          "33",
+          2
+        ],
+        [
+          "44",
+          2
+        ],
+        [
+          "31",
+          2
+        ],
+        [
+          "48",
+          2
+        ],
+        [
+          "186",
+          1
+        ]
+      ]
+    },
+    "Tablet_T": {
+      "name": "Tablet_T",
+      "n_segments": 32,
+      "exact_3block_pct": 28.1,
+      "unique_slot1": 24,
+      "unique_slot2": 20,
+      "unique_slot3": 19,
+      "top5_slot1_share": 0.406,
+      "top5_slot2_share": 0.444,
+      "top5_slot3_share": 0.3,
+      "jaccard_1_2": 0.158,
+      "jaccard_1_3": 0.103,
+      "jaccard_2_3": 0.219,
+      "self_sandwich_X_Y_X": 0,
+      "chain_2_to_next1": 1,
+      "chain_3_to_next1": 0,
+      "consecutive_same_slot1": 0,
+      "top5_s1": [
+        [
+          "76",
+          5
+        ],
+        [
+          "90",
+          3
+        ],
+        [
+          "69",
+          2
+        ],
+        [
+          "430",
+          2
+        ],
+        [
+          "4",
+          1
+        ]
+      ],
+      "top5_s2": [
+        [
+          "530",
+          3
+        ],
+        [
+          "55",
+          3
+        ],
+        [
+          "70",
+          2
+        ],
+        [
+          "430",
+          2
+        ],
+        [
+          "126",
+          2
+        ]
+      ],
+      "top5_s3": [
+        [
+          "700",
+          2
+        ],
+        [
+          "6.74",
+          1
+        ],
+        [
+          "53",
+          1
+        ],
+        [
+          "380.70",
+          1
+        ],
+        [
+          "69",
+          1
+        ]
+      ]
+    },
+    "Thomson_Atua_Matariri": {
+      "name": "Thomson_Atua_Matariri",
+      "n_segments": 28,
+      "exact_3block_pct": 100.0,
+      "unique_slot1": 26,
+      "unique_slot2": 28,
+      "unique_slot3": 27,
+      "top5_slot1_share": 0.25,
+      "top5_slot2_share": 0.179,
+      "top5_slot3_share": 0.214,
+      "jaccard_1_2": 0.019,
+      "jaccard_1_3": 0.0,
+      "jaccard_2_3": 0.0,
+      "self_sandwich_X_Y_X": 0,
+      "chain_2_to_next1": 0,
+      "chain_3_to_next1": 0,
+      "consecutive_same_slot1": 2,
+      "top5_s1": [
+        [
+          "atua metua",
+          2
+        ],
+        [
+          "kuhikia",
+          2
+        ],
+        [
+          "atua matariri",
+          1
+        ],
+        [
+          "ahimahima marao",
+          1
+        ],
+        [
+          "aoevai",
+          1
+        ]
+      ],
+      "top5_s2": [
+        [
+          "taporo",
+          1
+        ],
+        [
+          "takihi tupufema",
+          1
+        ],
+        [
+          "kava kohe koe",
+          1
+        ],
+        [
+          "kappipiri haitau",
+          1
+        ],
+        [
+          "humutoti",
+          1
+        ]
+      ],
+      "top5_s3": [
+        [
+          "ngaatu",
+          2
+        ],
+        [
+          "poporo",
+          1
+        ],
+        [
+          "kihikehi",
+          1
+        ],
+        [
+          "koe",
+          1
+        ],
+        [
+          "miro",
+          1
+        ]
+      ]
+    },
+    "Thomson_King_List": {
+      "name": "Thomson_King_List",
+      "n_segments": 53,
+      "exact_3block_pct": 100.0,
+      "unique_slot1": 53,
+      "unique_slot2": 1,
+      "unique_slot3": 53,
+      "top5_slot1_share": 0.094,
+      "top5_slot2_share": 1.0,
+      "top5_slot3_share": 0.094,
+      "jaccard_1_2": 0.0,
+      "jaccard_1_3": 0.963,
+      "jaccard_2_3": 0.0,
+      "self_sandwich_X_Y_X": 0,
+      "chain_2_to_next1": 0,
+      "chain_3_to_next1": 0,
+      "consecutive_same_slot1": 0,
+      "top5_s1": [
+        [
+          "tuumaeheke",
+          1
+        ],
+        [
+          "nuku",
+          1
+        ],
+        [
+          "miru",
+          1
+        ],
+        [
+          "hinariru",
+          1
+        ],
+        [
+          "aturaugi",
+          1
+        ]
+      ],
+      "top5_s2": [
+        [
+          "a",
+          53
+        ]
+      ],
+      "top5_s3": [
+        [
+          "hotu matua",
+          1
+        ],
+        [
+          "tuumaeheke",
+          1
+        ],
+        [
+          "nuku",
+          1
+        ],
+        [
+          "miru",
+          1
+        ],
+        [
+          "hinariru",
+          1
+        ]
+      ]
+    }
+  }
+}
