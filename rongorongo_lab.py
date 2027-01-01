@@ -32,17 +32,18 @@ SLOT1_INNER = {"270", "200", "600", "1", "256", "9"}
 SLOT2_MEDIAL = {"6", "10", "61", "62"}
 SLOT3_OUTER = {"3", "76", "5", "74", "711", "8", "52", "63"}
 
-# Verified Wave 26 CMH Metoro Iconic Anchors + Wave 57/58 Suffix Roles
+# Verified Wave 26 CMH Metoro Pictorial Labels + Wave 57/58 Structural Roles
+# Note: italicized Metoro words are iconic/pictorial labels, NOT proven phonetic readings.
 METORO_GLOSS = {
-    "1": "henua (land/core)",
+    "1": "henua (Metoro; falsified as te)",
     "2": "maitaki (good/clean)",
     "2a": "mata (eye/face)",
     "3": "maro (banner -> RITUAL_SUFFIX)",
     "4": "opener_root",
-    "5": "tea/hau (cord/exceed -> EARLY_OUTER)",
+    "5": "tea/hau (Metoro -> EARLY_OUTER)",
     "6": "rima (hand/five -> MEDIAL_CONCORD)",
     "7": "rei (pectoral)",
-    "8": "ahi (fire -> POST_PARTICLE ai?)",
+    "8": "ahi/ra'a (Metoro -> SLOT3_GEO_MARKER)",
     "9": "ragi (sky/call -> INNER_CONCORD)",
     "10": "BOUND_INANIMATE",
     "25": "pure (shell/prayer)",
@@ -66,18 +67,19 @@ METORO_GLOSS = {
     "760": "moko/rau/hei (lizard/leaf)",
 }
 
+# Concord z-scores updated to DEDUP_10 (dropping parallel copies K, P, Q).
 SUFFIX_PARADIGM = {
-    "3":  "Slot3_Outer · Chant-Concord (Universal, d1 z=+9.65)",
-    "10": "Slot2_Medial · Chant-Concord (Inanimate, d1 z=+7.45)",
-    "6":  "Slot2_Medial · Couplet-Concord (Geo-lean, d2 z=+6.33)",
-    "40": "Outer · Adjacent-Concord (Universal, d1 z=+4.61)",
-    "9":  "Slot1_Inner · Adjacent-Concord (Universal, d1 z=+3.53)",
-    "1":  "Slot1_Inner · Class-Locked Anthro (Non-Chaining, d1 z=-2.22)",
-    "63": "Slot3_Outer · Class-Locked Anthro (Terminal)",
-    "76": "Slot3_Outer · Animate Delimiter (Repels d2 z=-2.17)",
-    "8":  "Slot3_Outer · Class-Locked Geo (Particle ai?)",
-    "52": "Slot3_Outer · Universal Isolated Marker",
-    "5":  "Slot3_Outer · Line-Early Geo Marker (hau?)",
+    "3":  "Slot3_Outer · Chant-Concord (Universal, DEDUP_10 d1 z=+9.57, d2 z=+6.23)",
+    "10": "Slot2_Medial · Chant-Concord (Inanimate, DEDUP_10 d1 z=+6.87, d2 z=+5.26)",
+    "6":  "Slot2_Medial · Couplet-Concord (Geo-lean, DEDUP_10 d1 z=+1.11, d2 z=+4.72)",
+    "40": "Outer · Adjacent-Concord (Universal, DEDUP_10 d1 z=+3.33)",
+    "9":  "Slot1_Inner · Adjacent-Concord (Universal, DEDUP_10 d1 z=+2.71; 9->5 is 4:0 uniq n.s.)",
+    "1":  "Slot1_Inner · Class-Locked Anthro (Non-Chaining, DEDUP_10 d1 z=-1.92; 1->3 is 4:1 uniq n.s.)",
+    "63": "Slot3_Outer · Class-Locked Anthro (Terminal, DEDUP_10 d1 z=+2.51, d2 z=+2.24)",
+    "76": "Slot3_Outer · Animate Delimiter (DEDUP_10 d1 z=-1.39, d2 z=-1.64)",
+    "8":  "Slot3_Outer · Class-Locked Geo (Metoro: ahi/ra'a; phonetic ai unverified)",
+    "52": "Slot3_Outer · Universal Isolated Marker (DEDUP_10 d1 z=-0.84)",
+    "5":  "Slot3_Outer · Line-Early Geo Marker (Metoro: tea/hau; phonetic hau unverified)",
 }
 
 
