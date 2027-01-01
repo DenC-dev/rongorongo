@@ -1,0 +1,2 @@
+n_boundaries,obs_ll,null_ll_mean,z_ll,perm_p,exact_hits,null_hits_mean,z_hits,verdict
+216,-6.7457,-6.9309,+2.58,0.0100,67,54.5,+2.44,CONTINUOUS_WRAP
