@@ -1,0 +1,7 @@
+tablet_group,n_compounds,n_l3_compounds,head_to_suff_lr,suff_to_head_rl,head_to_suff_pct,lr_binom_p,slot1_to_slot3_ok,slot1_to_slot3_viol,slot1_to_slot3_pct
+D_3D (Podocarpus ~1450-1509 CE),92,23,45,3,93.8,1.31e-10,4,0,100.0
+A_Tahua (European Ash Oar 19th c.),600,173,201,20,91.0,8.61e-39,38,0,100.0
+C_Mamari (Native Thespesia),259,69,70,23,75.3,1.10e-06,4,1,80.0
+G_SmallSantiago (Native Thespesia),215,78,50,12,80.6,1.21e-06,35,0,100.0
+Q_SmallStPete (C14 19th c.),265,61,95,6,94.1,1.07e-21,5,1,83.3
+All_Other_12_Tablets,3562,923,1252,159,88.7,7.80e-211,142,4,97.3
