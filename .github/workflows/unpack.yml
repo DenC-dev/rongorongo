@@ -1,0 +1,19 @@
+name: Unpack bundle
+on:
+  push:
+    paths: ['.github/workflows/unpack.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o rongorongo_portable_complete_update.zip
+          git rm -f rongorongo_portable_complete_update.zip scripts/rongorongo_26object_decipherment_update.zip .github/workflows/unpack.yml
+          git add scripts/ results/ docs/LITERATURE_BENCHMARK_AUDIT.md
+          git config user.name "DenC-dev"
+          git config user.email "DenC-dev@users.noreply.github.com"
+          git commit -m "Unpack 26-file portable decipherment bundle and remove zip archives"
+          git push
