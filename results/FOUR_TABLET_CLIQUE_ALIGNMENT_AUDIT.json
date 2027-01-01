@@ -1,0 +1,613 @@
+{
+  "clique_chapter_sizes": {
+    "E": 257,
+    "G": 181,
+    "C": 124,
+    "N": 58
+  },
+  "total_clique_blocks": 620,
+  "shared_3stem_vs_1000x_null": {
+    "observed": 14,
+    "null_mean": 4.15,
+    "null_sd": 1.92,
+    "z": 5.13,
+    "emp_p": 0.001
+  },
+  "shared_4stem_vs_1000x_null": {
+    "observed": 7,
+    "null_mean": 0.19,
+    "null_sd": 0.45,
+    "z": 15.2,
+    "emp_p": 0.001
+  },
+  "shared_5stem_count": 5,
+  "pairwise_exact_overlap": {
+    "C-E": {
+      "shared_3stems": 3,
+      "shared_4stems": 2
+    },
+    "C-G": {
+      "shared_3stems": 3,
+      "shared_4stems": 1
+    },
+    "C-N": {
+      "shared_3stems": 4,
+      "shared_4stems": 3
+    },
+    "E-G": {
+      "shared_3stems": 7,
+      "shared_4stems": 5
+    },
+    "E-N": {
+      "shared_3stems": 6,
+      "shared_4stems": 2
+    },
+    "G-N": {
+      "shared_3stems": 3,
+      "shared_4stems": 1
+    }
+  },
+  "top_20_enriched_stems_in_clique": [
+    {
+      "stem": "380",
+      "clique_count": 70,
+      "clique_rate_pct": 11.29,
+      "rest_of_corpus_count": 22,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 5.39
+    },
+    {
+      "stem": "1",
+      "clique_count": 76,
+      "clique_rate_pct": 12.26,
+      "rest_of_corpus_count": 300,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 1.74
+    },
+    {
+      "stem": "522",
+      "clique_count": 12,
+      "clique_rate_pct": 1.94,
+      "rest_of_corpus_count": 50,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 1.66
+    },
+    {
+      "stem": "280",
+      "clique_count": 23,
+      "clique_rate_pct": 3.71,
+      "rest_of_corpus_count": 100,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 1.6
+    },
+    {
+      "stem": "607",
+      "clique_count": 8,
+      "clique_rate_pct": 1.29,
+      "rest_of_corpus_count": 38,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 1.47
+    },
+    {
+      "stem": "7",
+      "clique_count": 12,
+      "clique_rate_pct": 1.94,
+      "rest_of_corpus_count": 106,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 0.58
+    },
+    {
+      "stem": "6",
+      "clique_count": 14,
+      "clique_rate_pct": 2.26,
+      "rest_of_corpus_count": 133,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 0.47
+    },
+    {
+      "stem": "10",
+      "clique_count": 5,
+      "clique_rate_pct": 0.81,
+      "rest_of_corpus_count": 50,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 0.4
+    },
+    {
+      "stem": "2",
+      "clique_count": 19,
+      "clique_rate_pct": 3.06,
+      "rest_of_corpus_count": 362,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": -0.53
+    },
+    {
+      "stem": "400",
+      "clique_count": 9,
+      "clique_rate_pct": 1.45,
+      "rest_of_corpus_count": 224,
+      "n_clique_tablets": 4,
+      "tablets": [
+        "C",
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": -0.92
+    },
+    {
+      "stem": "67",
+      "clique_count": 8,
+      "clique_rate_pct": 1.29,
+      "rest_of_corpus_count": 37,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": 1.51
+    },
+    {
+      "stem": "73",
+      "clique_count": 10,
+      "clique_rate_pct": 1.61,
+      "rest_of_corpus_count": 58,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": 1.19
+    },
+    {
+      "stem": "254",
+      "clique_count": 7,
+      "clique_rate_pct": 1.13,
+      "rest_of_corpus_count": 48,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": 0.94
+    },
+    {
+      "stem": "53",
+      "clique_count": 7,
+      "clique_rate_pct": 1.13,
+      "rest_of_corpus_count": 55,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "N"
+      ],
+      "log2_fc": 0.75
+    },
+    {
+      "stem": "670",
+      "clique_count": 9,
+      "clique_rate_pct": 1.45,
+      "rest_of_corpus_count": 73,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": 0.7
+    },
+    {
+      "stem": "20",
+      "clique_count": 8,
+      "clique_rate_pct": 1.29,
+      "rest_of_corpus_count": 78,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": 0.44
+    },
+    {
+      "stem": "700",
+      "clique_count": 12,
+      "clique_rate_pct": 1.94,
+      "rest_of_corpus_count": 184,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": -0.22
+    },
+    {
+      "stem": "5",
+      "clique_count": 7,
+      "clique_rate_pct": 1.13,
+      "rest_of_corpus_count": 142,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "C",
+        "E",
+        "G"
+      ],
+      "log2_fc": -0.62
+    },
+    {
+      "stem": "200",
+      "clique_count": 5,
+      "clique_rate_pct": 0.81,
+      "rest_of_corpus_count": 152,
+      "n_clique_tablets": 3,
+      "tablets": [
+        "E",
+        "G",
+        "N"
+      ],
+      "log2_fc": -1.2
+    },
+    {
+      "stem": "79",
+      "clique_count": 6,
+      "clique_rate_pct": 0.97,
+      "rest_of_corpus_count": 23,
+      "n_clique_tablets": 2,
+      "tablets": [
+        "E",
+        "G"
+      ],
+      "log2_fc": 1.78
+    }
+  ],
+  "formulas_3stem_in_ge3_clique_tablets": [
+    {
+      "formula": [
+        "1",
+        "380",
+        "280"
+      ],
+      "n_tablets": 4,
+      "loci": {
+        "E": [
+          "Ev04@4"
+        ],
+        "G": [
+          "Gr05@19"
+        ],
+        "C": [
+          "Ca14@13"
+        ],
+        "N": [
+          "Na03@1"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "380",
+        "280",
+        "1"
+      ],
+      "n_tablets": 4,
+      "loci": {
+        "E": [
+          "Ev04@5"
+        ],
+        "G": [
+          "Gr05@20"
+        ],
+        "C": [
+          "Ca14@14"
+        ],
+        "N": [
+          "Na03@2"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "280",
+        "1",
+        "280"
+      ],
+      "n_tablets": 3,
+      "loci": {
+        "E": [
+          "Ev04@6"
+        ],
+        "C": [
+          "Ca14@15",
+          "Ca14@25"
+        ],
+        "N": [
+          "Na03@3",
+          "Na03@5"
+        ]
+      }
+    }
+  ],
+  "all_shared_4stem_passages": [
+    {
+      "formula": [
+        "1",
+        "380",
+        "280",
+        "1"
+      ],
+      "n_tablets": 4,
+      "loci": {
+        "E": [
+          "Ev04@4"
+        ],
+        "G": [
+          "Gr05@19"
+        ],
+        "C": [
+          "Ca14@13"
+        ],
+        "N": [
+          "Na03@1"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "380",
+        "280",
+        "1",
+        "280"
+      ],
+      "n_tablets": 3,
+      "loci": {
+        "E": [
+          "Ev04@5"
+        ],
+        "C": [
+          "Ca14@14"
+        ],
+        "N": [
+          "Na03@2"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "1",
+        "280",
+        "1",
+        "280"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "C": [
+          "Ca14@24"
+        ],
+        "N": [
+          "Na03@4"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "1",
+        "47",
+        "1",
+        "380"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@2"
+        ],
+        "G": [
+          "Gr05@17"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "380",
+        "88",
+        "1",
+        "47"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@0"
+        ],
+        "G": [
+          "Gr05@15"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "47",
+        "1",
+        "380",
+        "280"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@3"
+        ],
+        "G": [
+          "Gr05@18"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "88",
+        "1",
+        "47",
+        "1"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@1"
+        ],
+        "G": [
+          "Gr05@16"
+        ]
+      }
+    }
+  ],
+  "all_shared_5stem_passages": [
+    {
+      "formula": [
+        "1",
+        "380",
+        "280",
+        "1",
+        "280"
+      ],
+      "n_tablets": 3,
+      "loci": {
+        "E": [
+          "Ev04@4"
+        ],
+        "C": [
+          "Ca14@13"
+        ],
+        "N": [
+          "Na03@1"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "1",
+        "47",
+        "1",
+        "380",
+        "280"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@2"
+        ],
+        "G": [
+          "Gr05@17"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "380",
+        "88",
+        "1",
+        "47",
+        "1"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@0"
+        ],
+        "G": [
+          "Gr05@15"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "47",
+        "1",
+        "380",
+        "280",
+        "1"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@3"
+        ],
+        "G": [
+          "Gr05@18"
+        ]
+      }
+    },
+    {
+      "formula": [
+        "88",
+        "1",
+        "47",
+        "1",
+        "380"
+      ],
+      "n_tablets": 2,
+      "loci": {
+        "E": [
+          "Ev04@1"
+        ],
+        "G": [
+          "Gr05@16"
+        ]
+      }
+    }
+  ]
+}
