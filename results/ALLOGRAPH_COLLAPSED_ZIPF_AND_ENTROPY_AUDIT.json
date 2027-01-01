@@ -1,0 +1,93 @@
+{
+  "rongorongo_raw_atoms": {
+    "n_tokens": 11698,
+    "vocab_types": 605,
+    "V_80": 100,
+    "V_90": 177,
+    "V_95": 275,
+    "V_99": 489,
+    "H1_unigram_bits": 7.2,
+    "H2_cond_bigram_bits": 4.81,
+    "redundancy_1_minus_H2_H1": 0.3319,
+    "zipf_alpha_r5_80": 0.867,
+    "MATTR_500": 0.2771
+  },
+  "rongorongo_canon_atoms": {
+    "n_tokens": 11698,
+    "vocab_types": 594,
+    "V_80": 91,
+    "V_90": 167,
+    "V_95": 264,
+    "V_99": 478,
+    "H1_unigram_bits": 7.042,
+    "H2_cond_bigram_bits": 4.816,
+    "redundancy_1_minus_H2_H1": 0.316,
+    "zipf_alpha_r5_80": 0.989,
+    "MATTR_500": 0.2641
+  },
+  "rongorongo_raw_blocks": {
+    "n_tokens": 8801,
+    "vocab_types": 1934,
+    "V_80": 452,
+    "V_90": 1054,
+    "V_95": 1494,
+    "V_99": 1846,
+    "H1_unigram_bits": 8.937,
+    "H2_cond_bigram_bits": 3.664,
+    "redundancy_1_minus_H2_H1": 0.59,
+    "zipf_alpha_r5_80": 0.751,
+    "MATTR_500": 0.4623
+  },
+  "rongorongo_canon_blocks": {
+    "n_tokens": 8801,
+    "vocab_types": 1864,
+    "V_80": 420,
+    "V_90": 984,
+    "V_95": 1424,
+    "V_99": 1776,
+    "H1_unigram_bits": 8.821,
+    "H2_cond_bigram_bits": 3.739,
+    "redundancy_1_minus_H2_H1": 0.5761,
+    "zipf_alpha_r5_80": 0.779,
+    "MATTR_500": 0.4496
+  },
+  "rongorongo_stripped_stems": {
+    "n_tokens": 8801,
+    "vocab_types": 1383,
+    "V_80": 221,
+    "V_90": 538,
+    "V_95": 943,
+    "V_99": 1295,
+    "H1_unigram_bits": 8.153,
+    "H2_cond_bigram_bits": 4.186,
+    "redundancy_1_minus_H2_H1": 0.4866,
+    "zipf_alpha_r5_80": 0.85,
+    "MATTR_500": 0.381
+  },
+  "rapanui_oral_words": {
+    "n_tokens": 7190,
+    "vocab_types": 1344,
+    "V_80": 320,
+    "V_90": 644,
+    "V_95": 985,
+    "V_99": 1273,
+    "H1_unigram_bits": 8.13,
+    "H2_cond_bigram_bits": 3.385,
+    "redundancy_1_minus_H2_H1": 0.5836,
+    "zipf_alpha_r5_80": 0.874,
+    "MATTR_500": 0.3855
+  },
+  "rapanui_oral_syllables": {
+    "n_tokens": 14083,
+    "vocab_types": 53,
+    "V_80": 21,
+    "V_90": 29,
+    "V_95": 33,
+    "V_99": 42,
+    "H1_unigram_bits": 4.899,
+    "H2_cond_bigram_bits": 4.395,
+    "redundancy_1_minus_H2_H1": 0.1029,
+    "zipf_alpha_r5_80": 2.399,
+    "MATTR_500": 0.0813
+  }
+}
