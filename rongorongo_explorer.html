@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rongorongo Computational Lab — Waves 1–61 Explorer</title>
+  <style>
+    :root { --bg:#020617; --card:#0f172a; --card2:#090f1f; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --amber:#f59e0b; --emerald:#10b981; --sky:#38bdf8; --rose:#f43f5e; --violet:#a78bfa; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.45; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    header { position:sticky; top:0; z-index:20; background:rgba(15,23,42,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--border); }
+    .wrap { max-width:1120px; margin:0 auto; padding:14px 16px; }
+    .hdr { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    h1 { margin:0; font-size:1.15rem; display:flex; align-items:center; gap:8px; }
+    .dot { width:10px; height:10px; border-radius:999px; background:var(--emerald); display:inline-block; }
+    .pill { font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; background:rgba(245,158,11,.15); color:#fcd34d; border:1px solid rgba(245,158,11,.35); }
+    .sub { font-size:12px; color:var(--muted); margin-top:2px; }
+    nav { display:flex; flex-wrap:wrap; gap:6px; }
+    button, select, textarea { font-family:inherit; }
+    .btn { border:1px solid var(--border); background:#1e293b; color:#cbd5e1; padding:6px 12px; border-radius:8px; font-size:12px; font-weight:600; cursor:pointer; }
+    .btn:hover { background:#334155; }
+    .btn.active { background:var(--amber); color:#020617; border-color:var(--amber); }
+    .btn.ok { background:#059669; color:#fff; border-color:#059669; }
+    .grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-bottom:20px; }
+    .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; margin-bottom:16px; }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; }
+    .subcard { background:var(--card2); border:1px solid var(--border); border-radius:10px; padding:12px; }
+    .kpi-lbl { font-size:12px; color:var(--muted); }
+    .kpi-val { font-size:1.3rem; font-weight:700; margin-top:4px; }
+    .kpi-sub { font-size:11px; color:#64748b; margin-top:2px; }
+    textarea { width:100%; background:var(--card2); color:#fde68a; border:1px solid #334155; border-radius:10px; padding:10px 12px; font-size:13px; resize:vertical; }
+    .row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+    .tag { display:inline-block; font-size:11px; padding:2px 7px; border-radius:6px; border:1px solid var(--border); margin:2px 3px 2px 0; }
+    .t-s1 { background:rgba(99,102,241,.2); color:#a5b4fc; border-color:rgba(99,102,241,.4); }
+    .t-s2 { background:rgba(20,184,166,.2); color:#5eead4; border-color:rgba(20,184,166,.4); }
+    .t-s3 { background:rgba(245,158,11,.2); color:#fcd34d; border-color:rgba(245,158,11,.4); }
+    .t-ok { background:rgba(16,185,129,.18); color:#6ee7b7; border-color:rgba(16,185,129,.35); }
+    .t-bad { background:rgba(244,63,94,.2); color:#fda4af; border-color:rgba(244,63,94,.45); }
+    table { width:100%; border-collapse:collapse; font-size:12px; }
+    th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--border); }
+    th { color:var(--muted); font-weight:600; }
+    .hidden { display:none; }
+    .bar-row { display:flex; align-items:center; gap:8px; margin:6px 0; font-size:12px; }
+    .bar-track { flex:1; background:#1e293b; height:12px; border-radius:6px; overflow:hidden; position:relative; }
+    .bar-fill { height:100%; border-radius:6px; }
+    select { background:var(--card2); color:#fcd34d; border:1px solid #334155; border-radius:8px; padding:6px 10px; font-size:12px; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hdr">
+      <div>
+        <h1><span class="dot"></span> Rongorongo Computational Lab <span class="pill">Waves 1–61 · Offline</span></h1>
+        <div class="sub">Horley (2021) 126-Sign 4-Slot Parser · Suffix Paradigm · 13-Tablet Discourse Map · Falsification Controls</div>
+      </div>
+      <nav>
+        <button class="btn active" data-tab="parser">4-Slot Parser</button>
+        <button class="btn" data-tab="paradigm">Suffix Paradigm</button>
+        <button class="btn" data-tab="discourse">Tablets &amp; Genealogy</button>
+        <button class="btn" data-tab="falsify">CV &amp; Falsification Lab</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid4">
+      <div class="card"><div class="kpi-lbl">4-Slot Template Order (Wave 54)</div><div class="kpi-val" style="color:var(--emerald)">97.3% – 100%</div><div class="kpi-sub">6→3: 55–0 (p = 5.55e-17)</div></div>
+      <div class="card"><div class="kpi-lbl">Slot-3 Mutual Exclusion (Wave 58)</div><div class="kpi-val" style="color:var(--amber)">99.3% (11/15)</div><div class="kpi-sub">5 exceptions in 742 tokens</div></div>
+      <div class="card"><div class="kpi-lbl">15th-c. Tablet D Continuity (Wave 56)</div><div class="kpi-val" style="color:var(--sky)">93.8% HEAD→SUFF</div><div class="kpi-sub">45/48 (p = 1.31e-10) · 4/4 Slot1→3</div></div>
+      <div class="card"><div class="kpi-lbl">Cross-Family Echoes (Wave 60)</div><div class="kpi-val" style="color:var(--violet)">106 Formulas</div><div class="kpi-sub">z = +14.45 (p = 0.0050) vs null</div></div>
+    </section>
+
+    <section id="tab-parser" class="tab-panel card">
+      <div class="row" style="margin-bottom:10px">
+        <div>
+          <strong>Interactive Horley-2021 4-Slot Morphological Parser</strong>
+          <div class="sub">Enter dash-separated compound blocks (<span class="mono" style="color:#fcd34d">HEAD.SLOT1.SLOT2.SLOT3</span>) or load a preset.</div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          <button class="btn preset-btn" data-preset="D">Tablet D (15th-c. Db2)</button>
+          <button class="btn preset-btn" data-preset="Gr">Small Santiago Gr (Ritual)</button>
+          <button class="btn preset-btn" data-preset="Gv">Small Santiago Gv (Roster)</button>
+          <button class="btn preset-btn" data-preset="viol">Test Violation</button>
+        </div>
+      </div>
+      <textarea id="seq-input" rows="2" class="mono">590.56-25.10-9.6.3-606.3-82.6.3-667.3-93.93-606-73.6-8-59.6-520</textarea>
+      <div class="row" style="margin:10px 0 14px">
+        <div id="parse-summary"></div>
+        <button id="parse-btn" class="btn active">Parse Sequence</button>
+      </div>
+      <div id="parse-cards" class="grid3"></div>
+    </section>
+
+    <section id="tab-paradigm" class="tab-panel hidden">
+      <div class="grid2">
+        <div class="card">
+          <strong>Couplet Concord Profile (Wave 58 · d=1 z-score)</strong>
+          <div class="sub" style="margin-bottom:10px">Chant-Concord suffixes repeat across adjacent blocks; Class-Locked markers do not.</div>
+          <div id="concord-bars"></div>
+        </div>
+        <div class="card">
+          <strong>Two Orthogonal Suffix Families (99.3% Slot-3 Exclusion)</strong>
+          <div class="subcard" style="margin-top:10px">
+            <div style="color:var(--emerald);font-weight:700;font-size:12px">Chant-Concord Inflections: 3 · 10 · 6 · 40 · 9</div>
+            <div class="sub">Universal head attachment (χ² ≤ 3.4 for 3, 10, 40, 9) with strong d=1/d=2 repetition (z = +3.53 to +9.65).</div>
+          </div>
+          <div class="subcard" style="margin-top:10px">
+            <div style="color:var(--sky);font-weight:700;font-size:12px">Class-Locked / Isolated Markers: 1 · 63 · 76 · 8 · 52 · 5</div>
+            <div class="sub">Lock onto semantic head classes (1/63 Anthro, 76 Animate, 8/5 Geo) and do not chain (1 &amp; 76 repel repeats).</div>
+          </div>
+          <div class="subcard" style="margin-top:10px;font-size:12px;color:#cbd5e1">
+            <strong style="color:#fcd34d">Wave 57A Compression:</strong> RR blocks (<span class="mono">H2/H1=0.448, β=0.654, TTR@1k=0.374</span>) track Old Rapa Nui <em>kaikai</em> (<span class="mono">0.359, 0.593, 0.373</span>).
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row" style="margin-bottom:10px">
+          <strong>11 Core Suffix Paradigm Table</strong>
+          <div style="display:flex;gap:6px">
+            <button class="btn active pfilter-btn" data-pfilter="ALL">All (11)</button>
+            <button class="btn pfilter-btn" data-pfilter="CONCORD">Chant-Concord (5)</button>
+            <button class="btn pfilter-btn" data-pfilter="ISOLATED">Class-Locked (6)</button>
+          </div>
+        </div>
+        <div style="overflow-x:auto">
+          <table>
+            <thead><tr><th>Sign</th><th>Metoro / Role</th><th>N</th><th>Head Bias (χ²)</th><th>Pos</th><th>d=1 z</th><th>d=2 z</th><th>Ordered Pairs</th></tr></thead>
+            <tbody id="paradigm-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-discourse" class="tab-panel hidden">
+      <div class="grid2">
+        <div class="card">
+          <strong>Recto vs. Verso Genre Shift (Wave 59 · 229 Lines)</strong>
+          <div class="sub" style="margin-bottom:10px">Overall shift χ² = 10.84 (df = 4, p = 0.028)</div>
+          <div id="rv-bars"></div>
+        </div>
+        <div class="card">
+          <div class="row" style="margin-bottom:10px">
+            <strong>Inspect Tablet Recto vs. Verso</strong>
+            <select id="tablet-select"></select>
+          </div>
+          <div id="tablet-detail" class="grid2" style="margin-bottom:10px"></div>
+          <div class="subcard" style="font-size:12px">
+            <strong style="color:var(--violet)">Wave 60 Genealogy:</strong> 290 stanzas → <strong>252 linked pairs</strong> (135 same-family + <strong>117 cross-family echoes</strong>; 106 exact 3-block echoes vs 23.39±5.72 null, z=+14.45, p=0.0050).
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <strong>Top Cross-Family Tablet Bridges (Excluding H–P–Q &amp; G–K)</strong>
+        <div id="genealogy-grid" class="grid4" style="margin-top:10px;margin-bottom:0"></div>
+      </div>
+    </section>
+
+    <section id="tab-falsify" class="tab-panel hidden">
+      <div class="grid2">
+        <div class="card">
+          <strong>Interactive Fwd vs. Bwd Falsification Control</strong>
+          <div class="sub" style="margin-bottom:10px">Any phonetic claim must strictly beat backwards text (Fwd &gt; Bwd) and random permutations.</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
+            <button class="btn ok fmode-btn" data-fmode="directional">True Directional Key</button>
+            <button class="btn fmode-btn" data-fmode="scrambled">Scrambled Key</button>
+            <button class="btn fmode-btn" data-fmode="symmetric">Symmetric Corpus</button>
+          </div>
+          <div id="falsify-output" class="subcard"></div>
+        </div>
+        <div class="card">
+          <strong>Wave 61: Multi-Feature CV Allograph Audit</strong>
+          <div class="sub" style="margin-bottom:10px">126-dim descriptor on 49 Barthel glyphs · Pure CV AUROC = 0.5818, Joint = 0.4882 (3D/photo wood scans needed).</div>
+          <table>
+            <thead><tr><th>Barthel Pair</th><th>Horley</th><th>CV Sim</th><th>Ctx Sim</th><th>Joint</th></tr></thead>
+            <tbody id="cv-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const LEFT_LOCKS = new Set(["200","600","4","381","66","226","290","45","60","260","270","67","739","230"]);
+    const RIGHT_LOCKS = new Set(["6","10","3","9","62","61","63","69","74","52","76","678","77","711","999","770"]);
+    const SLOT1 = new Set(["270","200","600","1","256","9"]);
+    const SLOT2 = new Set(["6","10","61","62"]);
+    const SLOT3 = new Set(["3","76","5","74","711","8","52","63"]);
+    const GLOSS = {"1":"henua (land)","2":"maitaki","2a":"mata","3":"maro (RITUAL)","4":"opener","5":"tea/hau","6":"rima (hand/5)","7":"rei","8":"ahi (fire/ai?)","9":"ragi (sky)","10":"INANIMATE","25":"pure (shell)","40":"marama (moon)","52":"matagi (wind)","60":"vae (leg)","63":"toki (adze)","67":"niu (coconut)","70":"PARTICLE","76":"raua (ANIMATE)","200":"tangata (person)","280":"honu (turtle)","381":"kiore","522":"ariki (chief)","600":"manu (bird)","700":"ika (fish)"};
+    const PRESETS = {D:"590.56-25.10-9.6.3-606.3-82.6.3-667.3-93.93-606-73.6-8-59.6-520",Gr:"200.6.3-600.1.3-40.3-200.6.3-600.1.3-280.63-9.5",Gv:"200.76-70-600.76-280.76-70-522.76-700.76",viol:"200.3.1-600.3.6-200.6.3"};
+    const PARADIGM = [
+      {s:"3",role:"maro (ritual)",n:343,bias:"UNIVERSAL (0.9)",pos:0.482,d1:9.65,d2:7.79,pairs:"1→3:55, 6→3:55, 10→3:21",fam:"CONCORD"},
+      {s:"10",role:"bound-inanimate",n:380,bias:"UNIVERSAL (1.5)",pos:0.523,d1:7.45,d2:4.63,pairs:"10→3:21, 9→10:11",fam:"CONCORD"},
+      {s:"6",role:"rima (hand/5)",n:449,bias:"GEO 1.19× (13.5)",pos:0.503,d1:2.03,d2:6.33,pairs:"6→3:55, 6→76:8",fam:"CONCORD"},
+      {s:"40",role:"marama (moon)",n:59,bias:"UNIVERSAL (1.6)",pos:0.482,d1:4.61,d2:-0.55,pairs:"40→3:5",fam:"CONCORD"},
+      {s:"9",role:"ragi (sky)",n:107,bias:"UNIVERSAL (3.4)",pos:0.507,d1:3.53,d2:0.38,pairs:"9→5:31, 9→10:11",fam:"CONCORD"},
+      {s:"1",role:"henua (land)",n:160,bias:"ANTHRO 1.60× (41.5)",pos:0.488,d1:-2.22,d2:0.17,pairs:"1→3:55, 1→52:7",fam:"ISOLATED"},
+      {s:"63",role:"toki (adze)",n:104,bias:"ANTHRO 1.48× (16.2)",pos:0.457,d1:2.24,d2:1.95,pairs:"Slot-3 terminal",fam:"ISOLATED"},
+      {s:"76",role:"raua (animate)",n:73,bias:"ANIMATE 68.5% (7.1)",pos:0.476,d1:-1.33,d2:-2.17,pairs:"6→76:8",fam:"ISOLATED"},
+      {s:"8",role:"ahi (fire/ai?)",n:81,bias:"GEO 1.42× (12.2)",pos:0.468,d1:0.34,d2:0.37,pairs:"10→8:5",fam:"ISOLATED"},
+      {s:"52",role:"matagi (wind)",n:85,bias:"UNIVERSAL (2.0)",pos:0.547,d1:-0.43,d2:-0.34,pairs:"1→52:7",fam:"ISOLATED"},
+      {s:"5",role:"tea/hau (early)",n:56,bias:"GEO 62.5% (5.6)",pos:0.398,d1:0.56,d2:-0.04,pairs:"9→5:31, 10→5:5",fam:"ISOLATED"}
+    ];
+    const TMAP = {
+      A:{name:"A — Tahua",r:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[0,0,3,1,4]},v:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[3,0,0,1,4]}},
+      B:{name:"B — Aruku Kurenga",r:{n:10,dom:"NARRATIVE_PROSE",pct:60,c:[0,1,1,2,6]},v:{n:12,dom:"NARRATIVE_PROSE",pct:41.7,c:[3,0,2,2,5]}},
+      C:{name:"C — Mamari",r:{n:14,dom:"PARALLEL_COUPLET_HYMN",pct:35.7,c:[1,0,3,5,5]},v:{n:14,dom:"NARRATIVE_PROSE",pct:42.9,c:[3,0,1,4,6]}},
+      D:{name:"D — Echancrée (15th-c.)",r:{n:8,dom:"NARRATIVE_PROSE",pct:62.5,c:[0,0,1,2,5]},v:{n:6,dom:"PARALLEL_COUPLET_HYMN",pct:50,c:[1,0,0,3,2]}},
+      E:{name:"E — Keiti",r:{n:9,dom:"PARALLEL_COUPLET_HYMN",pct:55.6,c:[0,0,0,5,4]},v:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[0,0,1,3,4]}},
+      G:{name:"G — Small Santiago",r:{n:8,dom:"RITUAL_CHANT_3",pct:50,c:[4,0,0,2,2]},v:{n:8,dom:"ANIMATE_ROSTER_76",pct:87.5,c:[0,7,0,1,0]}},
+      H:{name:"H — Great Santiago",r:{n:12,dom:"NARRATIVE_PROSE",pct:58.3,c:[3,0,0,2,7]},v:{n:12,dom:"INANIMATE_INVENTORY_10",pct:50,c:[0,0,6,3,3]}},
+      K:{name:"K — London",r:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,1,1]},v:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,0,2]}},
+      N:{name:"N — Small Vienna",r:{n:5,dom:"NARRATIVE_PROSE",pct:40,c:[0,0,1,2,2]},v:{n:5,dom:"PARALLEL_COUPLET_HYMN",pct:40,c:[1,1,0,2,1]}},
+      P:{name:"P — Great St. Pete",r:{n:11,dom:"NARRATIVE_PROSE",pct:45.5,c:[2,0,2,2,5]},v:{n:11,dom:"NARRATIVE_PROSE",pct:36.4,c:[1,0,3,3,4]}},
+      Q:{name:"Q — Small St. Pete",r:{n:9,dom:"NARRATIVE_PROSE",pct:55.6,c:[2,0,0,2,5]},v:{n:9,dom:"PARALLEL_COUPLET_HYMN",pct:55.6,c:[0,0,2,5,2]}},
+      R:{name:"R — Small Washington",r:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[2,0,0,3,3]},v:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[2,0,2,3,1]}},
+      S:{name:"S — Great Washington",r:{n:8,dom:"NARRATIVE_PROSE",pct:62.5,c:[1,0,0,2,5]},v:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[0,0,2,3,3]}}
+    };
+    const GEN = [["A ↔ R",9],["C ↔ R",6],["C ↔ H",6],["A ↔ H",4],["A ↔ P",4],["A ↔ C",4],["B ↔ G",4],["C ↔ E",4]];
+    const CV = [{p:"065 ↔ 095",h:"66 ↔ 95",cv:"0.9394",ctx:"0.6668",j:"0.8303"},{p:"080 ↔ 575",h:"8 ↔ 200",cv:"0.9644",ctx:"0.5620",j:"0.8034"},{p:"095 ↔ 670",h:"95 ↔ 670",cv:"0.9650",ctx:"0.5442",j:"0.7967"},{p:"600 ↔ 670",h:"600 ↔ 670",cv:"0.9508",ctx:"0.5313",j:"0.7830"},{p:"430 ↔ 600",h:"430 ↔ 600",cv:"0.9364",ctx:"0.5356",j:"0.7761"}];
+
+    const norm = t => { const m = t.replace(/[!?*()]/g,"").trim().match(/^0*(\d+)([a-zA-Z]*)$/); return (!m||m[1]==="0")?"":m[1]+m[2].toLowerCase(); };
+    const slotOf = s => SLOT1.has(s)?{l:"Slot 1",r:1,c:"t-s1"}:SLOT2.has(s)?{l:"Slot 2",r:2,c:"t-s2"}:SLOT3.has(s)?{l:"Slot 3",r:3,c:"t-s3"}:{l:"Mod",r:0,c:""};
+
+    function parseSeq() {
+      const blocks = document.getElementById("seq-input").value.trim().split("-").map(g=>g.split(/[.:]+/).map(norm).filter(Boolean)).filter(p=>p.length);
+      if (!blocks.length) { document.getElementById("parse-cards").innerHTML=""; return; }
+      let ok=0, html=""; const outs={}, strs=blocks.map(b=>b.join("."));
+      blocks.forEach(p=>{
+        const h=p[0], tail=p.slice(1), out=tail[tail.length-1];
+        if (out) outs[out]=(outs[out]||0)+1;
+        const rk=tail.map(s=>slotOf(s).r).filter(r=>r>0);
+        let mono=true; for(let i=0;i<rk.length-1;i++) if(rk[i]>rk[i+1]) mono=false;
+        const valid = mono && !(RIGHT_LOCKS.has(h)&&tail.some(t=>LEFT_LOCKS.has(t)));
+        if (valid) ok++;
+        const tags = tail.map(s=>{const sl=slotOf(s); return `<span class="tag ${sl.c}"><span class="mono">+${s}</span> ${sl.l}${GLOSS[s]?" · "+GLOSS[s]:""}</span>`;}).join("");
+        html += `<div class="subcard" style="border-color:${valid?'var(--border)':'var(--rose)'}"><div class="row"><strong class="mono">${p.join(".")}</strong><span class="tag ${valid?'t-ok':'t-bad'}">${valid?'4-Slot OK':'Violation'}</span></div><div style="font-size:12px;color:var(--sky);margin:4px 0">HEAD: <strong class="mono">${h}</strong> ${GLOSS[h]?'('+GLOSS[h]+')':''}</div><div>${tags||'<span class="sub">Standalone Root</span>'}</div></div>`;
+      });
+      const n=blocks.length; let rep=0;
+      for(let i=0;i<n-1;i++) if(strs[i]===strs[i+1]) rep++;
+      for(let i=0;i<n-2;i++) if(strs[i]===strs[i+2]) rep++;
+      let g="NARRATIVE_PROSE";
+      if((outs["76"]||0)/n>=0.08) g="ANIMATE_ROSTER_76"; else if((outs["3"]||0)/n>=0.08) g="RITUAL_CHANT_3"; else if((outs["10"]||0)/n>=0.08) g="INANIMATE_INVENTORY_10"; else if(rep/Math.max(1,n-1)>=0.12) g="PARALLEL_COUPLET_HYMN";
+      document.getElementById("parse-summary").innerHTML = `<span class="tag">Blocks: <strong>${n}</strong></span><span class="tag t-ok">Valid: <strong>${(100*ok/n).toFixed(1)}%</strong></span><span class="tag t-s3">Genre: <strong>${g}</strong></span>`;
+      document.getElementById("parse-cards").innerHTML = html;
+    }
+
+    function renderParadigm(f) {
+      document.getElementById("paradigm-tbody").innerHTML = PARADIGM.filter(r=>f==="ALL"||r.fam===f).map(r=>`<tr><td class="mono" style="color:#fcd34d;font-weight:700">${r.s}</td><td>${r.role}</td><td class="mono">${r.n}</td><td>${r.bias}</td><td class="mono">${r.pos.toFixed(3)}</td><td class="mono" style="color:${r.d1>=3?'var(--emerald)':r.d1<=-2?'var(--rose)':'var(--muted)'}">${r.d1>0?'+':''}${r.d1.toFixed(2)}</td><td class="mono" style="color:${r.d2>=3?'var(--emerald)':r.d2<=-2?'var(--rose)':'var(--muted)'}">${r.d2>0?'+':''}${r.d2.toFixed(2)}</td><td class="mono">${r.pairs}</td></tr>`).join("");
+    }
+
+    function renderTablet(k) {
+      const t=TMAP[k], lbl=["Ritual-3","Roster-76","Inanim-10","Couplet Hymn","Prose"];
+      const box=(title,o,col)=>`<div class="subcard"><div class="row"><strong style="color:${col};font-size:12px">${title} (${o.n})</strong><span class="tag">${o.dom} (${o.pct}%)</span></div>${o.c.map((v,i)=>`<div class="row" style="font-size:12px;color:var(--muted);margin-top:3px"><span>${lbl[i]}</span><span class="mono" style="color:#fff">${v}</span></div>`).join("")}</div>`;
+      document.getElementById("tablet-detail").innerHTML = box("Recto",t.r,"var(--sky)") + box("Verso",t.v,"var(--amber)");
+    }
+
+    function runFalsify(mode) {
+      const lm={"ko|te":-0.4,"te|ariki":-0.4,"ariki|nui":-0.4,"nui|o":-0.4,"o|rapa":-0.4,"rapa|ko":-0.4};
+      const seq = mode==="symmetric"?["a","b","c","b","a","b","c","b","a","b","c","b"]:["a","b","c","d","e","f","a","b","c","d","e","f"];
+      const mp = mode==="scrambled"?{a:"nui",b:"ko",c:"rapa",d:"te",e:"ariki",f:"o"}:{a:"ko",b:"te",c:"ariki",d:"nui",e:"o",f:"rapa"};
+      const sc=a=>{let s=0;for(let i=0;i<a.length-1;i++) s+=(lm[mp[a[i]]+"|"+mp[a[i+1]]]??-10); return s/Math.max(1,a.length-1);};
+      const fwd=sc(seq), bwd=sc([...seq].reverse()), d=fwd-bwd, pass=d>0.5&&fwd>-3;
+      document.getElementById("falsify-output").innerHTML = `<div class="row"><strong>Mode: ${mode.toUpperCase()}</strong><span class="tag ${pass?'t-ok':'t-bad'}">${pass?'PASSES Fwd > Bwd':'FALSIFIED / REJECTED'}</span></div><div class="grid3" style="margin:10px 0;text-align:center"><div class="card" style="padding:8px"><div class="sub">Fwd LogP</div><strong class="mono">${fwd.toFixed(3)}</strong></div><div class="card" style="padding:8px"><div class="sub">Bwd LogP</div><strong class="mono">${bwd.toFixed(3)}</strong></div><div class="card" style="padding:8px"><div class="sub">Fwd − Bwd</div><strong class="mono" style="color:${d>0?'var(--emerald)':'var(--rose)'}">${d>0?'+':''}${d.toFixed(3)}</strong></div></div>`;
+    }
+
+    document.addEventListener("DOMContentLoaded", ()=>{
+      document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
+        document.querySelectorAll("[data-tab]").forEach(x=>x.classList.remove("active"));
+        b.classList.add("active");
+        document.querySelectorAll(".tab-panel").forEach(p=>p.classList.add("hidden"));
+        document.getElementById("tab-"+b.dataset.tab).classList.remove("hidden");
+      }));
+      document.getElementById("parse-btn").addEventListener("click",parseSeq);
+      document.getElementById("seq-input").addEventListener("input",parseSeq);
+      document.querySelectorAll(".preset-btn").forEach(b=>b.addEventListener("click",()=>{document.getElementById("seq-input").value=PRESETS[b.dataset.preset];parseSeq();}));
+      parseSeq();
+
+      document.getElementById("concord-bars").innerHTML = PARADIGM.map(r=>`<div class="bar-row"><span class="mono" style="width:28px;color:#fcd34d;font-weight:700">${r.s}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100,Math.max(4,Math.abs(r.d1)*10))}%;background:${r.d1>=0?'var(--amber)':'var(--rose)'}"></div></div><span class="mono" style="width:48px;text-align:right">${r.d1>0?'+':''}${r.d1.toFixed(2)}</span></div>`).join("");
+      document.querySelectorAll(".pfilter-btn").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".pfilter-btn").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderParadigm(b.dataset.pfilter);}));
+      renderParadigm("ALL");
+
+      const rvData = [["Prose",54,37],["Couplet Hymn",31,33],["Ritual-3",18,17],["Inanimate-10",11,19],["Roster-76",1,8]];
+      document.getElementById("rv-bars").innerHTML = rvData.map(([l,r,v])=>`<div style="margin-bottom:8px"><div class="row" style="font-size:12px"><span>${l}</span><span class="mono">Recto ${r} · Verso ${v}</span></div><div class="bar-row" style="margin:3px 0"><div class="bar-track"><div class="bar-fill" style="width:${r*1.8}%;background:var(--sky)"></div></div><div class="bar-track"><div class="bar-fill" style="width:${v*1.8}%;background:var(--amber)"></div></div></div></div>`).join("");
+
+      const sel=document.getElementById("tablet-select");
+      Object.entries(TMAP).forEach(([k,v])=>{const o=document.createElement("option");o.value=k;o.textContent=v.name;if(k==="G")o.selected=true;sel.appendChild(o);});
+      sel.addEventListener("change",()=>renderTablet(sel.value));
+      renderTablet("G");
+      document.getElementById("genealogy-grid").innerHTML = GEN.map(([p,c])=>`<div class="subcard row"><strong class="mono" style="color:var(--violet)">${p}</strong><span class="tag">${c} links</span></div>`).join("");
+      document.getElementById("cv-tbody").innerHTML = CV.map(r=>`<tr><td class="mono" style="color:var(--sky);font-weight:700">${r.p}</td><td class="mono">${r.h}</td><td class="mono">${r.cv}</td><td class="mono">${r.ctx}</td><td class="mono" style="color:#fcd34d;font-weight:700">${r.j}</td></tr>`).join("");
+      document.querySelectorAll(".fmode-btn").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".fmode-btn").forEach(x=>x.classList.remove("ok"));b.classList.add("ok");runFalsify(b.dataset.fmode);}));
+      runFalsify("directional");
+    });
+  </script>
+</body>
+</html>
