@@ -47,3 +47,8 @@ RONGORONGO_DATA_DIR=/path/to/sources python3 scripts/ligature_order_and_b002_aud
 RONGORONGO_DATA_DIR=/path/to/sources python3 scripts/core_54_structural_semantic_atlas.py
 RONGORONGO_DATA_DIR=/path/to/sources python3 scripts/scribal_hand_stratification_audit.py
 ```
+
+### Wave 65 (Frontier Wave 4) Highlights
+- **Santiago Staff `I` `999`-Stanza Architecture (`scripts/santiago_staff_stanza_syntax_audit.py`):** `91/98 (92.9%)` vertical-bar stanzas open with a `.76` entry (`Z = +12.70, p = 0.001`) while only `9/98 (9.2%)` close with `.76` (`Z = -5.33, p = 0.001`); intra-stanza hub purity is elevated (`0.3407` vs. `0.3190`, `Z = +2.44, p = 0.013`).
+- **17-Pair Parallel Equivalence & Suffixality Matrix (`scripts/parallel_variant_equivalence_audit.py`):** `232` anchor-bracketed 1-to-1 atom substitutions preserve graphic class `86.2%` of the time (`2 ↔ 21`, `700 ↔ 710`, `400 ↔ 600`, `280 ↔ 290`, `50 ↔ 132`); `62/67 (92.5%)` of ligature-internal 1-atom indels are **suffixes** (`10, 3, 549, 63, 6, 62, 61`).
+- **Line-Wrap Boundary Probe (`scripts/line_wrap_and_boustrophedon_audit.py`):** Across `209` same-side line wraps (`DEDUP_TABS`), top-50 frequent bigrams cross line breaks at roughly half the `1,000×` circular-shift null (`7` vs. `13.08`, `O/E = 0.535, p = 0.046`), with `0` cross-line splits for `63-1` and `11-10`.

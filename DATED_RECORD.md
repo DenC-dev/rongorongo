@@ -2,6 +2,27 @@
 
 Following the chronological accountability format of the Khitan Decipherment Project, this log records what survived strict controls, what was weakened or falsified under audit, and which reproducible script verifies each result.
 
+## 2027-01-01 — Frontier Waves 1–4 (Through Wave 65) Audits, Allograph Matrix & Boundary Probes
+
+**Primary Report:** `docs/LITERATURE_BENCHMARK_AUDIT.md` (Sections 10–12)
+**Scripts (Wave 65 / Frontier Wave 4):** `scripts/santiago_staff_stanza_syntax_audit.py`, `scripts/parallel_variant_equivalence_audit.py`, `scripts/line_wrap_and_boustrophedon_audit.py`
+**Scripts (Frontier Waves 2–3):** `scripts/ligature_order_and_b002_audit.py`, `scripts/davletshin_2022_full26_cross_reading_audit.py`, `scripts/transliteration_noise_audit.py`, `scripts/rapanui_oral_corpus_semantic_audit.py`, `scripts/santiago_staff_hierarchy_audit.py`, `scripts/core_54_structural_semantic_atlas.py`, `scripts/scribal_hand_stratification_audit.py`
+
+### Confirmed Under Strict Controls
+- **Ligature reading order is forward (`A.B ↔ A - B`), refuting Guy (1982):** Across `17` parallel tablet pairs (`N = 29` anchor-bracketed `A != B` fused-vs-linear alignments), **`28/29 (96.6%)`** align in **FORWARD** order (`FIG+GEO: 9, GEO+GEO: 13, GEO+FIG: 3, FIG+FIG: 3`) vs. `1/29 (3.4%)` reversed (`Hr05@32 [20.440] ↔ Pr05@13 [440 - 20]`), exact two-sided binomial **`p = 1.12 × 10^-7`**.
+- **Rongorongo ligatures are strictly suffixing in parallel copies (`92.5%` suffix indels):** Across `482` aligned parallel windows, `232` anchor-bracketed 1-to-1 single-atom substitutions preserve graphic class **`86.2%`** of the time (`200/232`: `101 FIG↔FIG`, `99 GEO↔GEO`), led by `2 ↔ 21 (24×)`, `700 ↔ 710 (16×)`, `400 ↔ 600 (10×)`, `280 ↔ 290 (7× across all 3 families)`, and `50 ↔ 132 (7×)`. Among `67` ligature-internal 1-atom indels, **`62/67 (92.5%)` are SUFFIX indels** (`10: 12×, 3: 7×, 549: 5×, 63: 4×, 6/62/61: 3×` each) vs. `4` prefix and `1` internal.
+- **Santiago Staff `I` `999` vertical bars are section openers before `.76` entries:** Across all `98` `999`-delimited stanzas (`1,623` blocks, `559` `.76` entries), **`91/98 (92.9%)` open with `.76`** vs. `1,000×` within-stanza null `33.66 ± 4.51` (**`Z = +12.70, emp_p = 0.001`**), while only `9/98 (9.2%)` close with `.76` (`Z = -5.33, emp_p = 0.001`). Intra-stanza `.76` hub purity is modestly elevated (`0.3407` vs. `0.3190 ± 0.009`, `Z = +2.44, emp_p = 0.013`; excluding self-`76`: `0.3420` vs. `0.3200 ± 0.008`, `Z = +2.60, emp_p = 0.011`).
+- **Scribes avoid splitting frequent bigrams across line wraps:** Across `17` deduplicated tablets (`8,736` blocks, `209` same-side line wraps), top-50 frequent bigrams cross line breaks at roughly half the `1,000×` circular-shift null rate (`obs = 7` vs. `13.08 ± 3.46`, **`O/E = 0.535, Z = -1.76, emp_p = 0.046`**); top-50 high-PMI bigrams (`5` vs. `9.54`, `O/E = 0.524`), `X-X` reduplications (`6` vs. `8.65`, `O/E = 0.694`), `ABAB` couplets (`1` vs. `2.37`, `O/E = 0.423`), and `63-1` / `11-10` (`0` splits) all trend in the same boundary-respecting direction while line-edge `FIG` rate stays flat (`44.2%` BOS / `42.0%` mid / `42.4%` EOS).
+- **Scribal-hand orthographic schools & 3D cross-check:** `400/600` (`E: 0.82, K: 1.00` vs. `D/G: 0.00`), `200/300` (`E: 0.34, A: 0.45` vs. `C/D/G/H/R/P: 0.86–0.92`), and `6/64` (`G/D/E/K/I: 0.85–0.96` vs. `H/N/R/Q/P: 0.50–0.60`) separate orthographic schools. Tablet `D` `200/300` (`0.909` vs. `0.900`) and `6/64` (`0.929` vs. `0.929`) replicate on Ferrara et al. (2022) 3D ground truth, while `rongopy` `tablets_simple.json` pre-collapses `600 → 400` (mean abs delta `0.7255`).
+
+### Falsified or Null Under Audit
+- **Wieczorek (2017) & Guy (2003) `B002` general duplication-glyph rule falsified:** `0` parallel `(X.2 or X-2) ↔ (X-X)` substitutions across `17` pairs (vs. `9` `2 ↔ 21`); `B002` is `77.5%` standalone, reduplicates itself `20×`, and stems preceding `2` show zero `X-X` enrichment (`151/251 = 60.16%` vs. `152.5 ± 7.62`, `Z = -0.20, emp_p = 0.6044`).
+- **Davletshin (2022) full-26 out-of-sample phonetic cross-reading null (with `63-1` borderline):** Core 3-value (`n=142`, `emp_p_fwd = 0.2637`) and extended 7-value (`n=303`, `emp_p_fwd = 0.2418`) syllable-bigram tests do not beat `1,000×` random syllable permutations; `63-1` (`TOKI-ki`) is borderline positive (`8/87` vs. `4.54 ± 2.00`, `Z = +1.73, emp_p = 0.0799`).
+- **Iconic glyph co-occurrence vs. expanded Rapa Nui oral chants (`7,190` words) null:** Mantel PMI across 7 iconic domains gives `r = -0.0705` vs. `null = -0.0001` (`emp_p = 0.6583`).
+- **Staff `I` contiguous Slot-1 clan blocking null:** Consecutive identical Slot-1 repeats (`26` vs. `26.48 ± 4.52`, `Z = -0.11, emp_p = 0.5534`); `0` normalized 3-block shingle overlaps between `I`'s 98 stanzas and `Gv` or `T`.
+
+---
+
 ## 2026-12-31 — Swarm Deep Audit & Cross-Validated Synthesis (`b6a8b47`)
 
 **Primary Report:** `analysis/SWARM_MASTER_SYNTHESIS_2026-12-31.md`
