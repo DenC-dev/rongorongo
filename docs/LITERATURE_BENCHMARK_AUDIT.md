@@ -60,6 +60,31 @@ Reproducible computational cross-checks of four primary Rongorongo structural/ep
   - **`1.6` (open) vs. `6.1` (close) within-line framing:** `1.6 = 23` blocks, `6.1 = 5` blocks across `DEDUP_10`; only `2` lines contain both (`1.6→6.1 = 1` vs. `6.1→1.6 = 1`, `1,000×` within-line permutation `emp_p = 0.7403`, **null** as a general within-line bracket).
   - **Catalogue rank correlation:** Pozdniakov Table 2 (50-sign merged catalogue, `12,414` signs) vs. `DEDUP_10` Barthel base-sign % (`n = 51`): **Spearman `ρ = 0.6700`**, quantifying the sensitivity of frequency-rank analyses to sign-list merging.
 
-## 7. Wieczorek (2025) & Korovina (2026) — Acquisition Queue Status
+## 7. Korovina (2026) — Syllabic Cipher Evaluation & Zipfian Rank-Locking Audit
+- **Source:** *Proceedings of LT4HALA 2026 @ LREC 2026*, pp. 177–183 (11 May 2026), Institute of Linguistics, RAS.
+- **Script:** `scripts/desouza_horley_korovina_audit.py`
+- **Paper Findings:** Tested a 1-sign = 1-syllable substitution cipher via genetic algorithm on Tablets `A` (`1,361` glyphs) and `B` (`948` glyphs) across five Rapa Nui subcorpora (noise floor `< 2.5M`, gray zone `2.5M–4.0M`). Under **CEIPP (Barthel)**, fitness collapsed to **`1.0M–1.3M`** across all subcorpora. Under **`rongopy` (Horley-encoded)**, fitness reached **`2.0M–2.7M`** (lower edge of gray zone), with only **`200 → a/i`** (`a` in `80%` of Tablet `B` runs) and **`006 → i/te`** (`i` in `53%` of Tablet `B` runs) stabilizing.
+- **Our `DEDUP_10` + Graphic-Class Audit (Zipfian Rank-Locking Mechanism):**
+  - **Rank jump under Horley encoding:** In raw Barthel, `200` is rank `#34` on `A` (`0.77%`) and `#9` on `B` (`2.40%`), while `006` is `#13` on `A` (`1.59%`) and `#5` on `B` (`3.01%`). Horley encoding collapses anthropomorphic variants into `200` and hand/arm modifiers into `006`, jumping them to **Rank `#1` (`7.97%`, `FIG #1`) and Rank `#2` (`5.88%`, `GEO #1`) on Tablet `B`** (and `#1` `006` / `#1 FIG` `200` on Tablet `A`; `#1` `200` / `#3` `006` on `DEDUP_10`). In Rapa Nui *kaikai* (`N=5,196` syllables), **`a` is Rank `#1` (`10.33%`)** and **`i` is Rank `#2` (`5.43%`)**.
+  - **Positional falsification (`Top-10 Horley DEDUP_10` vs. `Top-10 Kaikai Syllables`):** Mean rank-paired positional divergence across `(standalone, initial, medial, final)` is **`JSD = 0.2380` bits, `L1 = 0.9242`**. Specifically:
+    - `200` (`FIG` head): `79.5%` block-initial, `3.6%` block-final in multi-atom blocks (`DEDUP_10`), whereas *kaikai* `a` is `30.0%` initial and **`48.2%` word-final** (`JSD = 0.211, L1 = 0.869`).
+    - `006` (`GEO` Slot-2 modifier): `14.8%` initial, **`64.5%` block-final**, `9.8%` standalone, whereas *kaikai* `te` is **`83.6%` standalone** (`173/207`) and `14.7%` word-final.
+    - Across the top 10 Horley signs, Rongorongo splits rigidly into `FIG` heads (`200, 381, 600`: `65.6%–87.7%` initial), `GEO` suffixes (`6, 10, 3`: `61.3%–85.2%` final, `1.0%–9.8%` standalone), and free `GEO` signs (`2, 22, 1, 4`: `41.6%–69.6%` standalone), contradicting a flat 1-to-1 CV syllabary.
+
+## 8. de Souza (2025) Full Zenodo Dataset (`santiago-staff-master.zip`) — Horley Grammar & Chaining Audit
+- **Source:** Zenodo `10.5281/zenodo.14251061` (`I.csv`, `I_stanzas.txt`, `Gv_stanzas.txt`, `T_stanzas.txt`, `male_names.txt`, `female_names.txt`, `src/horley_encoding.py`).
+- **Script:** `scripts/desouza_horley_korovina_audit.py`
+- **Results:**
+  - **`HEAD→SUFF` on Santiago Staff (`I.csv`, Horley-encoded):**
+    - With `.76`: **`625/689 (90.7%)`** tokens / **`188/232 (81.0%)`** unique types (`GEO→GEO = 307/353, 87.0%`; `Slot 2→3 = 109/111, 98.2%`).
+    - **Excluding `.76`**: **`252/299 (84.3%)`** tokens / **`102/138 (73.9%)`** unique types (`GEO→GEO = 63/93, 67.7%`; `Slot 2→3 = 5/5, 100.0%`).
+    - **Uniformity across halves (excl. `.76`):** `Ia01–Ia06` = `107/125 (85.6%)` tok / `50/63 (79.4%)` uniq; `Ia07–Ia14` = `145/174 (83.3%)` tok / `73/97 (75.3%)` uniq.
+  - **Branching polarity nuance (`I.csv`, excl. `.76`):** Overall polarity stays backward (`BE_fwd=0.5388, BE_bwd=0.5917, Δ=+0.0528`, `n=492`), driven by `FIG→GEO` (`Δ=+0.0615`, `n=252`), whereas pure `GEO→GEO` (`n=170`) tilts slightly forward (`Δ=-0.0423`) compared to general `DEDUP_10` prose (`Δ=+0.0852`), while `Gv_stanzas` (`n=21`) stays backward (`Δ=+0.0548`).
+  - **Cross-tablet `.76` stanzas & patronymic chaining (`1,000×` stanza-order permutation null):**
+    - Position-1 `.76` attachment: `I` `508/509 (99.8%)` (`376/509 = 73.9%` exact 3-block triads), `Gv` `44/44 (100%)`, `T` `32/32 (100%)`; `HEAD→SUFF` excl. `.76` holds across all three (`I`: `85.1%`/`75.6%`; `Gv`: `71.4%`/`69.2%`; `T`: `75.0%`/`76.9%`).
+    - **Patronymic chaining on `I_stanzas` (`n=509`):** `Slot 2 → next Slot 1`: `obs=2` vs. `null=4.59` (`emp_p=0.9481`); `Slot 3 → next Slot 1`: `obs=8` vs. `null=7.48` (`emp_p=0.4845`); combined `Slot 2/3 → next Slot 1`: `obs=10` vs. `null=12.04` (`emp_p=0.7912`, **null**); reverse `Slot 1 → next Slot 2/3`: `obs=17` vs. `null=12.04` (`emp_p=0.0899`, not significant). `T_stanzas` (`n=32`) is null (`emp_p=0.4496–1.0000`); `Gv_stanzas` (`n=44`) has only `2` `Slot 3 → next Slot 1` hits (`null=0.15`, `emp_p=0.0070`, too small for generalization).
+    - **Cross-tablet stem overlap:** `39/44 (88.6%)` of `T` stems and `41/71 (57.7%)` of `Gv` stems recur on `I`, with `18` stems shared across all three (`1, 2, 11, 22, 48, 70, 90, 200, 200.10, 200.678, 226, 226.62, 290, 430, 532, 600, 670, 700`).
+  - **Rapa Nui name lists:** `male_names.txt` (`478` names: `73.6%` 2–3 words, top words `ko=288, a=54, kote=46, mata=25`) and `female_names.txt` (`57` names: `71.9%` 2–3 words, top words `renga=17, a=16, pua=12, ko=10`).
+
+## 9. Remaining Acquisition Queue
 - **Wieczorek (2025):** *Waka Kuaka | JPS* 134(3):343–392 (`10.15286/jps.134.3.343-392`), live URL `https://thepolynesiansociety.org/index.php/JPS/article/view/791` (subscriber-only; 10 high-confidence decipherments). `scripts/wieczorek_2025_benchmark.py` is ready once obtained via ILL or author request.
-- **Korovina (2026):** *A Computational Evaluation of Syllabic Hypotheses for Rongorongo: Evidence from N-gram Analysis* (*LREC 2026*) — newly surfaced via Semantic Scholar; directly relevant to our syllabic-cipher falsification controls.
