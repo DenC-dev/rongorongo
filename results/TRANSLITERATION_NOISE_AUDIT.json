@@ -1,0 +1,318 @@
+{
+  "echancree_ceipp_vs_ferrara3d": {
+    "ceipp_lines": 13,
+    "ferrara3d_lines": 14,
+    "ceipp_atoms": 238,
+    "ferrara3d_atoms": 279,
+    "ceipp_unique_signs": 90,
+    "ferrara3d_unique_signs": 111,
+    "type_jaccard": 0.6341,
+    "freq_overlap_1_minus_halfL1": 0.7596,
+    "allograph_ratios": {
+      "ceipp_400_600": 0.0,
+      "ferrara3d_400_600": 0.25,
+      "ceipp_200_300": 0.909,
+      "ferrara3d_200_300": 0.9,
+      "ceipp_6_64": 0.929,
+      "ferrara3d_6_64": 0.929
+    }
+  },
+  "tablets13_ceipp_vs_rongopy": {
+    "n_tablets": 13,
+    "mean_freq_overlap": 0.5562,
+    "mean_allograph_ratio_abs_delta": {
+      "400_600": 0.7255,
+      "200_300": 0.2442,
+      "6_64": 0.2881
+    },
+    "per_tablet": [
+      {
+        "tablet": "A",
+        "ceipp_atoms": 1757,
+        "rongopy_atoms": 2351,
+        "freq_overlap": 0.5185,
+        "r400_600": [
+          0.129,
+          1.0
+        ],
+        "r200_300": [
+          0.448,
+          1.0
+        ],
+        "r6_64": [
+          0.722,
+          1.0
+        ]
+      },
+      {
+        "tablet": "B",
+        "ceipp_atoms": 1291,
+        "rongopy_atoms": 1617,
+        "freq_overlap": 0.543,
+        "r400_600": [
+          0.25,
+          1.0
+        ],
+        "r200_300": [
+          0.633,
+          1.0
+        ],
+        "r6_64": [
+          0.672,
+          1.0
+        ]
+      },
+      {
+        "tablet": "C",
+        "ceipp_atoms": 981,
+        "rongopy_atoms": 1181,
+        "freq_overlap": 0.5852,
+        "r400_600": [
+          0.471,
+          1.0
+        ],
+        "r200_300": [
+          0.917,
+          1.0
+        ],
+        "r6_64": [
+          0.774,
+          1.0
+        ]
+      },
+      {
+        "tablet": "D",
+        "ceipp_atoms": 238,
+        "rongopy_atoms": 306,
+        "freq_overlap": 0.5364,
+        "r400_600": [
+          0.0,
+          1.0
+        ],
+        "r200_300": [
+          0.909,
+          1.0
+        ],
+        "r6_64": [
+          0.929,
+          1.0
+        ]
+      },
+      {
+        "tablet": "E",
+        "ceipp_atoms": 878,
+        "rongopy_atoms": 1084,
+        "freq_overlap": 0.5446,
+        "r400_600": [
+          0.818,
+          1.0
+        ],
+        "r200_300": [
+          0.341,
+          1.0
+        ],
+        "r6_64": [
+          0.926,
+          1.0
+        ]
+      },
+      {
+        "tablet": "G",
+        "ceipp_atoms": 706,
+        "rongopy_atoms": 822,
+        "freq_overlap": 0.6354,
+        "r400_600": [
+          0.0,
+          1.0
+        ],
+        "r200_300": [
+          0.895,
+          1.0
+        ],
+        "r6_64": [
+          0.96,
+          1.0
+        ]
+      },
+      {
+        "tablet": "H",
+        "ceipp_atoms": 1596,
+        "rongopy_atoms": 2046,
+        "freq_overlap": 0.5377,
+        "r400_600": [
+          0.087,
+          1.0
+        ],
+        "r200_300": [
+          0.885,
+          1.0
+        ],
+        "r6_64": [
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "tablet": "K",
+        "ceipp_atoms": 219,
+        "rongopy_atoms": 252,
+        "freq_overlap": 0.6041,
+        "r400_600": [
+          1.0,
+          1.0
+        ],
+        "r200_300": [
+          1.0,
+          1.0
+        ],
+        "r6_64": [
+          0.889,
+          1.0
+        ]
+      },
+      {
+        "tablet": "N",
+        "ceipp_atoms": 233,
+        "rongopy_atoms": 287,
+        "freq_overlap": 0.5223,
+        "r400_600": [
+          0.1,
+          1.0
+        ],
+        "r200_300": [
+          0.556,
+          1.0
+        ],
+        "r6_64": [
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "tablet": "P",
+        "ceipp_atoms": 1545,
+        "rongopy_atoms": 1980,
+        "freq_overlap": 0.5387,
+        "r400_600": [
+          0.13,
+          1.0
+        ],
+        "r200_300": [
+          0.857,
+          1.0
+        ],
+        "r6_64": [
+          0.6,
+          1.0
+        ]
+      },
+      {
+        "tablet": "Q",
+        "ceipp_atoms": 899,
+        "rongopy_atoms": 1121,
+        "freq_overlap": 0.5361,
+        "r400_600": [
+          0.225,
+          1.0
+        ],
+        "r200_300": [
+          0.733,
+          1.0
+        ],
+        "r6_64": [
+          0.571,
+          1.0
+        ]
+      },
+      {
+        "tablet": "R",
+        "ceipp_atoms": 455,
+        "rongopy_atoms": 580,
+        "freq_overlap": 0.5332,
+        "r400_600": [
+          0.059,
+          1.0
+        ],
+        "r200_300": [
+          0.889,
+          1.0
+        ],
+        "r6_64": [
+          0.545,
+          1.0
+        ]
+      },
+      {
+        "tablet": "S",
+        "ceipp_atoms": 769,
+        "rongopy_atoms": 945,
+        "freq_overlap": 0.5949,
+        "r400_600": [
+          0.3,
+          1.0
+        ],
+        "r200_300": [
+          0.762,
+          1.0
+        ],
+        "r6_64": [
+          0.667,
+          1.0
+        ]
+      }
+    ]
+  },
+  "santiago_I_ceipp_vs_desouza_horley": {
+    "ceipp_I_atoms": 2336,
+    "ceipp_I_unique_signs": 278,
+    "ceipp_I_76_count": 564,
+    "horley_I_atoms": 2414,
+    "horley_I_unique_signs": 279,
+    "horley_I_76_count": 546,
+    "inventory_compression_pct": -0.36,
+    "ceipp_I_top5": [
+      [
+        "76",
+        564
+      ],
+      [
+        "90",
+        114
+      ],
+      [
+        "71",
+        93
+      ],
+      [
+        "700",
+        62
+      ],
+      [
+        "600",
+        56
+      ]
+    ],
+    "horley_I_top5": [
+      [
+        "76",
+        546
+      ],
+      [
+        "90",
+        114
+      ],
+      [
+        "999",
+        97
+      ],
+      [
+        "71",
+        93
+      ],
+      [
+        "700",
+        62
+      ]
+    ]
+  }
+}

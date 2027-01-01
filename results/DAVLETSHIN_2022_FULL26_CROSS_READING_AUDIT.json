@@ -1,0 +1,86 @@
+{
+  "rapanui_ref_unique_words": 1259,
+  "rapanui_ref_syllable_bigrams": 5833,
+  "core_syllabic_test": {
+    "n_mapped_pairs": 142,
+    "lex_attested_pairs": 124,
+    "fwd_log2p": -12.1095,
+    "bwd_log2p": -12.9192,
+    "fwd_minus_bwd": 0.8097,
+    "null_fwd_mean": -12.4966,
+    "emp_p_fwd": 0.2637,
+    "emp_p_fwd_gt_bwd": 0.1119
+  },
+  "extended_syllabic_test": {
+    "n_mapped_pairs": 303,
+    "lex_attested_pairs": 232,
+    "fwd_log2p": -12.092,
+    "bwd_log2p": -12.455,
+    "fwd_minus_bwd": 0.3631,
+    "null_fwd_mean": -12.4609,
+    "emp_p_fwd": 0.2418,
+    "emp_p_fwd_gt_bwd": 0.1728
+  },
+  "toki_ki_63_1_null_test": {
+    "total_63_left_contexts": 87,
+    "obs_63_dot_1": 0,
+    "obs_63_dash_1": 8,
+    "obs_total_63_1": 8,
+    "null_mean": 4.54,
+    "null_sd": 2.0,
+    "z_score": 1.73,
+    "emp_p": 0.0799
+  },
+  "corpus_26_signatures": {
+    "paki_730_or_790_followed_by_1": {
+      "count": 7,
+      "examples": [
+        "D:Da05@3 (730-1)",
+        "E:Ev06@27 (730-1)",
+        "H:Hv09@25 (790-1)",
+        "H:Hv09@27 (790-1)",
+        "P:Pv07@0 (730-1)",
+        "P:Pv10@49 (730-1)",
+        "P:Pv10@51 (730-1)"
+      ]
+    },
+    "papapapa_730_or_790_run3plus": {
+      "count": 1,
+      "examples": [
+        "G:Gv06@25 (790x3+)"
+      ]
+    },
+    "mea_a_11_10": {
+      "count": 14,
+      "examples": [
+        "A:Aa05@51",
+        "H:Hv09@17",
+        "H:Hv09@23",
+        "H:Hv09@32",
+        "H:Hv09@36",
+        "H:Hv09@43",
+        "H:Hv09@53",
+        "H:Hv09@57",
+        "P:Pv10@43",
+        "P:Pv10@47",
+        "P:Pv10@55",
+        "P:Pv10@59",
+        "P:Pv10@72",
+        "P:Pv10@76"
+      ]
+    },
+    "toki_ki_63_1": {
+      "count": 8,
+      "examples": [
+        "B:Br06@32",
+        "B:Bv09@42",
+        "C:Ca14@1",
+        "D:Db03@6",
+        "E:Er03@20",
+        "E:Ev01@16",
+        "E:Ev03@48",
+        "S:Sa06@53"
+      ]
+    }
+  }
+}

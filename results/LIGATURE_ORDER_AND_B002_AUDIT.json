@@ -1,0 +1,373 @@
+{
+  "ligature_order": {
+    "n_total": 29,
+    "n_forward": 28,
+    "n_reversed": 1,
+    "pct_forward": 96.55,
+    "binom_two_sided_p": 1.1175870895385742e-07,
+    "class_forward": {
+      "FIG+GEO": 9,
+      "GEO+GEO": 13,
+      "GEO+FIG": 3,
+      "FIG+FIG": 3
+    },
+    "class_reversed": {
+      "GEO+FIG": 1
+    },
+    "forward_examples": [
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pr01@26",
+        "fused_blk": "306.3",
+        "linear_tab": "H",
+        "linear_loc": "Hr01@27",
+        "linear_blks": "306 - 3",
+        "class_pair": "FIG+GEO",
+        "ctx": "734.3 [ ... ] 1.9.5"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr05@4",
+        "fused_blk": "60.69",
+        "linear_tab": "P",
+        "linear_loc": "Pr04@53",
+        "linear_blks": "60 - 69",
+        "class_pair": "GEO+GEO",
+        "ctx": "1.69 [ ... ] 162"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr05@7",
+        "fused_blk": "200.81",
+        "linear_tab": "P",
+        "linear_loc": "Pr04@57",
+        "linear_blks": "200 - 81",
+        "class_pair": "FIG+GEO",
+        "ctx": "200.200.200.52 [ ... ] 200"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr05@24",
+        "fused_blk": "21.5",
+        "linear_tab": "P",
+        "linear_loc": "Pr05@4",
+        "linear_blks": "2 - 5",
+        "class_pair": "GEO+GEO",
+        "ctx": "200.5 [ ... ] 2"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pr05@60",
+        "fused_blk": "4.64",
+        "linear_tab": "H",
+        "linear_loc": "Hr06@15",
+        "linear_blks": "4 - 64",
+        "class_pair": "GEO+GEO",
+        "ctx": "8 [ ... ] 15"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hv03@39",
+        "fused_blk": "21.10",
+        "linear_tab": "P",
+        "linear_loc": "Pv05@40",
+        "linear_blks": "21 - 10",
+        "class_pair": "GEO+GEO",
+        "ctx": "20.10 [ ... ] 144"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pv08@32",
+        "fused_blk": "737.52",
+        "linear_tab": "H",
+        "linear_loc": "Hv06@53",
+        "linear_blks": "737 - 52",
+        "class_pair": "FIG+GEO",
+        "ctx": "4.64 [ ... ] 464"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hv07@21",
+        "fused_blk": "20.3",
+        "linear_tab": "P",
+        "linear_loc": "Pv08@58",
+        "linear_blks": "20 - 3",
+        "class_pair": "GEO+GEO",
+        "ctx": "144 [ ... ] 200"
+      },
+      {
+        "fused_tab": "Q",
+        "fused_loc": "Qr01@3",
+        "fused_blk": "84.4",
+        "linear_tab": "H",
+        "linear_loc": "Hr01@20",
+        "linear_blks": "84 - 4",
+        "class_pair": "GEO+GEO",
+        "ctx": "306.3 [ ... ] 280"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr03@32",
+        "fused_blk": "27.3",
+        "linear_tab": "Q",
+        "linear_loc": "Qr03@19",
+        "linear_blks": "27 - 3",
+        "class_pair": "GEO+GEO",
+        "ctx": "93.3 [ ... ] 86.3"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr03@40",
+        "fused_blk": "450.52",
+        "linear_tab": "Q",
+        "linear_loc": "Qr03@28",
+        "linear_blks": "450 - 52",
+        "class_pair": "FIG+GEO",
+        "ctx": "72 [ ... ] 551.3"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr03@49",
+        "fused_blk": "385.3",
+        "linear_tab": "Q",
+        "linear_loc": "Qr03@38",
+        "linear_blks": "385 - 3",
+        "class_pair": "FIG+GEO",
+        "ctx": "600.3 [ ... ] 670"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr04@46",
+        "fused_blk": "200.70",
+        "linear_tab": "Q",
+        "linear_loc": "Qr04@21",
+        "linear_blks": "200 - 70",
+        "class_pair": "FIG+GEO",
+        "ctx": "700 [ ... ] 57"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr05@23",
+        "fused_blk": "200.5",
+        "linear_tab": "Q",
+        "linear_loc": "Qr05@10",
+        "linear_blks": "200 - 5",
+        "class_pair": "FIG+GEO",
+        "ctx": "208 [ ... ] 21.5"
+      },
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr08@7",
+        "fused_blk": "22.243",
+        "linear_tab": "Q",
+        "linear_loc": "Qr07@42",
+        "linear_blks": "22 - 243",
+        "class_pair": "GEO+FIG",
+        "ctx": "5.52 [ ... ] 1"
+      },
+      {
+        "fused_tab": "Q",
+        "fused_loc": "Qr09@18",
+        "fused_blk": "4.64",
+        "linear_tab": "H",
+        "linear_loc": "Hr09@20",
+        "linear_blks": "4 - 64",
+        "class_pair": "GEO+GEO",
+        "ctx": "76.63 [ ... ] 670"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pr04@31",
+        "fused_blk": "200.70",
+        "linear_tab": "Q",
+        "linear_loc": "Qr04@21",
+        "linear_blks": "200 - 70",
+        "class_pair": "FIG+GEO",
+        "ctx": "700.6 [ ... ] 57"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pr05@3",
+        "fused_blk": "200.5",
+        "linear_tab": "Q",
+        "linear_loc": "Qr05@10",
+        "linear_blks": "200 - 5",
+        "class_pair": "FIG+GEO",
+        "ctx": "208.4.64 [ ... ] 2"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pr07@26",
+        "fused_blk": "22.243",
+        "linear_tab": "Q",
+        "linear_loc": "Qr07@42",
+        "linear_blks": "22 - 243",
+        "class_pair": "GEO+FIG",
+        "ctx": "5.52 [ ... ] 1"
+      },
+      {
+        "fused_tab": "Q",
+        "fused_loc": "Qv02@2",
+        "fused_blk": "1.69",
+        "linear_tab": "P",
+        "linear_loc": "Pr11@10",
+        "linear_blks": "1 - 69",
+        "class_pair": "GEO+GEO",
+        "ctx": "290 [ ... ] 21"
+      },
+      {
+        "fused_tab": "P",
+        "fused_loc": "Pv02@27",
+        "fused_blk": "21.48",
+        "linear_tab": "Q",
+        "linear_loc": "Qv03@14",
+        "linear_blks": "21 - 48",
+        "class_pair": "GEO+GEO",
+        "ctx": "48 [ ... ] 739"
+      },
+      {
+        "fused_tab": "K",
+        "fused_loc": "Kr02@22",
+        "fused_blk": "73.6",
+        "linear_tab": "G",
+        "linear_loc": "Gr02@11",
+        "linear_blks": "73 - 6",
+        "class_pair": "GEO+GEO",
+        "ctx": "451 [ ... ] 700"
+      },
+      {
+        "fused_tab": "K",
+        "fused_loc": "Kr05@5",
+        "fused_blk": "90.1",
+        "linear_tab": "G",
+        "linear_loc": "Gr04@8",
+        "linear_blks": "90 - 1",
+        "class_pair": "GEO+GEO",
+        "ctx": "380.1.3 [ ... ] 380.1"
+      },
+      {
+        "fused_tab": "G",
+        "fused_loc": "Gr07@2",
+        "fused_blk": "19.69",
+        "linear_tab": "K",
+        "linear_loc": "Kv04@5",
+        "linear_blks": "19 - 69",
+        "class_pair": "GEO+GEO",
+        "ctx": "450 [ ... ] 380.1.3"
+      },
+      {
+        "fused_tab": "K",
+        "fused_loc": "Kv04@11",
+        "fused_blk": "2.450",
+        "linear_tab": "G",
+        "linear_loc": "Gr07@7",
+        "linear_blks": "2 - 450",
+        "class_pair": "GEO+FIG",
+        "ctx": "50 [ ... ] 380.1.3"
+      },
+      {
+        "fused_tab": "K",
+        "fused_loc": "Kr03@9",
+        "fused_blk": "700.400",
+        "linear_tab": "E",
+        "linear_loc": "Ev06@11",
+        "linear_blks": "700 - 600",
+        "class_pair": "FIG+FIG",
+        "ctx": "522 [ ... ] 59"
+      },
+      {
+        "fused_tab": "G",
+        "fused_loc": "Gr02@22",
+        "fused_blk": "700.600",
+        "linear_tab": "E",
+        "linear_loc": "Ev06@11",
+        "linear_blks": "700 - 600",
+        "class_pair": "FIG+FIG",
+        "ctx": "522 [ ... ] 59"
+      },
+      {
+        "fused_tab": "B",
+        "fused_loc": "Bv12@12",
+        "fused_blk": "700.600",
+        "linear_tab": "R",
+        "linear_loc": "Ra05@10",
+        "linear_blks": "700 - 600",
+        "class_pair": "FIG+FIG",
+        "ctx": "522 [ ... ] 59"
+      }
+    ],
+    "reversed_examples": [
+      {
+        "fused_tab": "H",
+        "fused_loc": "Hr05@32",
+        "fused_blk": "20.440",
+        "linear_tab": "P",
+        "linear_loc": "Pr05@13",
+        "linear_blks": "440 - 20",
+        "class_pair": "GEO+FIG",
+        "ctx": "440 [ ... ] 205"
+      }
+    ]
+  },
+  "b002_audit": {
+    "parallel_b002_to_redup_count": 0,
+    "parallel_b002_to_redup": [],
+    "parallel_2_to_21_count": 9,
+    "parallel_2_to_21_examples": [
+      {
+        "a": "H Hr02: 2",
+        "b": "P Pr02: 21",
+        "ctx": "22.344 [ 2/21 ] 1.63"
+      },
+      {
+        "a": "H Hr08: 2",
+        "b": "P Pr07: 21",
+        "ctx": "9 [ 2/21 ] 760"
+      },
+      {
+        "a": "H Hv01: 2",
+        "b": "P Pv03: 21",
+        "ctx": "34 [ 2/21 ] 2"
+      },
+      {
+        "a": "H Hv01: 2",
+        "b": "P Pv03: 21",
+        "ctx": "2 [ 2/21 ] 380.20"
+      },
+      {
+        "a": "H Hr08: 2",
+        "b": "Q Qr08: 21",
+        "ctx": "4 [ 2/21 ] 600"
+      },
+      {
+        "a": "H Hr09: 2",
+        "b": "Q Qr09: 21",
+        "ctx": "53 [ 2/21 ] 755"
+      },
+      {
+        "a": "H Hr11: 2",
+        "b": "Q Qv02: 21",
+        "ctx": "455.64 [ 2/21 ] 91"
+      },
+      {
+        "a": "H Hv01: 2",
+        "b": "Q Qv04: 21",
+        "ctx": "2 [ 2/21 ] 380.20"
+      },
+      {
+        "a": "P Pr08: 2",
+        "b": "Q Qr08: 21",
+        "ctx": "4 [ 2/21 ] 400"
+      }
+    ],
+    "dedup_before_2_redup_null": {
+      "n_non2_before_2": 251,
+      "obs_in_redup_stems": 151,
+      "obs_rate": 0.6016,
+      "null_mean": 152.5,
+      "null_sd": 7.62,
+      "z_score": -0.2,
+      "emp_p": 0.6044
+    }
+  }
+}
