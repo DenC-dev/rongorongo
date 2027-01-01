@@ -1,0 +1,24 @@
+name: Unpack GitHub Pages App
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['docs_index_b64.txt']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack docs/index.html
+        run: |
+          if [ ! -f docs_index_b64.txt ]; then exit 0; fi
+          mkdir -p docs
+          base64 -d docs_index_b64.txt | gunzip > docs/index.html
+          rm -f docs_index_b64.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html docs_index_b64.txt
+          git commit -m "Deploy open-concept digitized Rongorongo app to docs/index.html"
+          git push
