@@ -1,0 +1,344 @@
+{
+  "formula_1": [
+    {
+      "tab": "B",
+      "line": "Bv12",
+      "pos": "pos=13/61",
+      "left": "240-27-73-6",
+      "core": "4-522-700-600",
+      "right": "59-320-4-64-132"
+    },
+    {
+      "tab": "E",
+      "line": "Ev06",
+      "pos": "pos=13/56",
+      "left": "27-6-77-34",
+      "core": "4-522-700-600",
+      "right": "59-324-4-4-30"
+    },
+    {
+      "tab": "G",
+      "line": "Gr02",
+      "pos": "pos=27/40",
+      "left": "700-600-4-605",
+      "core": "4-522-700-600",
+      "right": "59-4-6-132-56"
+    },
+    {
+      "tab": "H",
+      "line": "Hv12",
+      "pos": "pos=45/67",
+      "left": "71-27-77-34",
+      "core": "4-522-700-600",
+      "right": "59-220-4-64-220"
+    },
+    {
+      "tab": "K",
+      "line": "Kr03",
+      "pos": "pos=9/29",
+      "left": "700-400-4-405",
+      "core": "4-522-700-400",
+      "right": "59-4-64-132-56"
+    },
+    {
+      "tab": "M",
+      "line": "Ma02",
+      "pos": "LINE_END",
+      "left": "22-84-2-5",
+      "core": "4-522-700-600",
+      "right": "59"
+    },
+    {
+      "tab": "R",
+      "line": "Ra05",
+      "pos": "pos=8/33",
+      "left": "7-27-77-34",
+      "core": "4-522-700-600",
+      "right": "59-4-64-6-700"
+    }
+  ],
+  "formula_2": [
+    {
+      "tab": "C",
+      "line": "Ca01",
+      "pos": "LINE_START",
+      "left": "1",
+      "core": "9-755-50",
+      "right": "10-37-5-37-45"
+    },
+    {
+      "tab": "E",
+      "line": "Er09",
+      "pos": "pos=29/42",
+      "left": "670-22-430-1",
+      "core": "9-755-50",
+      "right": "10-5-37-45-1"
+    },
+    {
+      "tab": "H",
+      "line": "Hr01",
+      "pos": "LINE_START",
+      "left": "200",
+      "core": "9-755-50",
+      "right": "10-5-2-1-207"
+    },
+    {
+      "tab": "P",
+      "line": "Pr01",
+      "pos": "LINE_START",
+      "left": "1-200",
+      "core": "9-755-50",
+      "right": "10-5-37-1-577"
+    },
+    {
+      "tab": "R",
+      "line": "Ra05",
+      "pos": "LINE_END",
+      "left": "1-200-1-1",
+      "core": "9-755-50",
+      "right": "5"
+    },
+    {
+      "tab": "S",
+      "line": "Sa07",
+      "pos": "pos=40/48",
+      "left": "600-99-50-1",
+      "core": "9-755-50",
+      "right": "356-356-45-159-432"
+    }
+  ],
+  "formula_3": [
+    {
+      "tab": "A",
+      "line": "Aa05",
+      "pos": "pos=42/104",
+      "left": "58-44-10-1",
+      "core": "200-200-11",
+      "right": "2-44-67-1-126"
+    },
+    {
+      "tab": "G",
+      "line": "Gr08",
+      "pos": "LINE_END",
+      "left": "2-599-59-256",
+      "core": "200-200-11",
+      "right": "2-76"
+    },
+    {
+      "tab": "V",
+      "line": "Va01",
+      "pos": "LINE_START",
+      "left": "51",
+      "core": "200-200-11",
+      "right": "2-48-10-48-10"
+    }
+  ],
+  "abab_solver": {
+    "strict_1_6": [
+      [
+        "ha",
+        "va",
+        "haha",
+        "havahava",
+        "vahavaha"
+      ],
+      [
+        "he",
+        "re",
+        "hehe",
+        "herehere",
+        "reherehe"
+      ],
+      [
+        "hu",
+        "ka",
+        "huhu",
+        "hukahuka",
+        "kahukahu"
+      ],
+      [
+        "ke",
+        "te",
+        "keke",
+        "ketekete",
+        "teketeke"
+      ],
+      [
+        "ki",
+        "no",
+        "kiki",
+        "kinokino",
+        "nokinoki"
+      ],
+      [
+        "ki",
+        "o",
+        "kiki",
+        "kiokio",
+        "okioki"
+      ],
+      [
+        "ki",
+        "u",
+        "kiki",
+        "kiukiu",
+        "ukiuki"
+      ],
+      [
+        "ma",
+        "ru",
+        "mama",
+        "marumaru",
+        "rumaruma"
+      ],
+      [
+        "ngo",
+        "ro",
+        "g\u00f3g\u00f3",
+        "gorogoro",
+        "rogorogo"
+      ],
+      [
+        "no",
+        "ki",
+        "nono",
+        "nokinoki",
+        "kinokino"
+      ],
+      [
+        "pi",
+        "ti",
+        "pipi",
+        "pitipiti",
+        "tipitipi hoe"
+      ],
+      [
+        "re",
+        "he",
+        "rere",
+        "reherehe",
+        "herehere"
+      ],
+      [
+        "re",
+        "to",
+        "rere",
+        "retoreto",
+        "toretore"
+      ],
+      [
+        "ri",
+        "to",
+        "riri",
+        "ritorito",
+        "toritori"
+      ],
+      [
+        "ro",
+        "ngo",
+        "roro",
+        "rogorogo",
+        "gorogoro"
+      ],
+      [
+        "ru",
+        "ma",
+        "ruru",
+        "rumaruma",
+        "marumaru"
+      ],
+      [
+        "ta",
+        "va",
+        "tata",
+        "tavatava",
+        "vatavata"
+      ],
+      [
+        "ti",
+        "pi",
+        "titi",
+        "tipitipi hoe",
+        "pitipiti"
+      ],
+      [
+        "to",
+        "re",
+        "toto",
+        "toretore",
+        "retoreto"
+      ],
+      [
+        "to",
+        "ri",
+        "toto",
+        "toritori",
+        "ritorito"
+      ],
+      [
+        "tu",
+        "ngu",
+        "tutu",
+        "tugutugu",
+        "gutugutu"
+      ],
+      [
+        "u",
+        "a",
+        "\u00fa-\u00fa",
+        "u\u00e1u\u00e1",
+        "auau"
+      ],
+      [
+        "u",
+        "ki",
+        "\u00fa-\u00fa",
+        "ukiuki",
+        "kiukiu"
+      ]
+    ],
+    "relaxed_1_6_count": 34,
+    "top_s4": [
+      [
+        "a",
+        15
+      ],
+      [
+        "re",
+        13
+      ],
+      [
+        "ha",
+        11
+      ],
+      [
+        "na",
+        10
+      ],
+      [
+        "o",
+        10
+      ],
+      [
+        "ra",
+        10
+      ],
+      [
+        "u",
+        10
+      ],
+      [
+        "ka",
+        9
+      ],
+      [
+        "ma",
+        9
+      ],
+      [
+        "hu",
+        8
+      ]
+    ]
+  }
+}
