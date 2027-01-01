@@ -15,7 +15,7 @@ Five parallel workstreams ran pure-stdlib, zero-dependency experiments and sourc
 
 1. **Unsupervised 5-fold cross-tablet slot order is real (`80.9%`, `z = +15.77`, `emp_p = 0.002`):** A Bradley–Terry ranker learned strictly on training tablets (zero hardcoded `SLOT1/2/3`) predicts held-out tokens at **`80.9%` (`568/702`)**, `DIFF_RAW` at **`79.2%`**, unique types at **`78.6%`**, and **strictly UNSEEN block types at `76.2%` (`337/442`)**. Fold-to-fold stability `ρ = 0.9285`; correlation with hardcoded W54 `ρ = 0.8867` (`p = 1e-6`). Discovered two outer signs missed by W54/57: **`37` (`bt = +3.868`)** and **`77` (`bt = +1.675`)**. Out-of-sample **Tablet `D`** scores **`26/29 = 89.7%` (`z = +3.96, emp_p = 0.001`)**, statistically indistinguishable from the other 9 independent tablets (`80.9%`, Fisher `p = 0.332`) despite `94.4%` unseen `L >= 3` blocks.
 2. **`GEO→FIG` reversal completely solved:** `100%` of OK pairs (`8/8` `DEDUP_10`) are `6/10 → 711` (`711` is a pure Slot-3 outer suffix misbucketed as FIG because `711 >= 200`). Of the `10` `DEDUP_10` violations, **`6/10` are `SAME_RAW` Horley bilateral-arm circumfix expansions** (`211, 214, 215, 252, 255 → X FIG X`), and `4/10` are genuine `DIFF_RAW` sequences (none involve `600`). Copy tablet `P` drove `10/22` (`45.5%`) of `ALL_13` violations. Meanwhile, **`200`** is dual-class (`71%` head, `45%` sub-compound head after `DIFF_RAW GEO`), **`600`** is `91%` terminal after `DIFF_RAW GEO` (`0` violations), and **`256`** is genuinely split.
-3. **Barthel compound boundaries (`-`) are real — with INVERTED branching polarity vs. spoken Rapa Nui:** On dash-stripped `DEDUP_10` Horley tokens under 10-tablet LOTO CV, unsupervised `-PMI` (`0.5884, z = +15.1, circ_z = +14.4`) and combined branching entropy (`0.5822, z = +15.6`) recover `-` boundaries on **10/10 held-out tablets** and **all 4 graphic strata** (incl. `GEO→GEO` `BE_bwd = 0.6148`). **Crucial polarity discovery:** *kaikai* Rapa Nui is **forward-branching** (`BE_fwd = 0.6025 > BE_bwd = 0.5372`), whereas **Rongorongo is backward-branching (`BE_bwd = 0.6352 >> BE_fwd = 0.4996`)**.
+3. **Barthel compound boundaries (`-`) are real under Horley encoding — *with an encoding-dependence caveat*:** On dash-stripped `DEDUP_10` Horley tokens under 10-tablet LOTO CV, unsupervised `-PMI` (`0.5884, z = +15.1, circ_z = +14.4`) and combined branching entropy (`0.5822, z = +15.6`) recover `-` boundaries on **10/10 held-out tablets** and **all 4 graphic strata** (`BE_bwd = 0.6352 >> BE_fwd = 0.4996`). **Round 2–3 caveat:** Unlike `W42` and `W54`, **both `-PMI` and `BE_bwd >> BE_fwd` collapse and invert under unmerged `Barthel_Raw_Base` (`-PMI = 0.4997, Δ = -0.0682`) and `phspaelti A–F` (`Δ = -0.0610`)** (`SPLIT_ONLY` drives 91% of `-PMI`), and stripping `ʔ` shifts Rapa Nui `IDS 238` `Δ` negative by `-0.043` to `-0.070`! See Round 2–3 sections below.
 4. **Core structural laws survive switching encodings completely:** `W42` (`HEAD→SUFF`), `W58` slot-3 exclusion, and `W60` cross-family 3-block echoes survive removing Horley merges (`Horley_2021` `88.8% / 99.13% / z=+23.70`; `Barthel_Raw_Base` `85.8% / 99.19% / z=+26.20`; `phspaelti_RR_corpus` `85.2% / 99.20% / z=+5.67`). Dropping ligature dots (`rongopy_simple`) collapses `W42` to `57.3%`, proving ligature boundaries are load-bearing.
 
 ---
@@ -42,11 +42,39 @@ Five parallel workstreams ran pure-stdlib, zero-dependency experiments and sourc
 
 ---
 
-## 3. What Remains to Advance Decipherment (Next Step: FSU Library SSO)
+## 3. Round 2 & Round 3 Swarm Additions (25 Tablets, Phonemic `IDS 238`, 6 FSU PDFs & Polarity Controls)
 
-The single biggest leverage point now is pulling the **Tier 1 P0 paywalled/library sources** listed in [`docs/FSU_LIBRARY_ACQUISITION_QUEUE.md`](../docs/FSU_LIBRARY_ACQUISITION_QUEUE.md) via FSU Libraries SSO (saved to untracked `research_materials/downloads/`):
-1. **Wieczorek (2025)** *Aspects of Rongorongo Decipherment* (*Waka Kuaka / JPS* 134(3):343–392) — 80 confidence-graded proposals
-2. **de Souza (2025)** (*DSH* 40(4):1126–1142) — `I / Gv / T` statistical reassessment
-3. **Valério, Lastilla & Ravanelli (2022)** (*Lingue e linguaggio* XXI(2):333–367) — 3D Tablet C (*Mamari*)
-4. **Davletshin (2012)** (*JPS* 121(3):243–274) — numerals & phonetic complements
-5. **Horley (2021)**, **Barthel (1958)**, **Fischer (1997)**, **Fuentes (1960)**, **Englert (1948/1978/1980)**
+### New Reports & Scripts
+- **25-Tablet Corpus & Santiago Staff (`I / Gv / T`):** [`SWARM_25TABLET_AND_STAFF_AUDIT.md`](SWARM_25TABLET_AND_STAFF_AUDIT.md) · [`audit_25tablet_and_staff.py`](../scripts/audit_25tablet_and_staff.py) · [`SWARM_25TABLET_AND_STAFF_AUDIT.csv`](../data/SWARM_25TABLET_AND_STAFF_AUDIT.csv)
+- **Phonemic `IDS Rapa Nui 238` & `Kieviet (2017)`:** [`SWARM_KIEVIET_IDS_BENCHMARK.md`](SWARM_KIEVIET_IDS_BENCHMARK.md) · [`kieviet_ids_phonemic_benchmark.py`](../scripts/kieviet_ids_phonemic_benchmark.py) · [`SWARM_KIEVIET_IDS_BENCHMARK.csv`](../data/SWARM_KIEVIET_IDS_BENCHMARK.csv)
+- **Calendar & 2019–2026 Literature Audit:** [`SWARM_CALENDAR_AND_LITERATURE_AUDIT.md`](SWARM_CALENDAR_AND_LITERATURE_AUDIT.md) · [`audit_mamari_multi_transcriptions.py`](../scripts/audit_mamari_multi_transcriptions.py) · [`SWARM_CALENDAR_AND_LITERATURE_AUDIT.csv`](../data/SWARM_CALENDAR_AND_LITERATURE_AUDIT.csv)
+- **FSU P0 Deep Read (Valério 2024, de Souza 2025, Davletshin 2012):** [`SWARM_FSU_P0_DEEP_READ.md`](SWARM_FSU_P0_DEEP_READ.md) · [`SWARM_FSU_P0_DEEP_READ.csv`](../data/SWARM_FSU_P0_DEEP_READ.csv)
+- **Round 3 Controls & Top-40 Sign Role Atlas:** [`SWARM_ROUND3_TESTS.md`](SWARM_ROUND3_TESTS.md) · [`round3_decisive_controls.py`](../scripts/round3_decisive_controls.py) · [`SWARM_ROUND3_TESTS.csv`](../data/SWARM_ROUND3_TESTS.csv) · [`SWARM_SIGN_ROLE_ATLAS.csv`](../data/SWARM_SIGN_ROLE_ATLAS.csv)
+- **Submission Checklist:** [`docs/SUBMISSION_CHECKLIST.md`](../docs/SUBMISSION_CHECKLIST.md)
+
+### Headline Round 2–3 Results
+1. **Expanded 25-Tablet Corpus (`KubaFracek`, MIT; `22` independent):** Core laws get **stronger**: `W42` `88.4% → 89.7%` (`Horley`, `GG 85.2%`) and `85.6% → 89.1%` (`Barthel`, `GG 81.2%`); **5-fold CV Bradley–Terry** rises **`81.2% → 82.9%`** (`UNSEEN 80.9%, ρ = 0.954`; `Barthel` **`80.9%`**); out-of-sample `CLASSIC_10 → NEW_ALL` = **`87.8%` (`166/189`; `I = 87.8%, T = 85.7%`)**; strict `(len(tail), pos)`-preserving `W58` null = **`O/E = 1.00, p = 0.605`** (`Barthel O/E = 0.94, p = 0.549`) — confirming **zero extra semantic taboo**!
+2. **Santiago Staff (`I, Gv, T`) & `de Souza (2025)`:** `I.csv` `999` dividers precede `076` **`92/97` (`94.8%, p = 2.12e-41`)**; breakpoint `bp = 6` (`z = +4.19, p = 0.001`); `cos(X,Z) = 0.770 >> cos(X,Y) = 0.334` (`z = +16.44`); linear `Z→X` dynasty **falsified** (`1.2%`); `Gv` shows strong *Atua-Mata-Riri*-like `XYX`/`XYY`/`XXZ` patterns (`z = +3.87` to `+5.28`); **Horley collapse inflates `I` repeats ~3×** vs. raw CEIPP (`5.0/4.3/2.7%` vs. `1.7/1.5/0.7%`).
+3. **FSU P0 Deep Read Convergence (`Valério 2024`, `de Souza 2025`, `Davletshin 2012`):**
+   - Both **Valério (2024)** and **de Souza (2025)** now reject pure ~50-sign CV syllabaries in favor of predominantly **logographic/morphemic** models — converging directly with our falsifications.
+   - **Sign `711` convergence:** Our unsupervised BT ranker picked `711` as **#2 Slot-3 outer suffix (`bt = +3.609, 95.1%` outer)**; Valério (2024, pp. 218–219) independently proposes `711 = ?rava` (postverbal intensifier particle).
+   - **Catches:** Valério (2024, pp. 213, 215) typo prints `390.40` where all 8 `Ca06–08` delimiters are `390.041`; Davletshin (2012) `040→200` is **`0/0` in raw CEIPP** (`12` `040→300` + `3` `041→300` on `Er`); `010→079` is `9× Fwd` on `I` but **reverses `0 Fwd / 5 Bwd` in `DEDUP_10` Narrative**.
+4. **Glottal-Stop Distortion (`IDS Rapa Nui 238`, `1,315` native entries + `Kieviet 2017`):** Omitting `ʔ` inflates bare `V`-onset **`13.5% → 24.6%`** and moves **`a` from `#6` (160) to `#1` (379)**! Across **`8 keys × 6 splits × 3 LMs = 144 tests`**, **zero keys pass robustly across encodings & LMs**; `DUAL_9` vs. `PURE_8` homophony stays **`0/12` significant**.
+5. **Corpus Bugs & Polarity Controls:** Caught a **59-mismatch off-by-one `<link>` bug in `rongorongo_top_corpus.json`**, confirmed `rongopy C.csv` drops `040-040-040-390.041` at `Ca8` (fixing it leaves **zero** headline verdicts changed!), reconciled **Valério–Tamburini–Corazza (2026 *PLOS ONE*)** with `rochal` Rule C (**`14/17`** calendars) and `Frostbyrne`, and built the unified **Top-40 Sign Role Atlas** (`data/SWARM_SIGN_ROLE_ATLAS.csv`).
+
+---
+
+## 4. FSU Library Acquisitions (6 of 6 Non-T&F Core PDFs Secured!)
+
+Stored safely in gitignored `research_materials/downloads/` (SHA-256 verified):
+1. **`de_souza_2025_dsh_fqaf101.pdf`** (*DSH* 40(4):1126–1142, `2.05 MB`)
+2. **`davletshin_2012_jps_numerals_phonetic_complements.pdf`** (*JPS* 121(3):243–274, `1.90 MB`)
+3. **`valerio_2024_oup_ch11_lunar_calendar.pdf`** (OUP Ch. 10/11 pp. 189–224, `989 KB`)
+4. **`orliac_2005_ao_botanical_14c.pdf`** (*Archaeology in Oceania* 40(3):115–119, `315 KB`)
+5. **`barthel_1958_grundlagen_2013reprint.pdf`** (De Gruyter reprint, `12.18 MB` — verify full vs. excerpt pages)
+6. **`davletshin_2022_jps_logosyllabic.pdf`** (*JPS* 131(2):185–220, `2.30 MB`)
+
+**Still needed (ILL / manual browser):**
+- `ILL_ONLY`: **Wieczorek (2025)** (*Waka Kuaka / JPS* 134(3):343–392), **Valério, Lastilla & Ravanelli (2022)** (*Lingue e linguaggio* XXI(2):333–367), **Wieczorek (2017)** (*Cryptologia*), **Horley (2021)** monograph (`ISBN 9789569337581`).
+- `PRINT` at FSU Strozier Library: **Fischer (1997)** (`F3169 .F52 1997`).
+- Cloudflare-gated T&F tabs (solve manually if desired): **Harris & Melka (2011a, 2011b)** (*JQL* 18).

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rongorongo Computational Lab — Waves 1–61 Explorer</title>
+  <title>Rongorongo Computational Lab — Round 1 Swarm Audited Explorer</title>
   <style>
     :root { --bg:#020617; --card:#0f172a; --card2:#090f1f; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --amber:#f59e0b; --emerald:#10b981; --sky:#38bdf8; --rose:#f43f5e; --violet:#a78bfa; }
     * { box-sizing: border-box; }
@@ -25,10 +25,11 @@
     .grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-bottom:20px; }
     .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; margin-bottom:16px; }
     .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:16px; }
+    .grid4 .card, .grid2 .card { margin-bottom:0; }
     .subcard { background:var(--card2); border:1px solid var(--border); border-radius:10px; padding:12px; }
     .kpi-lbl { font-size:12px; color:var(--muted); }
-    .kpi-val { font-size:1.3rem; font-weight:700; margin-top:4px; }
+    .kpi-val { font-size:1.25rem; font-weight:700; margin-top:4px; }
     .kpi-sub { font-size:11px; color:#64748b; margin-top:2px; }
     textarea { width:100%; background:var(--card2); color:#fde68a; border:1px solid #334155; border-radius:10px; padding:10px 12px; font-size:13px; resize:vertical; }
     .row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
@@ -38,13 +39,15 @@
     .t-s3 { background:rgba(245,158,11,.2); color:#fcd34d; border-color:rgba(245,158,11,.4); }
     .t-ok { background:rgba(16,185,129,.18); color:#6ee7b7; border-color:rgba(16,185,129,.35); }
     .t-bad { background:rgba(244,63,94,.2); color:#fda4af; border-color:rgba(244,63,94,.45); }
+    .t-warn { background:rgba(167,139,250,.18); color:#ddd6fe; border-color:rgba(167,139,250,.4); }
     table { width:100%; border-collapse:collapse; font-size:12px; }
-    th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--border); }
+    th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
     th { color:var(--muted); font-weight:600; }
     .hidden { display:none; }
     .bar-row { display:flex; align-items:center; gap:8px; margin:6px 0; font-size:12px; }
     .bar-track { flex:1; background:#1e293b; height:12px; border-radius:6px; overflow:hidden; position:relative; }
     .bar-fill { height:100%; border-radius:6px; }
+    .alert-note { font-size:12px; color:#fde68a; background:rgba(245,158,11,.08); border:1px solid rgba(245,158,11,.28); border-radius:10px; padding:10px 12px; margin-top:12px; }
     select { background:var(--card2); color:#fcd34d; border:1px solid #334155; border-radius:8px; padding:6px 10px; font-size:12px; font-weight:600; }
   </style>
 </head>
@@ -52,13 +55,13 @@
   <header>
     <div class="wrap hdr">
       <div>
-        <h1><span class="dot"></span> Rongorongo Computational Lab <span class="pill">Waves 1–61 · DEDUP_10 Audited</span></h1>
-        <div class="sub">Horley (2021) 126-Sign 4-Slot Parser · Suffix Paradigm · DEDUP_10 / Unique-Type / GEO→GEO Controls</div>
+        <h1><span class="dot"></span> Rongorongo Computational Lab <span class="pill">Swarm Audited · DEDUP_10 · 5-Fold CV</span></h1>
+        <div class="sub">Horley (2021) 126-Sign Parser · Bradley–Terry Slot Discovery · Polarity &amp; Null Controls · Pictorial Glosses Only</div>
       </div>
       <nav>
         <button class="btn active" data-tab="parser">4-Slot Parser</button>
         <button class="btn" data-tab="paradigm">Suffix Paradigm</button>
-        <button class="btn" data-tab="discourse">Tablets &amp; Genealogy</button>
+        <button class="btn" data-tab="discourse">Tablets &amp; Polarity</button>
         <button class="btn" data-tab="falsify">CV &amp; Falsification Lab</button>
       </nav>
     </div>
@@ -66,22 +69,39 @@
 
   <main class="wrap">
     <section class="grid4">
-      <div class="card"><div class="kpi-lbl">4-Slot Template Order (Wave 54 · Audit)</div><div class="kpi-val" style="color:var(--emerald)">90.7% / 85.5% uniq</div><div class="kpi-sub">DEDUP_10 · 6→3: 11–0 uniq · GEO→GEO 82% · GEO→FIG 41–44%</div></div>
-      <div class="card"><div class="kpi-lbl">Slot-3 Mutual Exclusion (Wave 58)</div><div class="kpi-val" style="color:var(--amber)">99.13% (11/15)</div><div class="kpi-sub">DEDUP_10: 5 exceptions in 572 tokens (ALL_13: 99.33%)</div></div>
-      <div class="card"><div class="kpi-lbl">Tablet D Uniformity (Wave 56 · Open)</div><div class="kpi-val" style="color:var(--sky)">90.7% HEAD→SUFF</div><div class="kpi-sub">rongopy D: 39/4, slot 17/0 · old-wood caveat open</div></div>
-      <div class="card"><div class="kpi-lbl">Cross-Family Echoes (Wave 60)</div><div class="kpi-val" style="color:var(--violet)">92 3-Block Types</div><div class="kpi-sub">DEDUP_10: z = +25.76 (p = 0.005) vs null</div></div>
+      <div class="card">
+        <div class="kpi-lbl">5-Fold CV Bradley–Terry Slot Order</div>
+        <div class="kpi-val" style="color:var(--emerald)">80.9% / 76.2% unseen</div>
+        <div class="kpi-sub">568/702 held-out (z=+15.77, p=0.002) · DIFF_RAW 79.2% · ρ=0.9285 · outer +37, +77</div>
+      </div>
+      <div class="card">
+        <div class="kpi-lbl">Slot-3 Exclusion (W58 · Corrected)</div>
+        <div class="kpi-val" style="color:var(--amber)">99.13% (pos p=0.964)</div>
+        <div class="kpi-sub">DEDUP_10 5/572 vs free E=19.04, BUT pos-pres E=2.64 (O/E=1.894) · single-slot competition</div>
+      </div>
+      <div class="card">
+        <div class="kpi-lbl">Tablet D Out-of-Sample (LOTO)</div>
+        <div class="kpi-val" style="color:var(--sky)">89.7% BT CV (26/29)</div>
+        <div class="kpi-sub">z=+3.96, p=0.001 · vs OTHER_9 80.9% (Fisher p=0.332) · 94.4% unseen L≥3 · old-wood caveat</div>
+      </div>
+      <div class="card">
+        <div class="kpi-lbl">Harris Boundary Polarity (LOTO)</div>
+        <div class="kpi-val" style="color:var(--violet)">BE_bwd 0.635 &gt;&gt; fwd</div>
+        <div class="kpi-sub">10/10 tablets (−PMI 0.588, z=+15.1) · Inverted vs kaikai BE_fwd 0.603 &gt; bwd 0.537</div>
+      </div>
     </section>
 
     <section id="tab-parser" class="tab-panel card">
       <div class="row" style="margin-bottom:10px">
         <div>
           <strong>Interactive Horley-2021 4-Slot Morphological Parser</strong>
-          <div class="sub">Enter dash-separated compound blocks (<span class="mono" style="color:#fcd34d">HEAD.SLOT1.SLOT2.SLOT3</span>) or load a preset.</div>
+          <div class="sub">Enter dash-separated compound blocks (<span class="mono" style="color:#fcd34d">HEAD.SLOT1.SLOT2.SLOT3</span>). CV-discovered outer signs <span class="mono" style="color:#fcd34d">37, 77</span> &amp; <span class="mono" style="color:#fcd34d">711</span> included.</div>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:6px">
           <button class="btn preset-btn" data-preset="D">Tablet D (Db2 · Horley)</button>
           <button class="btn preset-btn" data-preset="Gr">Small Santiago Gr (Ritual)</button>
           <button class="btn preset-btn" data-preset="Gv">Small Santiago Gv (Roster)</button>
+          <button class="btn preset-btn" data-preset="circ">Circumfix (Ca5 · 1.6.200.6)</button>
           <button class="btn preset-btn" data-preset="viol">Test Violation</button>
         </div>
       </div>
@@ -91,33 +111,50 @@
         <button id="parse-btn" class="btn active">Parse Sequence</button>
       </div>
       <div id="parse-cards" class="grid3"></div>
+      <div class="alert-note">
+        <strong>Round 1 Forensic Fixes:</strong> (1) <strong>GEO→FIG reversal SOLVED:</strong> 8/8 OK pairs in <span class="mono">DEDUP_10</span> (14/14 <span class="mono">ALL_13</span>) are <span class="mono">6/10 → 711</span> (<span class="mono">711</span> is a pure Slot-3 outer suffix, <span class="mono">bt=+3.609</span>, misbucketed as FIG because 711 ≥ 200); 6/10 violations are <span class="mono">SAME_RAW</span> Horley bilateral-arm circumfixes (<span class="mono">211, 214, 215, 252, 255 → X.FIG.X</span>); 4/10 are genuine <span class="mono">DIFF_RAW</span> (zero involve <span class="mono">600</span>); copy tablet <strong>P</strong> drove 10/22 (45.5%) of <span class="mono">ALL_13</span> violations. (2) <strong>Sign <span class="mono">70</span> corrected:</strong> suffix-like (<span class="mono">rel_pos=0.697, EOS=0.667, BOS=0.273</span>) — only <strong><span class="mono">4</span></strong> is truly block-initial (<span class="mono">rel_pos=0.230, BOS=0.739</span>). (3) <strong>New CV outer signs:</strong> <span class="mono">37</span> (<span class="mono">bt=+3.868</span>) &amp; <span class="mono">77</span> (<span class="mono">bt=+1.675</span>).
+      </div>
     </section>
 
     <section id="tab-paradigm" class="tab-panel hidden">
       <div class="grid2">
         <div class="card">
-          <strong>Couplet Concord Profile (Wave 58 · d=1 z-score)</strong>
+          <strong>Couplet Concord Profile (Wave 58 · DEDUP_10 d=1 z-score)</strong>
           <div class="sub" style="margin-bottom:10px">Chant-Concord suffixes repeat across adjacent blocks; Class-Locked markers do not.</div>
           <div id="concord-bars"></div>
         </div>
         <div class="card">
-          <strong>Two Orthogonal Suffix Families (99.13% Slot-3 Exclusion · DEDUP_10)</strong>
+          <strong>Two Suffix Families &amp; Single-Slot Correction</strong>
           <div class="subcard" style="margin-top:10px">
             <div style="color:var(--emerald);font-weight:700;font-size:12px">Chant-Concord Inflections: 3 · 10 · 6 · 40 · 9</div>
-            <div class="sub">Universal head attachment (χ² ≤ 3.4 for 3, 10, 40, 9) with strong repetition (DEDUP_10: 3 d1 z=+9.57, 10 d1 z=+6.87, 6 d2 z=+4.72).</div>
+            <div class="sub">Universal head attachment (χ² ≤ 3.4 for 3, 10, 40, 9) with strong repetition (<span class="mono">DEDUP_10</span>: 3 d1 z=+9.57, 10 d1 z=+6.87, 6 d2 z=+4.72).</div>
           </div>
           <div class="subcard" style="margin-top:10px">
             <div style="color:var(--sky);font-weight:700;font-size:12px">Class-Locked / Isolated Markers: 1 · 63 · 76 · 8 · 52 · 5</div>
-            <div class="sub">Lock onto semantic head classes (1/63 Anthro, 76 Animate, 8/5 Geo) and do not chain. Italicized Metoro words are pictorial labels, not proven phonetic values.</div>
+            <div class="sub">Selective for semantic head classes (1/63 Anthro, 76 Animate, 8/5 Geo). <strong>All Metoro glosses are strictly pictorial labels — NOT phonetic or rebus values.</strong></div>
           </div>
-          <div class="subcard" style="margin-top:10px;font-size:12px;color:#cbd5e1">
-            <strong style="color:#fcd34d">Wave 57A Compression (DEDUP_10):</strong> RR blocks (<span class="mono">H2/H1=0.446, β=0.696, TTR@1k=0.351</span>) track <em>kaikai</em> words (<span class="mono">0.337, 0.634, 0.365</span>). Horley atoms (<span class="mono">V=125, ABAB=19.59/1k</span>) sit between syllables (<span class="mono">V=49, 40.12/1k</span>) and words (<span class="mono">6.78/1k</span>).
+          <div class="subcard" style="margin-top:10px;font-size:12px;color:#fda4af;border-color:rgba(244,63,94,.4)">
+            <strong>W58 Mutual Exclusion Correction:</strong> <span class="mono">99.13%</span> (<span class="mono">DEDUP_10</span>, 5/572; disc. top-6 <span class="mono">99.60%</span>, 2/505) beats a position-<strong>FREE</strong> null (<span class="mono">E=19.04</span>), <strong>but fails a position-PRESERVING null</strong> (<span class="mono">pos_E=2.64, O/E=1.894, p=0.964</span>; disc. top-6 <span class="mono">pos_E=1.51, p=0.824</span>). Pure single-slot competition — NO extra semantic taboo.
           </div>
         </div>
       </div>
+
+      <div class="card">
+        <div class="row" style="margin-bottom:8px">
+          <strong>Metoro-Gloss → Rapa Nui Particle Rebus Claims: <span style="color:var(--rose)">FALSIFIED Across 4 Nulls</span></strong>
+          <span class="tag t-bad">0 / 4 Predictions Survived</span>
+        </div>
+        <div class="grid4" style="margin-bottom:0">
+          <div class="subcard"><div class="kpi-lbl">Phonetic Similarity (23 × 38)</div><strong class="mono" style="color:var(--rose)">exact 0/23 (p=1.000)</strong><div class="sub">Len-matched Roussel: lev z=+0.59 (p=0.276). Dropping 8 &amp; 5's secondary gloss collapses DUAL_9 (poly z=−0.45).</div></div>
+          <div class="subcard"><div class="kpi-lbl">Functional Slot (Fwd vs Bwd)</div><strong class="mono" style="color:var(--rose)">BWD &gt; FWD</strong><div class="sub">DEDUP_10 BWD DUAL_9 z=+1.75 (p=0.047) vs FWD z=+0.27. 5 (hau) cos=−0.238; 6 (rima) cos=−0.510.</div></div>
+          <div class="subcard"><div class="kpi-lbl">Roussel Homophony (DUAL_9 vs PURE_8)</div><strong class="mono" style="color:var(--rose)">0 / 12 metrics sig.</strong><div class="sub">char_len 4.33 vs 3.88 (longer, p=0.457); ≤2 syl 55.6% vs 75.0% (p=0.630); exact 8.56 vs 7.38 (p=0.827).</div></div>
+          <div class="subcard"><div class="kpi-lbl">Head-Class Semantic Entropy</div><strong class="mono" style="color:var(--rose)">Token NULL (p=0.26–0.28)</strong><div class="sub">1 (−7.45), 63 (−3.68), 8 (−2.87), 5 (−1.69) are more constrained than random. Only 3 (+2.67) &amp; 76 (+2.46) exceed spread.</div></div>
+        </div>
+      </div>
+
       <div class="card">
         <div class="row" style="margin-bottom:10px">
-          <strong>11 Core Suffix Paradigm Table</strong>
+          <strong>11 Core Suffix Paradigm Table (Pictorial Metoro Labels Only)</strong>
           <div style="display:flex;gap:6px">
             <button class="btn active pfilter-btn" data-pfilter="ALL">All (11)</button>
             <button class="btn pfilter-btn" data-pfilter="CONCORD">Chant-Concord (5)</button>
@@ -126,18 +163,53 @@
         </div>
         <div style="overflow-x:auto">
           <table>
-            <thead><tr><th>Sign</th><th>Metoro / Role</th><th>N</th><th>Head Bias (χ²)</th><th>Pos</th><th>d=1 z</th><th>d=2 z</th><th>Ordered Pairs</th></tr></thead>
+            <thead><tr><th>Sign</th><th>Pictorial Label / Structural Role</th><th>N</th><th>Head Bias (χ²)</th><th>Pos</th><th>d=1 z</th><th>d=2 z</th><th>Ordered Pairs (Unique-Type Checked)</th></tr></thead>
             <tbody id="paradigm-tbody"></tbody>
           </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="subcard" style="font-size:12px;color:#cbd5e1">
+          <strong style="color:#fcd34d">Wave 57A Compression &amp; Kober Check (DEDUP_10):</strong> RR blocks (<span class="mono">H2/H1=0.446, β=0.696, TTR@1k=0.351</span>) track <em>kaikai</em> words (<span class="mono">0.337, 0.634, 0.365</span>). Horley atoms (<span class="mono">V=125, ABAB=19.39/1k</span>) sit between syllables (<span class="mono">V=49, 40.12/1k</span>) and words (<span class="mono">5.58–6.78/1k</span>). Flanking minimal pairs (<span class="mono">L [X] R</span>) are <strong>~3× fewer than random</strong> (<span class="mono">25</span> vs <span class="mono">73.05±9.13, z=−5.26</span>; single cross-family SLOT3↔SLOT3 swap: <span class="mono">G-N Gr5:20|Na3:2 381.1.3↔381.1.52</span>).
         </div>
       </div>
     </section>
 
     <section id="tab-discourse" class="tab-panel hidden">
+      <div class="card" style="border-color:rgba(167,139,250,.45)">
+        <div class="row" style="margin-bottom:10px">
+          <strong>Harris Unsupervised Boundary Polarity (Dash-Stripped LOTO CV · 10/10 Tablets)</strong>
+          <span class="tag t-warn">SUPPORTED · Polarity-Inverted vs Spoken Rapa Nui</span>
+        </div>
+        <div class="grid2" style="margin-bottom:0">
+          <div class="subcard">
+            <div class="row" style="font-size:12px;margin-bottom:6px">
+              <strong style="color:var(--violet)">Rongorongo (DEDUP_10 LOTO, 10/10 tablets)</strong>
+              <span class="mono">−PMI = 0.5884 (z=+15.1, circ_z=+14.4)</span>
+            </div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_bwd</span><div class="bar-track"><div class="bar-fill" style="width:63.52%;background:var(--emerald)"></div></div><span class="mono" style="width:52px;text-align:right;color:var(--emerald)">0.6352</span></div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_fwd</span><div class="bar-track"><div class="bar-fill" style="width:49.96%;background:var(--rose)"></div></div><span class="mono" style="width:52px;text-align:right;color:var(--rose)">0.4996</span></div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_comb</span><div class="bar-track"><div class="bar-fill" style="width:58.22%;background:var(--violet)"></div></div><span class="mono" style="width:52px;text-align:right">0.5822</span></div>
+            <div class="sub" style="margin-top:6px">Survives 10/10 held-out tablets (<span class="mono">−PMI 0.556–0.657</span>) &amp; all 4 graphic strata incl. <span class="mono">GEO→GEO</span> (<span class="mono">BE_bwd=0.6148, −PMI=0.5522</span>). <strong>Backward-branching.</strong></div>
+          </div>
+          <div class="subcard">
+            <div class="row" style="font-size:12px;margin-bottom:6px">
+              <strong style="color:var(--sky)">Old Rapa Nui <em>kaikai</em> (5-Fold Syl→Word CV)</strong>
+              <span class="mono">−PMI = 0.6611</span>
+            </div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_fwd</span><div class="bar-track"><div class="bar-fill" style="width:60.25%;background:var(--sky)"></div></div><span class="mono" style="width:52px;text-align:right;color:var(--sky)">0.6025</span></div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_bwd</span><div class="bar-track"><div class="bar-fill" style="width:53.72%;background:var(--muted)"></div></div><span class="mono" style="width:52px;text-align:right">0.5372</span></div>
+            <div class="bar-row"><span class="mono" style="width:62px">BE_comb</span><div class="bar-track"><div class="bar-fill" style="width:60.14%;background:var(--amber)"></div></div><span class="mono" style="width:52px;text-align:right">0.6014</span></div>
+            <div class="sub" style="margin-top:6px"><strong>Forward-branching</strong> — exact opposite branching polarity from Rongorongo dash boundaries. <span class="mono">Kaikai</span> words are 68.7% prefix-anchored (<span class="mono">A_X_A_Y</span>); RR is flat symmetric (49.9%–50.5%).</div>
+          </div>
+        </div>
+      </div>
+
       <div class="grid2">
         <div class="card">
           <strong>Recto vs. Verso Genre Shift (Wave 59 · Borderline After Dedup)</strong>
-          <div class="sub" style="margin-bottom:10px">ALL_13: χ² = 10.03, p = 0.040 (orig 10.84, p = 0.028) · DEDUP_10: χ² = 8.73, p = 0.0683 (borderline n.s.)</div>
+          <div class="sub" style="margin-bottom:10px">ALL_13: χ² = 10.03, p = 0.040 · DEDUP_10: χ² = 8.73, p = 0.0683 (borderline n.s.)</div>
           <div id="rv-bars"></div>
         </div>
         <div class="card">
@@ -147,13 +219,23 @@
           </div>
           <div id="tablet-detail" class="grid2" style="margin-bottom:10px"></div>
           <div class="subcard" style="font-size:12px">
-            <strong style="color:var(--violet)">Wave 60 Genealogy (DEDUP_10):</strong> <strong>92 unique cross-family 3-block shingle types</strong> vs 10.39±3.17 null (z=+25.76, p=0.005). Orig ALL_13 stanza-pair count: 106 (z=+14.45).
+            <strong style="color:var(--violet)">Wave 60 Echoes (DEDUP_10):</strong> <strong>92 unique cross-family 3-block shingle types</strong> vs 10.39±3.17 null (z=+25.76, p=0.005). Survives raw Barthel (81, z=+26.20) &amp; <span class="mono">phspaelti</span> A–F (11, z=+5.67).
           </div>
         </div>
       </div>
-      <div class="card">
-        <strong>Top Cross-Family Tablet Bridges (Excluding H–P–Q &amp; G–K)</strong>
-        <div id="genealogy-grid" class="grid4" style="margin-top:10px;margin-bottom:0"></div>
+
+      <div class="grid2">
+        <div class="card">
+          <strong>Top Cross-Family Tablet Bridges (Excluding H–P–Q &amp; G–K)</strong>
+          <div id="genealogy-grid" class="grid4" style="margin-top:10px;margin-bottom:0"></div>
+        </div>
+        <div class="card">
+          <strong>Calendar &amp; Positional Scan (BH-FDR Across 10 Tablets)</strong>
+          <div class="sub" style="margin-top:6px">No second lunar calendar across the other 9 independent tablets (<span class="mono">REGULAR_CV = 0, TALLY_RUN = 0</span> under BH-FDR; MC floor note: n=500). Localized motifs only: <span class="mono">B Br3 330</span> (11-entry catalog), <span class="mono">H Hv10–11 40–43</span>, <span class="mono">R Rb4 700f×4</span>, <span class="mono">A Aa1 440×4</span>.</div>
+          <div class="subcard" style="margin-top:8px;font-size:12px;color:#cbd5e1">
+            <strong>Corpus Catch:</strong> <span class="mono">rongopy C.csv</span> omits <span class="mono">040-390.041</span> between <span class="mono">Ca7–Ca8</span> (23 vs 26 crescents). <span class="mono">phspaelti C.xml</span> reproduces Rule C <span class="mono">[3,6,4,4,5,3,5]=30</span> nights — which also frames <strong>14/17</strong> East Polynesian calendars with ≥4-night runs (reconciling Rochal &amp; Frostbyrne).
+          </div>
+        </div>
       </div>
     </section>
 
@@ -161,13 +243,58 @@
       <div class="grid2">
         <div class="card">
           <strong>Interactive Fwd vs. Bwd Falsification Control</strong>
-          <div class="sub" style="margin-bottom:10px">Any phonetic claim must strictly beat backwards text (Fwd &gt; Bwd) and random permutations.</div>
+          <div class="sub" style="margin-bottom:10px">Any phonetic claim must strictly beat backwards text (Fwd &gt; Bwd) and class/multiplicity-preserving nulls.</div>
           <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
             <button class="btn ok fmode-btn" data-fmode="directional">True Directional Key</button>
             <button class="btn fmode-btn" data-fmode="scrambled">Scrambled Key</button>
             <button class="btn fmode-btn" data-fmode="symmetric">Symmetric Corpus</button>
           </div>
           <div id="falsify-output" class="subcard"></div>
+        </div>
+        <div class="card">
+          <div class="row" style="margin-bottom:8px">
+            <strong>External Phonetic Grids: <span style="color:var(--rose)">All 3 Falsified</span></strong>
+            <span class="tag t-bad">Null / Confounded</span>
+          </div>
+          <table>
+            <thead><tr><th>External Key</th><th>Primary Flaw / Control Result</th><th>Verdict</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="mono" style="color:#fda4af">Alba-Research<br/>(48-sign grid)</td>
+                <td>Circular leakage (<span class="mono">corpus_derived_vocab.txt</span>: 71 ALL_13 / 48 DEDUP_10 hits); 20/48 signs → 5 vowels (<span class="mono">a×9, u×5</span>); broken null; no Fwd/Bwd; <span class="mono">1e-10</span> Fisher floor. Clean <span class="mono">DEDUP_10</span>: KAIKAI len≥4 <strong>Fwd 1.60% &lt; Bwd 2.73%</strong>; CV alternation 49.27% (p=0.327, V→V 59.3%).</td>
+                <td><span class="tag t-bad">FALSIFIED</span></td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:#fda4af">kmasterfleek<br/>(48-sign key)</td>
+                <td><span class="mono">ROUSSEL</span> Fwd 26.47% &lt; Bwd 26.62% (p=0.275); len≥4 7.53% &lt; 7.65%. <span class="mono">KAIKAI</span> Fwd 23.76% &lt; Bwd 24.66%; bigrams 1/945 &lt; 5/945.</td>
+                <td><span class="tag t-bad">NULL</span></td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:#fda4af">rongorongo-lab<br/>(49-sign key)</td>
+                <td><span class="mono">ROUSSEL</span> TOK p=0.184; len≥4 4.89% vs 6.20% null (p=0.774). <span class="mono">KAIKAI</span> bigrams 8/1162 &lt; 9/1162. Consistent with author's own warning.</td>
+                <td><span class="tag t-bad">NULL</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <strong>Cross-Encoding Sensitivity (Core Structural Laws)</strong>
+          <div class="sub" style="margin-bottom:8px">Laws survive removing Horley merges; stripping ligature dots (<span class="mono">.</span>) collapses W42 to 57.3%.</div>
+          <div style="overflow-x:auto">
+            <table>
+              <thead><tr><th>Encoding</th><th>W42 IN (UNIQ)</th><th>W54</th><th>W58 Excl*</th><th>W60 z</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">Horley_2021 (10)</td><td class="mono" style="color:var(--emerald)">88.8% (82.1%)</td><td class="mono">90.7%</td><td class="mono">99.13%</td><td class="mono">+23.70</td></tr>
+                <tr><td class="mono">Barthel_Raw_Base (10)</td><td class="mono" style="color:var(--emerald)">85.8% (80.6%)</td><td class="mono">91.7%</td><td class="mono">99.19%</td><td class="mono">+26.20</td></tr>
+                <tr><td class="mono">phspaelti XML (A–F)</td><td class="mono" style="color:var(--emerald)">85.2% (81.1%)</td><td class="mono">35.8%†</td><td class="mono">99.20%</td><td class="mono">+5.67</td></tr>
+                <tr><td class="mono" style="color:var(--rose)">rongopy_simple (no .)</td><td class="mono" style="color:var(--rose)">57.3% (flat)</td><td class="mono">N/A</td><td class="mono">N/A</td><td class="mono">+9.36</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="sub" style="margin-top:6px">*W58 reflects single-slot competition (fails position-preserving null, p=0.964). †<span class="mono">phspaelti</span> <span class="mono">Aa7</span> reverses colon-stacked <span class="mono">025a.009:005j</span> as <span class="mono">025a.005j.009</span> (24×); excl. 5↔9, A–E W54 = 65.5% (p=0.136).</div>
         </div>
         <div class="card">
           <strong>Wave 61: Multi-Feature CV Allograph Audit</strong>
@@ -178,50 +305,110 @@
           </table>
         </div>
       </div>
+
+      <div class="card">
+        <strong>10-Tablet Out-of-Sample Leave-One-Tablet-Out (LOTO) Bradley–Terry Accuracy</strong>
+        <div class="sub" style="margin-bottom:8px">Trained strictly on the other 9 independent tablets (no hardcoded slots). Pooled LOTO: <strong>581/715 (81.3%)</strong> · Unseen types: <strong>77.1%</strong>.</div>
+        <div style="overflow-x:auto">
+          <table>
+            <thead><tr><th>Tablet</th><th>Blocks</th><th>Unseen L≥3</th><th>JSD</th><th>BT CV All</th><th>BT DIFF_RAW</th><th>BT GEO→GEO</th><th>BT Unseen</th></tr></thead>
+            <tbody id="loto-tbody"></tbody>
+          </table>
+        </div>
+      </div>
     </section>
   </main>
 
   <script>
     const LEFT_LOCKS = new Set(["200","600","4","381","66","226","290","45","60","260","270","67","739","230"]);
-    const RIGHT_LOCKS = new Set(["6","10","3","9","62","61","63","69","74","52","76","678","77","711","999","770"]);
+    const RIGHT_LOCKS = new Set(["6","10","3","9","62","61","63","69","74","52","76","678","77","711","999","770","37"]);
     const SLOT1 = new Set(["270","200","600","1","256","9"]);
     const SLOT2 = new Set(["6","10","61","62"]);
-    const SLOT3 = new Set(["3","76","5","74","711","8","52","63"]);
-    const GLOSS = {"1":"henua (Metoro; not te)","2":"maitaki","2a":"mata","3":"maro (RITUAL)","4":"opener","5":"tea/hau (Metoro)","6":"rima (hand/5)","7":"rei","8":"ahi/ra'a (Metoro)","9":"ragi (sky)","10":"INANIMATE","25":"pure (shell)","40":"marama (moon)","52":"matagi (wind)","60":"vae (leg)","63":"toki (adze)","67":"niu (coconut)","70":"PARTICLE","76":"raua (ANIMATE)","200":"tangata (person)","280":"honu (turtle)","381":"kiore","522":"ariki (chief)","600":"manu (bird)","700":"ika (fish)"};
-    const PRESETS = {D:"200.9-25.10-9.6.3-600.6.3-8.6.3-670.3-95f.95f-600.6-4.6-8-59.6-522",Gr:"200.6.3-600.1.3-40.3-200.6.3-600.1.3-280.63-9.5",Gv:"200.76-70-600.76-280.76-70-522.76-700.76",viol:"200.3.1-600.3.6-200.6.3"};
+    const SLOT3 = new Set(["3","76","5","74","711","8","52","63","37","77"]);
+    const CV_OUTER = new Set(["37","77","711"]);
+    const GLOSS = {
+      "1":"henua (Metoro pictorial; not te)",
+      "2":"maitaki (pictorial)",
+      "2a":"mata (pictorial)",
+      "3":"maro (pictorial; ritual)",
+      "4":"block-initial opener (BOS=0.739)",
+      "5":"tea/hau (Metoro pictorial)",
+      "6":"rima (pictorial; hand/5)",
+      "7":"rei (pictorial)",
+      "8":"ahi/ra'a (Metoro pictorial)",
+      "9":"ragi (pictorial; sky)",
+      "10":"bound-inanimate",
+      "25":"pure (pictorial; shell)",
+      "37":"CV-discovered Slot-3 (bt=+3.868)",
+      "40":"marama (pictorial; moon)",
+      "52":"matagi (pictorial; wind)",
+      "60":"vae (pictorial; leg)",
+      "63":"toki (pictorial; adze)",
+      "67":"niu (pictorial; coconut)",
+      "70":"suffix-like (EOS=0.667; not opener)",
+      "76":"raua (pictorial; animate)",
+      "77":"CV-discovered Slot-3 (bt=+1.675)",
+      "200":"tangata (pictorial; head-locked 71%)",
+      "256":"dual-class figure (37/30/32%)",
+      "280":"honu (pictorial; turtle)",
+      "381":"kiore (pictorial; head 69%)",
+      "522":"ariki (pictorial; chief)",
+      "600":"manu (pictorial; 91% term after GEO)",
+      "700":"ika (pictorial; fish)",
+      "711":"Slot-3 outer suffix (bt=+3.609; NOT fig)"
+    };
+    const PRESETS = {
+      D:"200.9-25.10-9.6.3-600.6.3-8.6.3-670.3-95f.95f-600.6-4.6-8-59.6-522",
+      Gr:"200.6.3-600.1.3-40.3-200.6.3-600.1.3-280.63-9.5",
+      Gv:"200.76-70-600.76-280.76-70-522.76-700.76",
+      circ:"1.6.200.6-3.10.256.10-6.711-10.711",
+      viol:"200.3.1-600.3.6-200.6.3"
+    };
     const PARADIGM = [
-      {s:"3",role:"maro (ritual)",n:343,bias:"UNIVERSAL (0.9)",pos:0.482,d1:9.57,d2:6.23,pairs:"6→3: 11:0 uniq, 10→3: 11:0 uniq",fam:"CONCORD"},
-      {s:"10",role:"bound-inanimate",n:380,bias:"UNIVERSAL (1.5)",pos:0.523,d1:6.87,d2:5.26,pairs:"10→3: 11:0 uniq, 9→10:11",fam:"CONCORD"},
-      {s:"6",role:"rima (hand/5)",n:449,bias:"GEO 1.19× (13.5)",pos:0.503,d1:1.11,d2:4.72,pairs:"6→3: 11:0 uniq, 6→74: 9:0 uniq",fam:"CONCORD"},
-      {s:"40",role:"marama (moon)",n:59,bias:"UNIVERSAL (1.6)",pos:0.482,d1:3.33,d2:0.57,pairs:"40→3:5",fam:"CONCORD"},
-      {s:"9",role:"ragi (sky)",n:107,bias:"UNIVERSAL (3.4)",pos:0.507,d1:2.71,d2:0.65,pairs:"9→5:31 (4:0 uniq n.s.)",fam:"CONCORD"},
-      {s:"1",role:"henua (Metoro; not te)",n:160,bias:"ANTHRO 1.60× (41.5)",pos:0.488,d1:-1.92,d2:-0.40,pairs:"1→3:55 (4:1 uniq n.s.)",fam:"ISOLATED"},
-      {s:"63",role:"toki (adze)",n:104,bias:"ANTHRO 1.48× (16.2)",pos:0.457,d1:2.51,d2:2.24,pairs:"Slot-3 terminal",fam:"ISOLATED"},
-      {s:"76",role:"raua (animate)",n:73,bias:"ANIMATE 68.5% (7.1)",pos:0.476,d1:-1.39,d2:-1.64,pairs:"6→76:8",fam:"ISOLATED"},
-      {s:"8",role:"ahi/ra'a (Metoro)",n:81,bias:"GEO 1.42× (12.2)",pos:0.468,d1:0.55,d2:0.63,pairs:"10→8:5",fam:"ISOLATED"},
-      {s:"52",role:"matagi (wind)",n:85,bias:"UNIVERSAL (2.0)",pos:0.547,d1:-0.84,d2:-0.13,pairs:"1→52:7",fam:"ISOLATED"},
-      {s:"5",role:"tea/hau (Metoro)",n:56,bias:"GEO 62.5% (5.6)",pos:0.398,d1:-0.06,d2:-0.11,pairs:"9→5:31 (4:0 uniq n.s.)",fam:"ISOLATED"}
+      {s:"3",role:"maro (pictorial; ritual)",n:343,bias:"UNIVERSAL (0.9)",pos:0.482,d1:9.57,d2:6.23,pairs:"6→3: 11:0 uniq, 10→3: 11:0 uniq",fam:"CONCORD"},
+      {s:"10",role:"bound-inanimate (not free)",n:380,bias:"UNIVERSAL (1.5)",pos:0.523,d1:6.87,d2:5.26,pairs:"10→3: 11:0 uniq, 9→10: 11",fam:"CONCORD"},
+      {s:"6",role:"rima (pictorial; hand/5)",n:449,bias:"GEO 1.19× (13.5)",pos:0.503,d1:1.11,d2:4.72,pairs:"6→3: 11:0 uniq, 6→74: 9:0 uniq",fam:"CONCORD"},
+      {s:"40",role:"marama (pictorial; moon)",n:59,bias:"UNIVERSAL (1.6)",pos:0.482,d1:3.33,d2:0.57,pairs:"40→3: 5",fam:"CONCORD"},
+      {s:"9",role:"ragi (pictorial; sky)",n:107,bias:"UNIVERSAL (3.4)",pos:0.507,d1:2.71,d2:0.65,pairs:"9→5: 4:0 uniq n.s. (Aa7 flip)",fam:"CONCORD"},
+      {s:"1",role:"henua (pictorial; not te)",n:160,bias:"ANTHRO 1.60× (41.5)",pos:0.488,d1:-1.92,d2:-0.40,pairs:"1→3: 4:1 uniq n.s. (H_c3 z=−7.45)",fam:"ISOLATED"},
+      {s:"63",role:"toki (pictorial; adze)",n:104,bias:"ANTHRO 1.48× (16.2)",pos:0.457,d1:2.51,d2:2.24,pairs:"Slot-3 terminal (H_c3 z=−3.68)",fam:"ISOLATED"},
+      {s:"76",role:"raua (pictorial; animate)",n:73,bias:"ANIMATE 68.5% (7.1)",pos:0.476,d1:-1.39,d2:-1.64,pairs:"6→76: 8 (H_cent z=+2.46)",fam:"ISOLATED"},
+      {s:"8",role:"ahi/ra'a (pictorial; NOT ai)",n:81,bias:"GEO 1.42× (12.2)",pos:0.468,d1:0.55,d2:0.63,pairs:"10→8: 5 (H_c3 z=−2.87)",fam:"ISOLATED"},
+      {s:"52",role:"matagi (pictorial; wind)",n:85,bias:"UNIVERSAL (2.0)",pos:0.547,d1:-0.84,d2:-0.13,pairs:"1→52: 7",fam:"ISOLATED"},
+      {s:"5",role:"tea/hau (pictorial; NOT hau)",n:56,bias:"GEO 62.5% (5.6)",pos:0.398,d1:-0.06,d2:-0.11,pairs:"9→5: 4:0 uniq n.s. (cos=−0.238)",fam:"ISOLATED"}
     ];
     const TMAP = {
       A:{name:"A — Tahua",r:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[0,0,3,1,4]},v:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[3,0,0,1,4]}},
       B:{name:"B — Aruku Kurenga",r:{n:10,dom:"NARRATIVE_PROSE",pct:60,c:[0,1,1,2,6]},v:{n:12,dom:"NARRATIVE_PROSE",pct:41.7,c:[3,0,2,2,5]}},
       C:{name:"C — Mamari",r:{n:14,dom:"PARALLEL_COUPLET_HYMN",pct:35.7,c:[1,0,3,5,5]},v:{n:14,dom:"NARRATIVE_PROSE",pct:42.9,c:[3,0,1,4,6]}},
-      D:{name:"D — Echancrée (15th-c.)",r:{n:8,dom:"NARRATIVE_PROSE",pct:62.5,c:[0,0,1,2,5]},v:{n:6,dom:"PARALLEL_COUPLET_HYMN",pct:50,c:[1,0,0,3,2]}},
+      D:{name:"D — Echancrée (old-wood open)",r:{n:8,dom:"NARRATIVE_PROSE",pct:62.5,c:[0,0,1,2,5]},v:{n:6,dom:"PARALLEL_COUPLET_HYMN",pct:50,c:[1,0,0,3,2]}},
       E:{name:"E — Keiti",r:{n:9,dom:"PARALLEL_COUPLET_HYMN",pct:55.6,c:[0,0,0,5,4]},v:{n:8,dom:"NARRATIVE_PROSE",pct:50,c:[0,0,1,3,4]}},
       G:{name:"G — Small Santiago",r:{n:8,dom:"RITUAL_CHANT_3",pct:50,c:[4,0,0,2,2]},v:{n:8,dom:"ANIMATE_ROSTER_76",pct:87.5,c:[0,7,0,1,0]}},
       H:{name:"H — Great Santiago",r:{n:12,dom:"NARRATIVE_PROSE",pct:58.3,c:[3,0,0,2,7]},v:{n:12,dom:"INANIMATE_INVENTORY_10",pct:50,c:[0,0,6,3,3]}},
-      K:{name:"K — London",r:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,1,1]},v:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,0,2]}},
+      K:{name:"K — London (copy of G)",r:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,1,1]},v:{n:5,dom:"RITUAL_CHANT_3",pct:60,c:[3,0,0,0,2]}},
       N:{name:"N — Small Vienna",r:{n:5,dom:"NARRATIVE_PROSE",pct:40,c:[0,0,1,2,2]},v:{n:5,dom:"PARALLEL_COUPLET_HYMN",pct:40,c:[1,1,0,2,1]}},
-      P:{name:"P — Great St. Pete",r:{n:11,dom:"NARRATIVE_PROSE",pct:45.5,c:[2,0,2,2,5]},v:{n:11,dom:"NARRATIVE_PROSE",pct:36.4,c:[1,0,3,3,4]}},
-      Q:{name:"Q — Small St. Pete",r:{n:9,dom:"NARRATIVE_PROSE",pct:55.6,c:[2,0,0,2,5]},v:{n:9,dom:"PARALLEL_COUPLET_HYMN",pct:55.6,c:[0,0,2,5,2]}},
+      P:{name:"P — Great St. Pete (copy of H)",r:{n:11,dom:"NARRATIVE_PROSE",pct:45.5,c:[2,0,2,2,5]},v:{n:11,dom:"NARRATIVE_PROSE",pct:36.4,c:[1,0,3,3,4]}},
+      Q:{name:"Q — Small St. Pete (copy of H)",r:{n:9,dom:"NARRATIVE_PROSE",pct:55.6,c:[2,0,0,2,5]},v:{n:9,dom:"PARALLEL_COUPLET_HYMN",pct:55.6,c:[0,0,2,5,2]}},
       R:{name:"R — Small Washington",r:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[2,0,0,3,3]},v:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[2,0,2,3,1]}},
       S:{name:"S — Great Washington",r:{n:8,dom:"NARRATIVE_PROSE",pct:62.5,c:[1,0,0,2,5]},v:{n:8,dom:"PARALLEL_COUPLET_HYMN",pct:37.5,c:[0,0,2,3,3]}}
     };
+    const LOTO = [
+      ["N","164","68.4%","0.1888","90.5% (19/21)","85.7% (14)","86.7% (15)","88.9%"],
+      ["D","180","94.4%","0.1474","89.7% (26/29)","85.7% (21)","80.0% (15)","89.3%"],
+      ["S","592","75.4%","0.0706","87.0% (40/46)","83.3% (36)","84.4% (32)","81.5%"],
+      ["A","1,340","68.1%","0.0563","85.7% (144/168)","83.1% (124)","83.3% (102)","84.6%"],
+      ["G","482","88.5%","0.1251","85.6% (77/90)","85.7% (77)","83.3% (60)","78.4%"],
+      ["E","650","64.3%","0.0830","83.3% (35/42)","82.8% (29)","85.2% (27)","77.8%"],
+      ["R","357","48.6%","0.1234","82.9% (34/41)","82.1% (28)","88.5% (26)","73.9%"],
+      ["C","754","85.5%","0.0963","77.4% (48/62)","77.8% (36)","64.7% (17)","75.0%"],
+      ["B","938","77.6%","0.0628","73.7% (87/118)","74.4% (90)","77.1% (83)","75.6%"],
+      ["H","1,201","77.4%","0.0422","72.4% (71/98)","65.3% (75)","69.1% (55)","62.5%"]
+    ];
     const GEN = [["E ↔ H",9],["H ↔ R",9],["A ↔ H",8],["B ↔ G",8],["A ↔ R",5],["E ↔ R",5],["A ↔ C",4],["C ↔ H",4]];
     const CV = [{p:"065 ↔ 095",h:"66 ↔ 95",cv:"0.9394",ctx:"0.6668",j:"0.8303"},{p:"080 ↔ 575",h:"8 ↔ 200",cv:"0.9644",ctx:"0.5620",j:"0.8034"},{p:"095 ↔ 670",h:"95 ↔ 670",cv:"0.9650",ctx:"0.5442",j:"0.7967"},{p:"600 ↔ 670",h:"600 ↔ 670",cv:"0.9508",ctx:"0.5313",j:"0.7830"},{p:"430 ↔ 600",h:"430 ↔ 600",cv:"0.9364",ctx:"0.5356",j:"0.7761"}];
 
     const norm = t => { const m = t.replace(/[!?*()]/g,"").trim().match(/^0*(\d+)([a-zA-Z]*)$/); return (!m||m[1]==="0")?"":m[1]+m[2].toLowerCase(); };
-    const slotOf = s => SLOT1.has(s)?{l:"Slot 1",r:1,c:"t-s1"}:SLOT2.has(s)?{l:"Slot 2",r:2,c:"t-s2"}:SLOT3.has(s)?{l:"Slot 3",r:3,c:"t-s3"}:{l:"Mod",r:0,c:""};
+    const slotOf = s => SLOT1.has(s)?{l:"Slot 1",r:1,c:"t-s1"}:SLOT2.has(s)?{l:"Slot 2",r:2,c:"t-s2"}:SLOT3.has(s)?{l:CV_OUTER.has(s)?"Slot 3 (CV)":"Slot 3",r:3,c:"t-s3"}:{l:"Mod",r:0,c:""};
 
     function parseSeq() {
       const blocks = document.getElementById("seq-input").value.trim().split("-").map(g=>g.split(/[.:]+/).map(norm).filter(Boolean)).filter(p=>p.length);
@@ -232,10 +419,13 @@
         if (out) outs[out]=(outs[out]||0)+1;
         const rk=tail.map(s=>slotOf(s).r).filter(r=>r>0);
         let mono=true; for(let i=0;i<rk.length-1;i++) if(rk[i]>rk[i+1]) mono=false;
+        const isCirc = p.length>=3 && p[0]===p[p.length-1] && !["200","600","256"].includes(p[0]);
+        const isSymCirc = p.length>=4 && p[1]===p[3] && ["200","256"].includes(p[2]);
         const valid = mono && !(RIGHT_LOCKS.has(h)&&tail.some(t=>LEFT_LOCKS.has(t)));
         if (valid) ok++;
+        const badge = isSymCirc ? '<span class="tag t-warn">Horley X.FIG.X Circumfix</span>' : (valid?'<span class="tag t-ok">4-Slot OK</span>':'<span class="tag t-bad">Violation</span>');
         const tags = tail.map(s=>{const sl=slotOf(s); return `<span class="tag ${sl.c}"><span class="mono">+${s}</span> ${sl.l}${GLOSS[s]?" · "+GLOSS[s]:""}</span>`;}).join("");
-        html += `<div class="subcard" style="border-color:${valid?'var(--border)':'var(--rose)'}"><div class="row"><strong class="mono">${p.join(".")}</strong><span class="tag ${valid?'t-ok':'t-bad'}">${valid?'4-Slot OK':'Violation'}</span></div><div style="font-size:12px;color:var(--sky);margin:4px 0">HEAD: <strong class="mono">${h}</strong> ${GLOSS[h]?'('+GLOSS[h]+')':''}</div><div>${tags||'<span class="sub">Standalone Root</span>'}</div></div>`;
+        html += `<div class="subcard" style="border-color:${isSymCirc?'var(--violet)':valid?'var(--border)':'var(--rose)'}"><div class="row"><strong class="mono">${p.join(".")}</strong>${badge}</div><div style="font-size:12px;color:var(--sky);margin:4px 0">HEAD: <strong class="mono">${h}</strong> ${GLOSS[h]?'('+GLOSS[h]+')':''}</div><div>${tags||(isCirc?'<span class="sub">Circumfix</span>':'<span class="sub">Standalone Root</span>')}</div></div>`;
       });
       const n=blocks.length; let rep=0;
       for(let i=0;i<n-1;i++) if(strs[i]===strs[i+1]) rep++;
@@ -262,7 +452,7 @@
       const mp = mode==="scrambled"?{a:"nui",b:"ko",c:"rapa",d:"te",e:"ariki",f:"o"}:{a:"ko",b:"te",c:"ariki",d:"nui",e:"o",f:"rapa"};
       const sc=a=>{let s=0;for(let i=0;i<a.length-1;i++) s+=(lm[mp[a[i]]+"|"+mp[a[i+1]]]??-10); return s/Math.max(1,a.length-1);};
       const fwd=sc(seq), bwd=sc([...seq].reverse()), d=fwd-bwd, pass=d>0.5&&fwd>-3;
-      document.getElementById("falsify-output").innerHTML = `<div class="row"><strong>Mode: ${mode.toUpperCase()}</strong><span class="tag ${pass?'t-ok':'t-bad'}">${pass?'PASSES Fwd > Bwd':'FALSIFIED / REJECTED'}</span></div><div class="grid3" style="margin:10px 0;text-align:center"><div class="card" style="padding:8px"><div class="sub">Fwd LogP</div><strong class="mono">${fwd.toFixed(3)}</strong></div><div class="card" style="padding:8px"><div class="sub">Bwd LogP</div><strong class="mono">${bwd.toFixed(3)}</strong></div><div class="card" style="padding:8px"><div class="sub">Fwd − Bwd</div><strong class="mono" style="color:${d>0?'var(--emerald)':'var(--rose)'}">${d>0?'+':''}${d.toFixed(3)}</strong></div></div>`;
+      document.getElementById("falsify-output").innerHTML = `<div class="row"><strong>Mode: ${mode.toUpperCase()}</strong><span class="tag ${pass?'t-ok':'t-bad'}">${pass?'PASSES Fwd > Bwd':'FALSIFIED / REJECTED'}</span></div><div class="grid3" style="margin:10px 0;text-align:center"><div class="card" style="padding:8px;margin:0"><div class="sub">Fwd LogP</div><strong class="mono">${fwd.toFixed(3)}</strong></div><div class="card" style="padding:8px;margin:0"><div class="sub">Bwd LogP</div><strong class="mono">${bwd.toFixed(3)}</strong></div><div class="card" style="padding:8px;margin:0"><div class="sub">Fwd − Bwd</div><strong class="mono" style="color:${d>0?'var(--emerald)':'var(--rose)'}">${d>0?'+':''}${d.toFixed(3)}</strong></div></div>`;
     }
 
     document.addEventListener("DOMContentLoaded", ()=>{
@@ -290,6 +480,7 @@
       renderTablet("G");
       document.getElementById("genealogy-grid").innerHTML = GEN.map(([p,c])=>`<div class="subcard row"><strong class="mono" style="color:var(--violet)">${p}</strong><span class="tag">${c} links</span></div>`).join("");
       document.getElementById("cv-tbody").innerHTML = CV.map(r=>`<tr><td class="mono" style="color:var(--sky);font-weight:700">${r.p}</td><td class="mono">${r.h}</td><td class="mono">${r.cv}</td><td class="mono">${r.ctx}</td><td class="mono" style="color:#fcd34d;font-weight:700">${r.j}</td></tr>`).join("");
+      document.getElementById("loto-tbody").innerHTML = LOTO.map(r=>`<tr${r[0]==="D"?' style="background:rgba(56,189,248,.08)"':''}><td class="mono" style="color:${r[0]==="D"?'var(--sky)':'#fcd34d'};font-weight:700">${r[0]}</td><td class="mono">${r[1]}</td><td class="mono">${r[2]}</td><td class="mono">${r[3]}</td><td class="mono" style="color:var(--emerald)">${r[4]}</td><td class="mono">${r[5]}</td><td class="mono">${r[6]}</td><td class="mono">${r[7]}</td></tr>`).join("");
       document.querySelectorAll(".fmode-btn").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".fmode-btn").forEach(x=>x.classList.remove("ok"));b.classList.add("ok");runFalsify(b.dataset.fmode);}));
       runFalsify("directional");
     });

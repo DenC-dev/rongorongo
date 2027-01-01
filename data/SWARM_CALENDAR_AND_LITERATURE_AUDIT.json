@@ -1,0 +1,1147 @@
+{
+  "line_counts": {
+    "Ca06": {
+      "phspaelti_C_xml": {
+        "n_atoms_raw": 41,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 2
+      },
+      "kohaumotu_corpus_xml": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 29,
+        "n_040": 2
+      },
+      "kubafracek_unified": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 29,
+        "n_040": 2
+      },
+      "rongorongo_top_json": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 2
+      },
+      "rongopy_C_csv": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 29,
+        "n_040": 2
+      },
+      "rochal_calendar_seq": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 29,
+        "n_040": 2
+      }
+    },
+    "Ca07": {
+      "phspaelti_C_xml": {
+        "n_atoms_raw": 46,
+        "n_atoms_no_ph": 43,
+        "n_units": 33,
+        "n_040": 13
+      },
+      "kohaumotu_corpus_xml": {
+        "n_atoms_raw": 43,
+        "n_atoms_no_ph": 43,
+        "n_units": 32,
+        "n_040": 13
+      },
+      "kubafracek_unified": {
+        "n_atoms_raw": 42,
+        "n_atoms_no_ph": 42,
+        "n_units": 32,
+        "n_040": 13
+      },
+      "rongorongo_top_json": {
+        "n_atoms_raw": 43,
+        "n_atoms_no_ph": 43,
+        "n_units": 33,
+        "n_040": 13
+      },
+      "rongopy_C_csv": {
+        "n_atoms_raw": 43,
+        "n_atoms_no_ph": 43,
+        "n_units": 32,
+        "n_040": 13
+      },
+      "rochal_calendar_seq": {
+        "n_atoms_raw": 43,
+        "n_atoms_no_ph": 43,
+        "n_units": 32,
+        "n_040": 13
+      }
+    },
+    "Ca08": {
+      "phspaelti_C_xml": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 11
+      },
+      "kohaumotu_corpus_xml": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 11
+      },
+      "kubafracek_unified": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 11
+      },
+      "rongorongo_top_json": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 11
+      },
+      "rongopy_C_csv": {
+        "n_atoms_raw": 35,
+        "n_atoms_no_ph": 35,
+        "n_units": 26,
+        "n_040": 8
+      },
+      "rochal_calendar_seq": {
+        "n_atoms_raw": 40,
+        "n_atoms_no_ph": 40,
+        "n_units": 30,
+        "n_040": 11
+      }
+    },
+    "Ca09": {
+      "phspaelti_C_xml": {
+        "n_atoms_raw": 33,
+        "n_atoms_no_ph": 33,
+        "n_units": 27,
+        "n_040": 2
+      },
+      "kohaumotu_corpus_xml": {
+        "n_atoms_raw": 32,
+        "n_atoms_no_ph": 32,
+        "n_units": 27,
+        "n_040": 2
+      },
+      "kubafracek_unified": {
+        "n_atoms_raw": 32,
+        "n_atoms_no_ph": 32,
+        "n_units": 27,
+        "n_040": 2
+      },
+      "rongorongo_top_json": {
+        "n_atoms_raw": 30,
+        "n_atoms_no_ph": 30,
+        "n_units": 27,
+        "n_040": 2
+      },
+      "rongopy_C_csv": {
+        "n_atoms_raw": 32,
+        "n_atoms_no_ph": 32,
+        "n_units": 27,
+        "n_040": 2
+      },
+      "rochal_calendar_seq": {
+        "n_atoms_raw": 32,
+        "n_atoms_no_ph": 32,
+        "n_units": 27,
+        "n_040": 2
+      }
+    }
+  },
+  "diffs": {
+    "kohaumotu_corpus_xml": {
+      "PLACEHOLDER_DROPPED": 3,
+      "EXTRA_IN_SOURCE": 1,
+      "MISSING_IN_SOURCE": 2
+    },
+    "kubafracek_unified": {
+      "MODIFIER_OR_VARIANT": 24,
+      "PLACEHOLDER_DROPPED": 3,
+      "MISSING_IN_SOURCE": 2
+    },
+    "rongorongo_top_json": {
+      "LIGATURE_BOUNDARY": 59,
+      "MODIFIER_OR_VARIANT": 22,
+      "PLACEHOLDER_DROPPED": 3,
+      "MISSING_IN_SOURCE": 2
+    },
+    "rongopy_C_csv": {
+      "PLACEHOLDER_DROPPED": 3,
+      "EXTRA_IN_SOURCE": 1,
+      "MISSING_IN_SOURCE": 3
+    },
+    "rochal_calendar_seq": {
+      "PLACEHOLDER_DROPPED": 3,
+      "EXTRA_IN_SOURCE": 1,
+      "MISSING_IN_SOURCE": 2
+    }
+  },
+  "calendar_rules": {
+    "phspaelti_C_xml": {
+      "source": "phspaelti_C_xml",
+      "n_units_excl_placeholder": 118,
+      "n_markers": 8,
+      "marker_lines": [
+        "Ca06",
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390.041 315y 041 670 008.078.711",
+        "390.041 375 041",
+        "390.041 _.378 041 670 008.078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "390:600.041 378y 041 670y 008 078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "390.041 378y 041 670 008.078.711",
+        "390.041 378y 041 670 008.078.711"
+      ],
+      "marker_has_711": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        2,
+        6,
+        3,
+        2,
+        5,
+        3,
+        5
+      ],
+      "sum_A": 26,
+      "runs_B_all_units": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        6
+      ],
+      "sum_B": 31,
+      "runs_C_excl_600": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        5
+      ],
+      "sum_C": 30,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 28,
+      "run_details": [
+        [
+          "040.010",
+          "040",
+          "030a"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "074f.040",
+          "059f",
+          "040"
+        ],
+        [
+          "044.040",
+          "040",
+          "143",
+          "152"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "040",
+          "003.040"
+        ],
+        [
+          "600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ]
+      ]
+    },
+    "kohaumotu_corpus_xml": {
+      "source": "kohaumotu_corpus_xml",
+      "n_units_excl_placeholder": 118,
+      "n_markers": 8,
+      "marker_lines": [
+        "Ca06",
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390.041 315y 041 670 008.078.711",
+        "390.041 375 041",
+        "390.041 378 041 670 008.078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "600.390.041 378y 041 670y 008 078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "390.041 378y 041 670 008.078.711",
+        "390.041 378y 041 670 008.078.711"
+      ],
+      "marker_has_711": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        2,
+        6,
+        3,
+        2,
+        5,
+        3,
+        5
+      ],
+      "sum_A": 26,
+      "runs_B_all_units": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        6
+      ],
+      "sum_B": 31,
+      "runs_C_excl_600": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        5
+      ],
+      "sum_C": 30,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 28,
+      "run_details": [
+        [
+          "040.010",
+          "040",
+          "030a"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "074f.040",
+          "059f",
+          "040"
+        ],
+        [
+          "044.040",
+          "040",
+          "143",
+          "152"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "040",
+          "003.040"
+        ],
+        [
+          "600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ]
+      ]
+    },
+    "kubafracek_unified": {
+      "source": "kubafracek_unified",
+      "n_units_excl_placeholder": 118,
+      "n_markers": 8,
+      "marker_lines": [
+        "Ca06",
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390.041 315 041 670 008.078.711",
+        "390.041 375 041",
+        "390.041 378 041 670 008.078.711",
+        "390.041 378 041 670 008.078.711",
+        "600.041 378 041 670 008 078.711",
+        "390.041 378 041 670 008.078.711",
+        "390.041 378 041 670 008.078.711",
+        "390.041 378 041 670 008.078.711"
+      ],
+      "marker_has_711": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        2,
+        6,
+        3,
+        2,
+        5,
+        3,
+        5
+      ],
+      "sum_A": 26,
+      "runs_B_all_units": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        6
+      ],
+      "sum_B": 31,
+      "runs_C_excl_600": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        5
+      ],
+      "sum_C": 30,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 28,
+      "run_details": [
+        [
+          "040.010",
+          "040",
+          "030"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "074.040",
+          "059",
+          "040"
+        ],
+        [
+          "044.040",
+          "040",
+          "143",
+          "152"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "040",
+          "003.040"
+        ],
+        [
+          "600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ]
+      ]
+    },
+    "rongorongo_top_json": {
+      "source": "rongorongo_top_json",
+      "n_units_excl_placeholder": 120,
+      "n_markers": 6,
+      "marker_lines": [
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390 041.375 041",
+        "390 041 378.041 670 008 078.711.040",
+        "390 041.378 041h 670 008 078 711.044",
+        "390 600.041.378 041 670 008 078 711.040",
+        "390 041.378 041h 670 008 078.711.040",
+        "390 041.378 041 670 008 078.711.280"
+      ],
+      "marker_has_711": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        6,
+        2,
+        1,
+        4,
+        7
+      ],
+      "sum_A": 20,
+      "runs_B_all_units": [
+        6,
+        3,
+        3,
+        4,
+        13
+      ],
+      "sum_B": 29,
+      "runs_C_excl_600": [
+        6,
+        3,
+        3,
+        4,
+        13
+      ],
+      "sum_C": 29,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 22,
+      "run_details": [
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "074",
+          "040.059",
+          "040"
+        ],
+        [
+          "040.040",
+          "143",
+          "152"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "003",
+          "040.390",
+          "041.378",
+          "041",
+          "670",
+          "008",
+          "078.711.600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ]
+      ]
+    },
+    "rongopy_C_csv": {
+      "source": "rongopy_C_csv",
+      "n_units_excl_placeholder": 114,
+      "n_markers": 7,
+      "marker_lines": [
+        "Ca06",
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390.41 315y 41 670 8.78.711",
+        "390.41 375 41",
+        "390.41 378 041 670 8.78.711",
+        "390.41 378y 41h 670 8.78.711",
+        "600.390.41 378y 41 670y 8 078.711",
+        "390.41 378y 41 670 8.78.711",
+        "390.41 378y 41 670 8.78.711"
+      ],
+      "marker_has_711": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        2,
+        6,
+        3,
+        2,
+        5,
+        5
+      ],
+      "sum_A": 23,
+      "runs_B_all_units": [
+        3,
+        6,
+        4,
+        4,
+        9,
+        6
+      ],
+      "sum_B": 32,
+      "runs_C_excl_600": [
+        3,
+        6,
+        4,
+        4,
+        9,
+        5
+      ],
+      "sum_C": 31,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 25,
+      "run_details": [
+        [
+          "40.10",
+          "40",
+          "030a"
+        ],
+        [
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40"
+        ],
+        [
+          "40",
+          "74f.40",
+          "59f",
+          "40"
+        ],
+        [
+          "44.40",
+          "40",
+          "143",
+          "152"
+        ],
+        [
+          "40",
+          "40",
+          "378y",
+          "041h",
+          "670",
+          "8.78.711",
+          "40",
+          "40",
+          "3.40"
+        ],
+        [
+          "600",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40"
+        ]
+      ]
+    },
+    "rochal_calendar_seq": {
+      "source": "rochal_calendar_seq",
+      "n_units_excl_placeholder": 118,
+      "n_markers": 8,
+      "marker_lines": [
+        "Ca06",
+        "Ca06",
+        "Ca07",
+        "Ca07",
+        "Ca07",
+        "Ca08",
+        "Ca08",
+        "Ca08"
+      ],
+      "marker_units": [
+        "390.041 315y 041 670 008.078.711",
+        "390.041 375 041",
+        "390.041 378 041 670 008.078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "600.390.041 378y 041 670y 008 078.711",
+        "390.041 378y 041h 670 008.078.711",
+        "390.041 378y 041 670 008.078.711",
+        "390.041 378y 041 670 008.078.711"
+      ],
+      "marker_has_711": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "runs_A_crescents": [
+        2,
+        6,
+        3,
+        2,
+        5,
+        3,
+        5
+      ],
+      "sum_A": 26,
+      "runs_B_all_units": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        6
+      ],
+      "sum_B": 31,
+      "runs_C_excl_600": [
+        3,
+        6,
+        4,
+        4,
+        5,
+        3,
+        5
+      ],
+      "sum_C": 30,
+      "post_last_crescents": 2,
+      "total_crescents_cal_plus_2": 28,
+      "run_details": [
+        [
+          "040.010",
+          "040",
+          "030a"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "074f.040",
+          "059f",
+          "040"
+        ],
+        [
+          "044.040",
+          "040",
+          "143",
+          "152"
+        ],
+        [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ],
+        [
+          "040",
+          "040",
+          "003.040"
+        ],
+        [
+          "600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040"
+        ]
+      ]
+    }
+  },
+  "calendars_48": {
+    "n_calendars": 48,
+    "branch1_distal_n": 13,
+    "branch1_tamatea": 0,
+    "branch1_raakau_1": 11,
+    "branch2_proximal_n": 35,
+    "branch2_tamatea": 31,
+    "branch2_raakau_ge2": 34,
+    "ge4_all_roots_n": 17,
+    "ge4_no_split_any_offset_n": 14,
+    "ge4_no_split_labels": [
+      "HAW1a",
+      "HAW1b",
+      "MAO1_OTAKI-POROU",
+      "MAO2_TUHOE",
+      "MAO3",
+      "MAO4_TAKITUMU",
+      "MAO5",
+      "MAO8",
+      "MAO_AWA",
+      "MAO_WAI",
+      "MORI",
+      "NCOOK_MANI",
+      "RPN1",
+      "RPN2"
+    ],
+    "ge4_no_split_fail_labels": [
+      "MGV",
+      "RPN3",
+      "RPN4"
+    ],
+    "ge4_strict_framed_n": 14,
+    "ge4_strict_framed_labels": [
+      "HAW1a",
+      "HAW1b",
+      "MAO1_OTAKI-POROU",
+      "MAO2_TUHOE",
+      "MAO3",
+      "MAO4_TAKITUMU",
+      "MAO5",
+      "MAO8",
+      "MAO_AWA",
+      "MAO_WAI",
+      "MORI",
+      "NCOOK_MANI",
+      "RPN1",
+      "RPN2"
+    ],
+    "ge4_no_split_offset1_labels": [
+      "MAO1_OTAKI-POROU",
+      "MAO2_TUHOE",
+      "MAO3",
+      "MAO4_TAKITUMU",
+      "MAO5",
+      "MAO8",
+      "MAO_AWA",
+      "MAO_WAI",
+      "MORI",
+      "RPN2"
+    ],
+    "rpn_perm": {
+      "RPN1": {
+        "n_nights": 29,
+        "ge4": [
+          [
+            1,
+            6
+          ],
+          [
+            15,
+            19
+          ]
+        ],
+        "p_random_7cuts_no_split": 0.0492,
+        "p_random_7cuts_strict_framed": 0.0004
+      },
+      "RPN2": {
+        "n_nights": 30,
+        "ge4": [
+          [
+            4,
+            9
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "p_random_7cuts_no_split": 0.0595,
+        "p_random_7cuts_strict_framed": 0.0003
+      },
+      "RPN3": {
+        "n_nights": 29,
+        "ge4": [
+          [
+            2,
+            7
+          ],
+          [
+            15,
+            19
+          ]
+        ],
+        "p_random_7cuts_no_split": 0.0501,
+        "p_random_7cuts_strict_framed": 0.0006
+      },
+      "RPN4": {
+        "n_nights": 29,
+        "ge4": [
+          [
+            0,
+            6
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "p_random_7cuts_no_split": 0.0033,
+        "p_random_7cuts_strict_framed": 0.0001
+      }
+    },
+    "kore_ole_ge4_n": 7,
+    "kore_ole_contain_n": 5,
+    "kore_ole_strict_n": 5,
+    "kore_ole_details": [
+      {
+        "label": "HAW1a",
+        "culture": "Hawaiian",
+        "n": 30,
+        "kore_ge4": [
+          [
+            "kore",
+            7,
+            10,
+            4
+          ]
+        ],
+        "contain_offsets": [
+          1,
+          2,
+          3,
+          10,
+          11,
+          18,
+          19,
+          23,
+          27
+        ],
+        "strict_offsets": [
+          23,
+          27
+        ]
+      },
+      {
+        "label": "HAW1b",
+        "culture": "Hawaiian",
+        "n": 30,
+        "kore_ge4": [
+          [
+            "kore",
+            7,
+            10,
+            4
+          ]
+        ],
+        "contain_offsets": [
+          1,
+          2,
+          3,
+          10,
+          11,
+          18,
+          19,
+          23,
+          27
+        ],
+        "strict_offsets": [
+          23,
+          27
+        ]
+      },
+      {
+        "label": "MGV",
+        "culture": "Mangarevan",
+        "n": 30,
+        "kore_ge4": [
+          [
+            "kore",
+            7,
+            10,
+            4
+          ],
+          [
+            "kore",
+            21,
+            24,
+            4
+          ]
+        ],
+        "contain_offsets": [
+          2,
+          3,
+          11
+        ],
+        "strict_offsets": []
+      },
+      {
+        "label": "RPN1",
+        "culture": "Rapanui",
+        "n": 29,
+        "kore_ge4": [
+          [
+            "ko#kore",
+            2,
+            7,
+            6
+          ],
+          [
+            "ko#kore",
+            16,
+            20,
+            5
+          ]
+        ],
+        "contain_offsets": [
+          27
+        ],
+        "strict_offsets": [
+          27
+        ]
+      },
+      {
+        "label": "RPN2",
+        "culture": "Rapanui",
+        "n": 30,
+        "kore_ge4": [
+          [
+            "ko#kore",
+            5,
+            10,
+            6
+          ],
+          [
+            "ko#kore",
+            19,
+            23,
+            5
+          ]
+        ],
+        "contain_offsets": [
+          1
+        ],
+        "strict_offsets": [
+          1
+        ]
+      },
+      {
+        "label": "RPN3",
+        "culture": "Rapanui",
+        "n": 29,
+        "kore_ge4": [
+          [
+            "ko#kore",
+            3,
+            8,
+            6
+          ],
+          [
+            "ko#kore",
+            16,
+            20,
+            5
+          ]
+        ],
+        "contain_offsets": [],
+        "strict_offsets": []
+      },
+      {
+        "label": "RPN4",
+        "culture": "Rapanui",
+        "n": 29,
+        "kore_ge4": [
+          [
+            "ko#kore",
+            1,
+            7,
+            7
+          ]
+        ],
+        "contain_offsets": [],
+        "strict_offsets": [
+          4
+        ]
+      }
+    ],
+    "kore_ole_ge2_runs_n": 4
+  }
+}

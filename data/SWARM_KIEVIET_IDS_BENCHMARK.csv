@@ -1,0 +1,603 @@
+module,subgroup,corpus,metric,value,extra,verdict
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,n_seqs,1659,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,n_tokens,4223,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,V,53,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,H1,5.390109,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,H2_fwd,3.860073,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,H2_bwd,3.750441,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,H2_bwd_minus_fwd,-0.109632,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,MI,1.530036,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,zipf_slope_top40,-0.550824,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,zipf_cos_ids_kept,1.000000,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,zipf_cos_ids_stripped,0.984531,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,bare_v_syl_pct,13.450154,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,glottal_syl_pct,11.153209,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,aa_per_1k,32.204594,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,abab_per_1k,35.993370,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,abcabc_per_1k,0.000000,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,prefix_anchor_pct,15.000000,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,BE_fwd,3.805649,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,BE_bwd,3.696987,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,BE_bwd_minus_fwd,-0.108663,"IDS 238 (ʔ kept, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,n_seqs,1659,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,n_tokens,4223,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,V,48,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,H1,5.158480,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,H2_fwd,3.831701,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,H2_bwd,3.788784,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,H2_bwd_minus_fwd,-0.042917,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,MI,1.326779,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,zipf_slope_top40,-0.689513,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,zipf_cos_ids_kept,0.984531,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,zipf_cos_ids_stripped,1.000000,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,bare_v_syl_pct,24.603363,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,glottal_syl_pct,0.000000,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,aa_per_1k,34.098982,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,abab_per_1k,35.993370,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,abcabc_per_1k,0.000000,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,prefix_anchor_pct,20.833333,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,BE_fwd,3.802021,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,BE_bwd,3.721909,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,BE_bwd_minus_fwd,-0.080112,"IDS 238 (ʔ stripped, short V, native strict)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,n_seqs,1372,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,n_tokens,3521,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,V,53,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,H1,5.386448,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,H2_fwd,3.903612,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,H2_bwd,3.787202,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,H2_bwd_minus_fwd,-0.116410,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,MI,1.482837,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,zipf_slope_top40,-0.551795,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,zipf_cos_ids_kept,0.999537,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,zipf_cos_ids_stripped,0.984254,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,bare_v_syl_pct,13.490486,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,glottal_syl_pct,11.076399,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,aa_per_1k,33.229196,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,abab_per_1k,37.205339,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,abcabc_per_1k,0.000000,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,prefix_anchor_pct,16.666667,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,BE_fwd,3.849688,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,BE_bwd,3.735509,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_UNIQUE_words,IDS_GLOTTAL_KEPT_UNIQUE_words,BE_bwd_minus_fwd,-0.114179,"IDS 238 unique lemmas (ʔ kept, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,n_seqs,1372,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,n_tokens,3521,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,V,48,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,H1,5.154589,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,H2_fwd,3.868699,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,H2_bwd,3.813960,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,H2_bwd_minus_fwd,-0.054738,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,MI,1.285891,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,zipf_slope_top40,-0.698288,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,zipf_cos_ids_kept,0.987801,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,zipf_cos_ids_stripped,0.999320,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,bare_v_syl_pct,24.566884,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,glottal_syl_pct,0.000000,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,aa_per_1k,35.217268,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,abab_per_1k,37.205339,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,abcabc_per_1k,0.000000,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,prefix_anchor_pct,22.727273,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,BE_fwd,3.837900,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,BE_bwd,3.752210,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_UNIQUE_words,IDS_GLOTTAL_STRIPPED_UNIQUE_words,BE_bwd_minus_fwd,-0.085690,"IDS 238 unique lemmas (ʔ stripped, short V)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,n_seqs,1659,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,n_tokens,4223,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,V,88,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,H1,5.580035,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,H2_fwd,3.796810,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,H2_bwd,3.654379,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,H2_bwd_minus_fwd,-0.142431,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,MI,1.783225,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,zipf_slope_top40,-0.556221,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,zipf_cos_ids_kept,0.999824,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,zipf_cos_ids_stripped,0.983957,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,bare_v_syl_pct,13.450154,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,glottal_syl_pct,11.153209,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,aa_per_1k,31.967795,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,abab_per_1k,35.993370,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,abcabc_per_1k,0.000000,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,prefix_anchor_pct,15.000000,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,BE_fwd,3.737346,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,BE_bwd,3.623838,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_KEPT_MACRON_words,IDS_GLOTTAL_KEPT_MACRON_words,BE_bwd_minus_fwd,-0.113508,"IDS 238 (ʔ kept, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,n_seqs,1659,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,n_tokens,4223,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,V,80,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,H1,5.349084,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,H2_fwd,3.774553,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,H2_bwd,3.696028,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,H2_bwd_minus_fwd,-0.078526,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,MI,1.574531,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,zipf_slope_top40,-0.695554,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,zipf_cos_ids_kept,0.984787,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,zipf_cos_ids_stripped,0.999809,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,bare_v_syl_pct,24.603363,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,glottal_syl_pct,0.000000,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,aa_per_1k,33.862183,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,abab_per_1k,35.993370,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,abcabc_per_1k,0.000000,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,prefix_anchor_pct,20.833333,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,BE_fwd,3.730703,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,BE_bwd,3.645522,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,IDS_GLOTTAL_STRIPPED_MACRON_words,IDS_GLOTTAL_STRIPPED_MACRON_words,BE_bwd_minus_fwd,-0.085182,"IDS 238 (ʔ stripped, ā-length kept)",
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,n_seqs,12075,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,n_tokens,33257,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,V,50,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,H1,5.191872,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,H2_fwd,3.819607,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,H2_bwd,3.887484,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,H2_bwd_minus_fwd,0.067876,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,MI,1.372265,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,zipf_slope_top40,-0.696298,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,zipf_cos_ids_kept,0.993980,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,zipf_cos_ids_stripped,0.986165,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,bare_v_syl_pct,21.081276,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,glottal_syl_pct,0.000000,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,aa_per_1k,40.232132,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,abab_per_1k,42.427158,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,abcabc_per_1k,0.060138,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,prefix_anchor_pct,30.140187,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,BE_fwd,3.881538,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,BE_bwd,3.881142,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,BE_bwd_minus_fwd,-0.000396,Roussel 1908 strict CV (skipped=0),
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,n_seqs,2499,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,n_tokens,8571,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,V,50,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,H1,5.232972,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,H2_fwd,4.359967,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,H2_bwd,4.382947,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,H2_bwd_minus_fwd,0.022980,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,MI,0.873005,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,zipf_slope_top40,-0.632567,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,zipf_cos_ids_kept,0.992439,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,zipf_cos_ids_stripped,0.986599,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,bare_v_syl_pct,23.427838,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,glottal_syl_pct,0.000000,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,aa_per_1k,49.002450,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,abab_per_1k,47.252363,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,abcabc_per_1k,0.233345,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,prefix_anchor_pct,31.818182,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,BE_fwd,4.390505,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,BE_bwd,4.374978,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,ROUSSEL_1908_OCR_unique,ROUSSEL_1908_OCR_unique,BE_bwd_minus_fwd,-0.015527,Roussel 1908 unique clean wordtypes,
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,n_seqs,603,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,n_tokens,4985,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,V,49,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,H1,5.057259,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,H2_fwd,4.135201,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,H2_bwd,4.102334,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,H2_bwd_minus_fwd,-0.032867,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,MI,0.922057,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,zipf_slope_top40,-0.779529,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,zipf_cos_ids_kept,0.967605,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,zipf_cos_ids_stripped,0.994796,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,bare_v_syl_pct,29.247743,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,glottal_syl_pct,0.000000,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,aa_per_1k,34.102307,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,abab_per_1k,38.314945,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,abcabc_per_1k,2.808425,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,prefix_anchor_pct,40.611354,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,BE_fwd,4.130972,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,BE_bwd,4.120272,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,BE_bwd_minus_fwd,-0.010700,Kaikai archaic chants (603 lines),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,n_seqs,2508,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,n_tokens,4985,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,V,49,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,H1,5.057259,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,H2_fwd,3.467510,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,H2_bwd,3.520877,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,H2_bwd_minus_fwd,0.053368,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,MI,1.589749,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,zipf_slope_top40,-0.779529,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,zipf_cos_ids_kept,0.967605,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,zipf_cos_ids_stripped,0.994796,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,bare_v_syl_pct,29.247743,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,glottal_syl_pct,0.000000,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,aa_per_1k,23.470411,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,abab_per_1k,35.105316,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,abcabc_per_1k,0.000000,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,prefix_anchor_pct,13.793103,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,BE_fwd,3.434449,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,BE_bwd,3.456606,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,BE_bwd_minus_fwd,0.022157,Kaikai archaic chants (word-internal),
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,n_seqs,229,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,n_tokens,13260,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,V,126,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,H1,5.924068,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,H2_fwd,4.916300,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,H2_bwd,4.914549,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,H2_bwd_minus_fwd,-0.001751,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,MI,1.007769,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,zipf_slope_top40,-0.720894,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,zipf_cos_ids_kept,0.979081,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,zipf_cos_ids_stripped,0.990219,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,bare_v_syl_pct,0.000000,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,glottal_syl_pct,0.000000,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,aa_per_1k,40.950226,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,abab_per_1k,19.004525,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,abcabc_per_1k,6.108597,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,prefix_anchor_pct,50.178845,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,BE_fwd,4.917261,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,BE_bwd,4.918117,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,BE_bwd_minus_fwd,0.000856,"Rongorongo Horley 2021 (13 tablets, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,n_seqs,179,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,n_tokens,10209,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,V,125,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,H1,5.940858,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,H2_fwd,4.867766,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,H2_bwd,4.865831,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,H2_bwd_minus_fwd,-0.001936,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,MI,1.073092,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,zipf_slope_top40,-0.704173,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,zipf_cos_ids_kept,0.982572,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,zipf_cos_ids_stripped,0.991665,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,bare_v_syl_pct,0.000000,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,glottal_syl_pct,0.000000,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,aa_per_1k,43.001273,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,abab_per_1k,19.394652,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,abcabc_per_1k,6.171026,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,prefix_anchor_pct,50.200000,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,BE_fwd,4.868752,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,BE_bwd,4.869230,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,BE_bwd_minus_fwd,0.000478,"Rongorongo Horley 2021 (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,n_seqs,6658,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,n_tokens,10209,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,V,125,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,H1,5.940858,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,H2_fwd,3.625684,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,H2_bwd,3.529445,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,H2_bwd_minus_fwd,-0.096239,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,MI,2.315174,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,zipf_slope_top40,-0.704173,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,zipf_cos_ids_kept,0.982572,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,zipf_cos_ids_stripped,0.991665,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,bare_v_syl_pct,0.000000,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,glottal_syl_pct,0.000000,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,aa_per_1k,13.811343,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,abab_per_1k,0.293858,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,abcabc_per_1k,0.097953,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,prefix_anchor_pct,65.714286,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,BE_fwd,3.355348,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,BE_bwd,3.179199,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,BE_bwd_minus_fwd,-0.176150,"Rongorongo Horley 2021 (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,n_seqs,1361,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,n_tokens,3171,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,V,125,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,H1,6.008380,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,H2_fwd,3.968689,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,H2_bwd,3.889542,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,H2_bwd_minus_fwd,-0.079147,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,MI,2.039692,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,zipf_slope_top40,-0.670433,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,zipf_cos_ids_kept,0.972528,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,zipf_cos_ids_stripped,0.989378,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,bare_v_syl_pct,0.000000,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,glottal_syl_pct,0.000000,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,aa_per_1k,20.813623,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,abab_per_1k,0.630716,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,abcabc_per_1k,0.315358,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,prefix_anchor_pct,65.714286,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,BE_fwd,3.731466,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,BE_bwd,3.671367,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,BE_bwd_minus_fwd,-0.060099,Rongorongo Horley 2021 (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,n_seqs,229,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,n_tokens,11740,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,V,1469,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,H1,8.337369,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,H2_fwd,4.122095,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,H2_bwd,4.127922,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,H2_bwd_minus_fwd,0.005827,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,MI,4.215274,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,zipf_slope_top40,-0.679831,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,zipf_cos_ids_kept,0.952482,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,zipf_cos_ids_stripped,0.986464,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,bare_v_syl_pct,0.000000,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,glottal_syl_pct,0.000000,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,aa_per_1k,28.023850,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,abab_per_1k,13.543441,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,abcabc_per_1k,3.492334,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,prefix_anchor_pct,49.767750,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,BE_fwd,4.133889,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,BE_bwd,4.136395,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_ALL13_lines,RR_BARTHEL_ALL13_lines,BE_bwd_minus_fwd,0.002506,"Rongorongo Barthel raw (13 tablets, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,n_seqs,179,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,n_tokens,9047,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,V,1176,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,H1,8.111443,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,H2_fwd,4.055936,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,H2_bwd,4.062131,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,H2_bwd_minus_fwd,0.006196,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,MI,4.055507,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,zipf_slope_top40,-0.682666,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,zipf_cos_ids_kept,0.957188,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,zipf_cos_ids_stripped,0.988518,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,bare_v_syl_pct,0.000000,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,glottal_syl_pct,0.000000,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,aa_per_1k,29.291478,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,abab_per_1k,15.143141,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,abcabc_per_1k,3.205482,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,prefix_anchor_pct,49.833887,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,BE_fwd,4.067649,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,BE_bwd,4.069916,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_lines,RR_BARTHEL_DEDUP10_lines,BE_bwd_minus_fwd,0.002267,"Rongorongo Barthel raw (DEDUP_10, lines)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,n_seqs,6736,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,n_tokens,9047,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,V,1176,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,H1,8.111443,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,H2_fwd,2.646808,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,H2_bwd,3.010645,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,H2_bwd_minus_fwd,0.363837,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,MI,5.464635,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,zipf_slope_top40,-0.682666,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,zipf_cos_ids_kept,0.957188,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,zipf_cos_ids_stripped,0.988518,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,bare_v_syl_pct,0.000000,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,glottal_syl_pct,0.000000,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,aa_per_1k,4.421355,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,abab_per_1k,0.110534,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,abcabc_per_1k,0.000000,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,prefix_anchor_pct,85.714286,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,BE_fwd,2.736147,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,BE_bwd,2.687338,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,BE_bwd_minus_fwd,-0.048810,"Rongorongo Barthel raw (DEDUP_10, compound blocks)",
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,n_seqs,2236,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,n_tokens,3811,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,V,1176,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,H1,8.789864,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,H2_fwd,2.674940,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,H2_bwd,3.139816,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,H2_bwd_minus_fwd,0.464876,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,MI,6.114923,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,zipf_slope_top40,-0.628604,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,zipf_cos_ids_kept,0.992389,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,zipf_cos_ids_stripped,0.989480,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,bare_v_syl_pct,0.000000,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,glottal_syl_pct,0.000000,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,aa_per_1k,8.921543,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,abab_per_1k,0.262398,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,abcabc_per_1k,0.000000,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,prefix_anchor_pct,85.714286,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,BE_fwd,2.855642,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,BE_bwd,3.093058,Rongorongo Barthel raw (unique block types),
+A_DISTRIBUTION,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,RR_BARTHEL_UNIQUE_BLOCKS_DEDUP10,BE_bwd_minus_fwd,0.237415,Rongorongo Barthel raw (unique block types),
+A_GLOTTAL_IMPACT,IDS_vs_Kieviet_Table2_5,IDS_238,glottal_segment_pct,5.926765,"Compare Kieviet (2017 Table 2.5, p.33) 1.6M corpus glottal = 6.2%",
+A_GLOTTAL_IMPACT,IDS_vs_Roussel_merger,IDS_238,merged_groups_with_macron,21,"ao:['ao', 'ʔao']; ana:['ana', 'ʔana']; au:['au', 'ʔau']; moa:['moa', 'moʔa']; vae:['vae', 'vaʔe']; ure:['ure', 'ʔure']; ara:['ara', 'ʔara']; aua:['ʔaua', 'ʔauʔa']; hoe:['hoe', 'hoʔe']; ava:['ava', 'ʔava']; hau:['hau', 'haʔu']; pae-pae:['pae-pae', 'paʔe-paʔe']",
+A_GLOTTAL_IMPACT,IDS_vs_Roussel_merger,IDS_238,merged_groups_no_macron,23,"ao:['ao', 'ʔao']; ana:['ana', 'ʔana']; au:['au', 'ʔau']; haua:['haua', 'hauʔa']; moa:['moa', 'moʔa']; vae:['vae', 'vaʔe']; ure:['ure', 'ʔure']; ara:['ara', 'ʔara']; aua:['ʔaua', 'ʔauʔa']; hoe:['hoe', 'hoʔe']; ava:['ava', 'ʔava']; hau:['hau', 'haʔu']",
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,total_polysyl_words,1560,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,type1_prefix_AAB,72,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,hyphen_full_dup,143,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,type2_prefix_ABAB,139,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,type2_suffix_BCBC,11,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,suffix_ABB,4,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_KEPT,IDS_238,exact_AA,36,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,total_polysyl_words,1560,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,type1_prefix_AAB,72,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,hyphen_full_dup,143,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,type2_prefix_ABAB,139,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,type2_suffix_BCBC,11,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,suffix_ABB,7,Kieviet §2.6.1 lexical reduplication,
+A_KIEVIET_REDUP,IDS_GLOTTAL_STRIPPED,IDS_238,exact_AA,39,Kieviet §2.6.1 lexical reduplication,
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-5.805064,n=473;bwd=-5.5864;d=-0.2187;null=-5.9566±0.2829;z=+0.54;p=0.2907;exact=242/720(0.3361),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.571828,n=473;bwd=-5.4221;d=-0.1497;null=-5.8156±0.3074;z=+0.79;p=0.1978;exact=452/720(0.6278),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-5.114896,n=473;bwd=-5.2526;d=+0.1377;null=-6.0739±0.3729;z=+2.57;p=0.0160;exact=297/720(0.4125),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.838666,n=368;bwd=-5.6029;d=-0.2358;null=-5.9571±0.2874;z=+0.41;p=0.3187;exact=289/720(0.4014),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.621324,n=368;bwd=-5.4553;d=-0.1660;null=-5.8093±0.3090;z=+0.61;p=0.2458;exact=511/720(0.7097),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.155854,n=368;bwd=-5.3206;d=+0.1648;null=-6.1070±0.3592;z=+2.65;p=0.0130;exact=320/720(0.4444),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.483717,n=60;bwd=-5.2272;d=-0.2565;null=-5.7817±0.4702;z=+0.63;p=0.2907;exact=232/720(0.3222),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.358621,n=60;bwd=-5.1251;d=-0.2335;null=-5.6197±0.4426;z=+0.59;p=0.2857;exact=454/720(0.6306),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.014011,n=60;bwd=-4.8133;d=-0.2007;null=-5.9288±0.4964;z=+1.84;p=0.0340;exact=166/720(0.2306),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-5.808255,n=216;bwd=-5.7417;d=-0.0666;null=-5.9363±0.2949;z=+0.43;p=0.3107;exact=257/720(0.3569),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.656714,n=216;bwd=-5.5757;d=-0.0810;null=-5.7869±0.3177;z=+0.41;p=0.3147;exact=627/720(0.8708),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-5.521318,n=216;bwd=-5.5167;d=-0.0046;null=-6.0568±0.3679;z=+1.46;p=0.0899;exact=539/720(0.7486),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.881555,n=175;bwd=-5.8260;d=-0.0556;null=-5.9300±0.2873;z=+0.17;p=0.4026;exact=366/720(0.5083),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.710091,n=175;bwd=-5.6328;d=-0.0773;null=-5.7727±0.3161;z=+0.20;p=0.3846;exact=663/720(0.9208),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.607644,n=175;bwd=-5.5596;d=-0.0481;null=-6.0653±0.3634;z=+1.26;p=0.1079;exact=597/720(0.8292),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.446282,n=28;bwd=-5.5594;d=+0.1132;null=-5.7355±0.6005;z=+0.48;p=0.3886;exact=304/720(0.4222),NULL
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.412451,n=28;bwd=-5.4179;d=+0.0054;null=-5.5671±0.5310;z=+0.29;p=0.4136;exact=496/720(0.6889),NULL
+B1_CORE_KEYS,Davletshin_2012_2022|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.176835,n=28;bwd=-5.2199;d=+0.0431;null=-5.9141±0.6247;z=+1.18;p=0.1229;exact=296/720(0.4111),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-5.278719,n=1055;bwd=-5.3525;d=+0.0738;null=-6.1838±0.3638;z=+2.49;p=0.0150;exact=5/120(0.0417),PASS_BOTH
+B1_CORE_KEYS,Korovina_2026_Core|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.104553,n=1055;bwd=-5.2310;d=+0.1264;null=-6.0983±0.3555;z=+2.80;p=0.0100;exact=4/120(0.0333),PASS_BOTH
+B1_CORE_KEYS,Korovina_2026_Core|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-4.697550,n=1055;bwd=-4.8004;d=+0.1029;null=-6.2952±0.4492;z=+3.56;p=0.0050;exact=12/120(0.1000),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Korovina_2026_Core|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.245182,n=763;bwd=-5.3360;d=+0.0908;null=-6.1726±0.3542;z=+2.62;p=0.0120;exact=2/120(0.0167),PASS_BOTH
+B1_CORE_KEYS,Korovina_2026_Core|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.034466,n=763;bwd=-5.2038;d=+0.1693;null=-6.0734±0.3836;z=+2.71;p=0.0090;exact=1/120(0.0083),PASS_BOTH
+B1_CORE_KEYS,Korovina_2026_Core|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.722623,n=763;bwd=-4.8242;d=+0.1016;null=-6.2662±0.4407;z=+3.50;p=0.0030;exact=16/120(0.1333),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Korovina_2026_Core|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.554538,n=131;bwd=-5.6147;d=+0.0602;null=-6.1102±0.4044;z=+1.37;p=0.0969;exact=18/120(0.1500),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.103243,n=131;bwd=-5.0777;d=-0.0256;null=-6.0257±0.4209;z=+2.19;p=0.0250;exact=5/120(0.0417),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Core|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.737837,n=131;bwd=-4.4924;d=-0.2454;null=-6.2297±0.4861;z=+3.07;p=0.0070;exact=22/120(0.1833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-5.982429,n=234;bwd=-6.0651;d=+0.0827;null=-5.9988±0.3105;z=+0.05;p=0.4486;exact=64/120(0.5333),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.496854,n=234;bwd=-5.6106;d=+0.1138;null=-5.8850±0.3376;z=+1.15;p=0.1219;exact=34/120(0.2833),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-5.302541,n=234;bwd=-5.2780;d=-0.0245;null=-6.1378±0.3975;z=+2.10;p=0.0380;exact=100/120(0.8333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.909094,n=174;bwd=-6.0234;d=+0.1143;null=-5.9534±0.3353;z=+0.13;p=0.4356;exact=49/120(0.4083),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.400247,n=174;bwd=-5.5336;d=+0.1334;null=-5.8315±0.3586;z=+1.20;p=0.1219;exact=28/120(0.2333),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.462827,n=174;bwd=-5.2649;d=-0.1980;null=-6.0872±0.3879;z=+1.61;p=0.0689;exact=115/120(0.9583),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.501199,n=36;bwd=-6.6229;d=+0.1217;null=-5.8381±0.4920;z=-1.35;p=0.8921;exact=88/120(0.7333),NULL
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.169186,n=36;bwd=-5.1530;d=-0.0162;null=-5.7122±0.4456;z=+1.22;p=0.0969;exact=32/120(0.2667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.033045,n=36;bwd=-4.8613;d=-0.1718;null=-6.0116±0.5321;z=+1.84;p=0.0360;exact=46/120(0.3833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.481423,n=1055;bwd=-6.3003;d=-0.1811;null=-6.0851±0.4210;z=-0.94;p=0.8352;exact=53/60(0.8833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.654386,n=1055;bwd=-5.9437;d=+0.2894;null=-5.9655±0.4323;z=+0.72;p=0.2248;exact=24/60(0.4000),NULL
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-4.868933,n=1055;bwd=-5.7360;d=+0.8671;null=-6.2397±0.4974;z=+2.76;p=0.0090;exact=18/60(0.3000),BORDERLINE_MULT_ARTIFACT
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.500139,n=763;bwd=-6.2853;d=-0.2148;null=-6.0773±0.4127;z=-1.02;p=0.8501;exact=54/60(0.9000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.646540,n=763;bwd=-5.9279;d=+0.2814;null=-5.9360±0.4453;z=+0.65;p=0.2408;exact=25/60(0.4167),NULL
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.817577,n=763;bwd=-5.7581;d=+0.9405;null=-6.1701±0.5249;z=+2.58;p=0.0160;exact=16/60(0.2667),BORDERLINE_MULT_ARTIFACT
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.717514,n=131;bwd=-6.3946;d=-0.3229;null=-6.0386±0.4896;z=-1.39;p=0.9311;exact=55/60(0.9167),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-6.102910,n=131;bwd=-6.1791;d=+0.0762;null=-5.9121±0.5189;z=-0.37;p=0.6254;exact=46/60(0.7667),NULL
+B1_CORE_KEYS,Korovina_2026_Alt|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.006958,n=131;bwd=-6.1224;d=+1.1154;null=-6.1187±0.5467;z=+2.03;p=0.0400;exact=29/60(0.4833),BORDERLINE_MULT_ARTIFACT
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.183909,n=234;bwd=-6.1965;d=+0.0126;null=-5.8991±0.4173;z=-0.68;p=0.7532;exact=21/60(0.3500),NULL
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.741333,n=234;bwd=-5.6471;d=-0.0943;null=-5.7884±0.4080;z=+0.12;p=0.4146;exact=25/60(0.4167),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-4.843550,n=234;bwd=-4.5732;d=-0.2704;null=-6.0647±0.4623;z=+2.64;p=0.0120;exact=9/60(0.1500),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.235603,n=174;bwd=-6.1853;d=-0.0503;null=-5.8817±0.4137;z=-0.86;p=0.8102;exact=24/60(0.4000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.788000,n=174;bwd=-5.5942;d=-0.1938;null=-5.7145±0.4433;z=-0.17;p=0.5395;exact=28/60(0.4667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.804952,n=174;bwd=-4.5928;d=-0.2121;null=-6.0715±0.4729;z=+2.68;p=0.0120;exact=8/60(0.1333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.605609,n=36;bwd=-6.5547;d=-0.0509;null=-5.7305±0.5552;z=-1.58;p=0.9311;exact=36/60(0.6000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-6.551198,n=36;bwd=-6.3077;d=-0.2435;null=-5.6512±0.4916;z=-1.83;p=0.9620;exact=53/60(0.8833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Korovina_2026_Alt|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.129872,n=36;bwd=-5.0161;d=-0.1137;null=-5.9640±0.5618;z=+1.48;p=0.0649;exact=20/60(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.224049,n=868;bwd=-6.4033;d=+0.1792;null=-6.0338±0.4295;z=-0.44;p=0.6474;exact=1/60(0.0167),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.451833,n=868;bwd=-5.6330;d=+0.1812;null=-5.8680±0.4589;z=+0.91;p=0.1948;exact=16/60(0.2667),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-4.540379,n=868;bwd=-4.6698;d=+0.1294;null=-6.1284±0.5076;z=+3.13;p=0.0030;exact=3/60(0.0500),PASS_BOTH
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.256690,n=653;bwd=-6.4408;d=+0.1841;null=-6.0227±0.4109;z=-0.57;p=0.7123;exact=1/60(0.0167),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.440948,n=653;bwd=-5.6394;d=+0.1984;null=-5.8659±0.4313;z=+0.99;p=0.1608;exact=16/60(0.2667),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.548805,n=653;bwd=-4.6807;d=+0.1319;null=-6.1145±0.4902;z=+3.19;p=0.0020;exact=3/60(0.0500),PASS_BOTH
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.583420,n=96;bwd=-6.2156;d=+0.6321;null=-5.9050±0.5436;z=+0.59;p=0.2358;exact=2/60(0.0333),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.896802,n=96;bwd=-5.8660;d=+0.9692;null=-5.7616±0.5434;z=+1.59;p=0.0799;exact=10/60(0.1667),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.369902,n=96;bwd=-4.7238;d=+0.3539;null=-6.0644±0.6033;z=+2.81;p=0.0030;exact=7/60(0.1167),BORDERLINE_MULT_ARTIFACT
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.779731,n=262;bwd=-6.7652;d=-0.0146;null=-5.9205±0.3914;z=-2.20;p=0.9920;exact=17/60(0.2833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.904631,n=262;bwd=-5.6709;d=-0.2338;null=-5.7711±0.4031;z=-0.33;p=0.6074;exact=57/60(0.9500),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-4.919429,n=262;bwd=-4.9005;d=-0.0189;null=-6.0847±0.4431;z=+2.63;p=0.0100;exact=55/60(0.9167),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.823025,n=213;bwd=-6.8114;d=-0.0116;null=-5.9262±0.3997;z=-2.24;p=0.9940;exact=24/60(0.4000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.857536,n=213;bwd=-5.6540;d=-0.2035;null=-5.7796±0.3935;z=-0.20;p=0.5465;exact=56/60(0.9333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.887858,n=213;bwd=-4.8685;d=-0.0193;null=-6.0721±0.4617;z=+2.56;p=0.0130;exact=53/60(0.8833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.941307,n=30;bwd=-6.2782;d=+0.3369;null=-5.7249±0.6270;z=-0.35;p=0.6503;exact=11/60(0.1833),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.516448,n=30;bwd=-5.5811;d=+0.0646;null=-5.5766±0.5765;z=+0.10;p=0.4945;exact=49/60(0.8167),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_Core|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.806087,n=30;bwd=-4.8272;d=+0.0211;null=-5.8899±0.6533;z=+1.66;p=0.0539;exact=40/60(0.6667),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.069091,n=739;bwd=-6.3519;d=+0.2829;null=-6.1233±0.4189;z=+0.13;p=0.3646;exact=1/24(0.0417),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.414425,n=739;bwd=-5.7816;d=+0.3672;null=-6.0271±0.4377;z=+1.40;p=0.0939;exact=2/24(0.0833),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-4.532787,n=739;bwd=-4.7223;d=+0.1895;null=-6.2366±0.4855;z=+3.51;p=0.0030;exact=1/24(0.0417),PASS_BOTH
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.060861,n=532;bwd=-6.3807;d=+0.3199;null=-6.1015±0.4042;z=+0.10;p=0.3816;exact=1/24(0.0417),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.384434,n=532;bwd=-5.8330;d=+0.4485;null=-6.0119±0.4270;z=+1.47;p=0.0919;exact=1/24(0.0417),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.541112,n=532;bwd=-4.7503;d=+0.2092;null=-6.2223±0.4911;z=+3.42;p=0.0040;exact=1/24(0.0417),PASS_BOTH
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.501700,n=91;bwd=-6.1372;d=+0.6355;null=-5.9920±0.4795;z=+1.02;p=0.1459;exact=1/24(0.0417),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.924425,n=91;bwd=-5.9137;d=+0.9892;null=-5.8457±0.5036;z=+1.83;p=0.0539;exact=1/24(0.0417),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.360448,n=91;bwd=-4.7345;d=+0.3741;null=-6.1116±0.5772;z=+3.03;p=0.0090;exact=2/24(0.0833),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.617143,n=187;bwd=-6.6664;d=+0.0493;null=-5.9871±0.3567;z=-1.77;p=0.9710;exact=9/24(0.3750),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.986775,n=187;bwd=-5.8895;d=-0.0973;null=-5.8763±0.3895;z=-0.28;p=0.5914;exact=22/24(0.9167),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-5.049253,n=187;bwd=-5.0709;d=+0.0217;null=-6.1162±0.4390;z=+2.43;p=0.0150;exact=21/24(0.8750),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.626047,n=139;bwd=-6.7104;d=+0.0843;null=-5.9998±0.3847;z=-1.63;p=0.9530;exact=10/24(0.4167),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.931287,n=139;bwd=-5.9621;d=+0.0309;null=-5.8747±0.4018;z=-0.14;p=0.5105;exact=22/24(0.9167),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.040135,n=139;bwd=-5.0819;d=+0.0417;null=-6.1171±0.4547;z=+2.37;p=0.0260;exact=20/24(0.8333),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.866988,n=27;bwd=-6.1356;d=+0.2686;null=-5.7621±0.6444;z=-0.16;p=0.5994;exact=6/24(0.2500),NULL
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.612887,n=27;bwd=-5.5728;d=-0.0401;null=-5.5889±0.5778;z=-0.04;p=0.5574;exact=19/24(0.7917),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Horley_Pozdniakov_1to1|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.847728,n=27;bwd=-4.8736;d=+0.0259;null=-5.9168±0.6484;z=+1.65;p=0.0450;exact=13/24(0.5417),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.151284,n=789;bwd=-6.0968;d=-0.0545;null=-6.1537±0.2955;z=+0.01;p=0.4665;exact=565/720(0.7847),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-6.060680,n=789;bwd=-5.8845;d=-0.1761;null=-6.0412±0.3190;z=-0.06;p=0.4835;exact=600/720(0.8333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-5.006114,n=789;bwd=-5.0059;d=-0.0002;null=-6.2458±0.3814;z=+3.25;p=0.0060;exact=82/720(0.1139),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.183356,n=589;bwd=-6.1162;d=-0.0671;null=-6.1393±0.2986;z=-0.15;p=0.5295;exact=578/720(0.8028),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-6.061737,n=589;bwd=-5.9187;d=-0.1430;null=-6.0209±0.3291;z=-0.12;p=0.5195;exact=587/720(0.8153),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.009716,n=589;bwd=-5.0297;d=+0.0200;null=-6.2436±0.3872;z=+3.19;p=0.0080;exact=104/720(0.1444),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-6.050839,n=83;bwd=-6.3004;d=+0.2496;null=-6.1784±0.3595;z=+0.35;p=0.3307;exact=440/720(0.6111),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-6.066215,n=83;bwd=-6.1904;d=+0.1242;null=-6.0891±0.3749;z=+0.06;p=0.4326;exact=544/720(0.7556),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.982378,n=83;bwd=-4.8717;d=-0.1107;null=-6.2660±0.4455;z=+2.88;p=0.0060;exact=130/720(0.1806),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-5.806142,n=242;bwd=-5.8675;d=+0.0614;null=-6.0648±0.3030;z=+0.85;p=0.1858;exact=186/720(0.2583),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.578421,n=242;bwd=-5.6675;d=+0.0891;null=-5.9543±0.3388;z=+1.11;p=0.1339;exact=166/720(0.2306),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-5.260367,n=242;bwd=-5.0555;d=-0.2049;null=-6.1843±0.3712;z=+2.49;p=0.0160;exact=294/720(0.4083),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.774680,n=192;bwd=-5.8777;d=+0.1030;null=-6.0521±0.3316;z=+0.84;p=0.1988;exact=164/720(0.2278),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.477534,n=192;bwd=-5.6957;d=+0.2182;null=-5.9352±0.3421;z=+1.34;p=0.1049;exact=119/720(0.1653),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.219913,n=192;bwd=-5.0244;d=-0.1956;null=-6.1988±0.4069;z=+2.41;p=0.0170;exact=276/720(0.3833),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.732275,n=25;bwd=-5.8789;d=+0.1466;null=-6.2344±0.3505;z=+1.43;p=0.0919;exact=195/720(0.2708),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.688453,n=25;bwd=-5.8297;d=+0.1413;null=-6.1373±0.3623;z=+1.24;p=0.0979;exact=248/720(0.3444),NULL
+B1_CORE_KEYS,deSouza_2023_StarEnd_README|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.480321,n=25;bwd=-4.5458;d=-0.9346;null=-6.3425±0.4090;z=+2.11;p=0.0260;exact=434/720(0.6028),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-3.641645,n=404;bwd=-3.7307;d=+0.0891;null=-6.0635±0.6403;z=+3.78;p=0.0010;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-3.648610,n=404;bwd=-4.0193;d=+0.3707;null=-5.9360±0.7106;z=+3.22;p=0.0040;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-3.944802,n=404;bwd=-4.6728;d=+0.7280;null=-6.2147±0.7587;z=+2.99;p=0.0010;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-3.746019,n=305;bwd=-3.8783;d=+0.1323;null=-6.0641±0.6115;z=+3.79;p=0.0020;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-3.730319,n=305;bwd=-4.1387;d=+0.4084;null=-5.9196±0.6200;z=+3.53;p=0.0040;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-3.985248,n=305;bwd=-4.7335;d=+0.7483;null=-6.1522±0.7153;z=+3.03;p=0.0040;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-3.731381,n=64;bwd=-3.6369;d=-0.0944;null=-5.8931±0.6310;z=+3.43;p=0.0010;exact=1/6(0.1667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-3.786367,n=64;bwd=-3.9045;d=+0.1182;null=-5.7602±0.6477;z=+3.05;p=0.0040;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.438043,n=64;bwd=-4.8970;d=+0.4589;null=-6.0909±0.7006;z=+2.36;p=0.0170;exact=2/6(0.3333),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-4.463486,n=59;bwd=-4.3792;d=-0.0843;null=-5.3384±0.6815;z=+1.28;p=0.1029;exact=2/6(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.163479,n=59;bwd=-4.1039;d=-0.0596;null=-5.1218±0.6093;z=+1.57;p=0.0370;exact=4/6(0.6667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-4.347211,n=59;bwd=-4.2449;d=-0.1023;null=-5.5383±0.6478;z=+1.84;p=0.0300;exact=2/6(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-4.590485,n=53;bwd=-4.4896;d=-0.1009;null=-5.3067±0.6935;z=+1.03;p=0.1728;exact=2/6(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.221093,n=53;bwd=-4.1878;d=-0.0333;null=-5.1117±0.6071;z=+1.47;p=0.0440;exact=4/6(0.6667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.234920,n=53;bwd=-4.2079;d=-0.0270;null=-5.5694±0.7219;z=+1.85;p=0.0350;exact=2/6(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-3.551563,n=14;bwd=-3.5648;d=+0.0132;null=-5.2804±1.1482;z=+1.51;p=0.0080;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-3.587209,n=14;bwd=-3.5248;d=-0.0624;null=-4.9371±0.9890;z=+1.36;p=0.0250;exact=1/6(0.1667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_Hi|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.449002,n=14;bwd=-5.2845;d=-0.1645;null=-5.4490±1.1083;z=+0.00;p=0.5055;exact=5/6(0.8333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-4.810493,n=404;bwd=-4.9608;d=+0.1503;null=-6.0310±0.6085;z=+2.01;p=0.0539;exact=1/6(0.1667),NULL
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.640482,n=404;bwd=-4.7477;d=+0.1072;null=-5.9521±0.6641;z=+1.98;p=0.0579;exact=3/6(0.5000),NULL
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_ALL13,KAIKAI_CHANTS,fwd_ll,-3.730110,n=404;bwd=-4.1012;d=+0.3711;null=-6.1620±0.7828;z=+3.11;p=0.0030;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-4.834834,n=305;bwd=-5.0160;d=+0.1812;null=-6.0349±0.5868;z=+2.05;p=0.0460;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-4.663961,n=305;bwd=-4.7987;d=+0.1348;null=-5.9296±0.5970;z=+2.12;p=0.0380;exact=3/6(0.5000),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_DEDUP10,KAIKAI_CHANTS,fwd_ll,-3.764559,n=305;bwd=-4.1277;d=+0.3632;null=-6.1344±0.7190;z=+3.30;p=0.0030;exact=1/6(0.1667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.524366,n=64;bwd=-5.5365;d=+0.0121;null=-5.9182±0.6175;z=+0.64;p=0.2148;exact=2/6(0.3333),NULL
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.495560,n=64;bwd=-5.4491;d=-0.0465;null=-5.7900±0.5991;z=+0.49;p=0.2637;exact=5/6(0.8333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Horley_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.250487,n=64;bwd=-4.5537;d=+0.3032;null=-6.0804±0.7271;z=+2.52;p=0.0080;exact=4/6(0.6667),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_ALL13,IDS_GLOTTAL_KEPT,fwd_ll,-6.013363,n=59;bwd=-5.9003;d=-0.1131;null=-5.3756±0.6652;z=-0.96;p=0.8292;exact=3/6(0.5000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_ALL13,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.719619,n=59;bwd=-5.7272;d=+0.0076;null=-5.1176±0.5843;z=-1.03;p=0.8501;exact=4/6(0.6667),NULL
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_ALL13,KAIKAI_CHANTS,fwd_ll,-4.424845,n=59;bwd=-4.4006;d=-0.0243;null=-5.5676±0.6794;z=+1.68;p=0.0460;exact=3/6(0.5000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-5.957639,n=53;bwd=-5.8376;d=-0.1200;null=-5.3268±0.6937;z=-0.91;p=0.8112;exact=2/6(0.3333),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-5.615520,n=53;bwd=-5.6270;d=+0.0115;null=-5.0653±0.6057;z=-0.91;p=0.8192;exact=4/6(0.6667),NULL
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_DEDUP10,KAIKAI_CHANTS,fwd_ll,-4.322077,n=53;bwd=-4.3472;d=+0.0252;null=-5.5415±0.6909;z=+1.76;p=0.0410;exact=3/6(0.5000),BORDERLINE_FAILS_EXACT
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_KEPT,fwd_ll,-7.371244,n=14;bwd=-7.3602;d=-0.0110;null=-5.1911±1.1069;z=-1.97;p=0.9560;exact=4/6(0.6667),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_UNIQUE_BLOCKS_DEDUP10,IDS_GLOTTAL_STRIPPED,fwd_ll,-7.586991,n=14;bwd=-7.5812;d=-0.0058;null=-4.9524±0.9908;z=-2.66;p=0.9840;exact=6/6(1.0000),FAIL_BWD_GE_FWD
+B1_CORE_KEYS,Davletshin_2012_Tahi_I|Barthel_UNIQUE_BLOCKS_DEDUP10,KAIKAI_CHANTS,fwd_ll,-5.781733,n=14;bwd=-5.6830;d=-0.0987;null=-5.4333±1.1072;z=-0.31;p=0.6084;exact=5/6(0.8333),FAIL_BWD_GE_FWD
+B1_DAVLETSHIN_2012_MOTIF,Horley_ALL13,Horley_ALL13,40_200_counts,27,40=245;40-40=35;40x3=11;40-200=27;40-200-40-200=5,EMPIRICAL_CHECK
+B1_DAVLETSHIN_2012_MOTIF,Horley_DEDUP10,Horley_DEDUP10,40_200_counts,26,40=211;40-40=34;40x3=11;40-200=26;40-200-40-200=5,EMPIRICAL_CHECK
+B1_DAVLETSHIN_2012_MOTIF,Barthel_ALL13,Barthel_ALL13,40_200_counts,0,40=118;40-40=25;40x3=9;40-200=0;40-200-40-200=0,EMPIRICAL_CHECK
+B1_DAVLETSHIN_2012_MOTIF,Barthel_DEDUP10,Barthel_DEDUP10,40_200_counts,0,40=107;40-40=25;40x3=9;40-200=0;40-200-40-200=0,EMPIRICAL_CHECK
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,3:maro,0.000000,kept=~haro(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=8;r_ex=1;syl_k=2;ptcl_s=0.500;max_s=0.500,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,9:ragi,0.500000,kept=raŋi;hit=1;glottal=0;k_conc=4;k_d1=3;s_d1=3;r_ex=48;syl_k=2;ptcl_s=0.500;max_s=0.500,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,76:raua,0.000000,kept=~haua(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=10;r_ex=4;syl_k=3;ptcl_s=0.750;max_s=0.750,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,1:henua,0.600000,kept=henua;hit=1;glottal=0;k_conc=3;k_d1=0;s_d1=0;r_ex=0;syl_k=3;ptcl_s=0.600;max_s=0.600,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,52:matagi,0.000000,kept=~mataki(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=1;r_ex=7;syl_k=3;ptcl_s=0.500;max_s=0.500,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,8:ahi,0.750000,kept=ahi;hit=1;glottal=0;k_conc=2;k_d1=10;s_d1=12;r_ex=9;syl_k=2;ptcl_s=0.750;max_s=0.750,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,63:toki,0.000000,kept=~hoki(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=4;r_ex=2;syl_k=2;ptcl_s=0.500;max_s=0.500,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,40:marama,0.500000,kept=marama;hit=1;glottal=0;k_conc=1;k_d1=0;s_d1=0;r_ex=8;syl_k=3;ptcl_s=0.500;max_s=0.500,
+B2_METORO_IDS_ITEM,DUAL_REBUS_OR_GRAMMATICALIZED,IDS_238,5:tea,0.500000,kept=teʔa;hit=1;glottal=1;k_conc=2;k_d1=5;s_d1=8;r_ex=12;syl_k=2;ptcl_s=0.667;max_s=0.667,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,2a:mata,0.750000,kept=mata;hit=1;glottal=0;k_conc=9;k_d1=11;s_d1=13;r_ex=89;syl_k=2;ptcl_s=0.750;max_s=0.750,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,678:vaero,0.000000,kept=~taʔero(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=2;r_ex=3;syl_k=3;ptcl_s=0.600;max_s=0.600,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,2:maitaki,0.375000,kept=maʔitaki;hit=1;glottal=1;k_conc=1;k_d1=0;s_d1=2;r_ex=3;syl_k=4;ptcl_s=0.429;max_s=0.429,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,7:rei,0.666667,kept=rei;hit=1;glottal=0;k_conc=2;k_d1=4;s_d1=7;r_ex=2;syl_k=2;ptcl_s=0.667;max_s=0.667,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,77:haati,0.000000,kept=~haʔaki(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=2;r_ex=0;syl_k=3;ptcl_s=0.400;max_s=0.400,
+B2_METORO_IDS_ITEM,MODERATE_AFFIX,IDS_238,381:kiore,0.000000,kept=~kioʔe(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=2;r_ex=1;syl_k=3;ptcl_s=0.400;max_s=0.400,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,60:vae,0.500000,kept=vae|vaʔe;hit=1;glottal=1;k_conc=1;k_d1=6;s_d1=10;r_ex=27;syl_k=2;ptcl_s=0.667;max_s=0.667,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,522:ariki,0.500000,kept=ʔariki;hit=1;glottal=1;k_conc=4;k_d1=1;s_d1=1;r_ex=11;syl_k=3;ptcl_s=0.400;max_s=0.400,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,280:honu,0.250000,kept=honu;hit=1;glottal=0;k_conc=3;k_d1=3;s_d1=3;r_ex=1;syl_k=2;ptcl_s=0.250;max_s=0.250,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,25:pure,0.250000,kept=pure;hit=1;glottal=0;k_conc=3;k_d1=7;s_d1=6;r_ex=9;syl_k=2;ptcl_s=0.250;max_s=0.250,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,67:niu,0.333333,kept=niu;hit=1;glottal=0;k_conc=1;k_d1=0;s_d1=0;r_ex=3;syl_k=2;ptcl_s=0.333;max_s=0.333,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,755:tara,0.750000,kept=tara;hit=1;glottal=0;k_conc=2;k_d1=13;s_d1=13;r_ex=12;syl_k=2;ptcl_s=0.750;max_s=0.750,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,760:moko,0.500000,kept=moko;hit=1;glottal=0;k_conc=1;k_d1=2;s_d1=2;r_ex=8;syl_k=2;ptcl_s=0.500;max_s=0.667,
+B2_METORO_IDS_ITEM,PURE_LOGOGRAM_ROOT,IDS_238,57:hoea,0.000000,kept=~hoa(d=1);hit=0;glottal=0;k_conc=0;k_d1=0;s_d1=5;r_ex=0;syl_k=3;ptcl_s=0.500;max_s=0.500,
+B2_DUAL9_VS_PURE8,kept_concepts,IDS_238,-0.5416666666666667,dual9=1.333;pure8=1.875;z=-0.79;p=0.4973;rho23=-0.086,NULL,
+B2_DUAL9_VS_PURE8,kept_d1_near,IDS_238,-2.0,dual9=2.000;pure8=4.000;z=-1.01;p=0.3473;rho23=-0.265,NULL,
+B2_DUAL9_VS_PURE8,stripped_concepts,IDS_238,-1.4166666666666667,dual9=1.333;pure8=2.750;z=-1.41;p=0.2299;rho23=-0.140,NULL,
+B2_DUAL9_VS_PURE8,stripped_d1_near,IDS_238,0.11111111111111072,dual9=5.111;pure8=5.000;z=+0.03;p=1.0000;rho23=-0.022,NULL,
+B2_DUAL9_VS_PURE8,roussel_exact,IDS_238,1.2361111111111107,dual9=10.111;pure8=8.875;z=+0.19;p=0.8731;rho23=-0.022,NULL,
+B2_DUAL9_VS_PURE8,roussel_d1_near,IDS_238,0.5833333333333339,dual9=9.333;pure8=8.750;z=+0.19;p=0.8876;rho23=+0.037,NULL,
+B2_DUAL9_VS_PURE8,n_syl_kept,IDS_238,0.19444444444444464,dual9=2.444;pure8=2.250;z=+0.81;p=0.6292;rho23=+0.058,NULL,
+B2_DUAL9_VS_PURE8,le2_syl_kept,IDS_238,-0.19444444444444442,dual9=0.556;pure8=0.750;z=-0.86;p=0.6272;rho23=-0.079,NULL,
+B2_DUAL9_VS_PURE8,has_glottal_in_ids,IDS_238,-0.1388888888888889,dual9=0.111;pure8=0.250;z=-0.72;p=0.5832;rho23=-0.165,NULL,
+B2_DUAL9_VS_PURE8,best_ptcl_sim_kept,IDS_238,-0.06875000000000003,dual9=0.317;pure8=0.385;z=-0.53;p=0.6612;rho23=-0.032,NULL,
+B2_DUAL9_VS_PURE8,best_ptcl_sim_strip,IDS_238,0.1289351851851851,dual9=0.585;pure8=0.456;z=+1.68;p=0.1079;rho23=+0.337,NULL,
+B2_DUAL9_VS_PURE8,max_gloss_ptcl_sim_strip,IDS_238,0.10810185185185173,dual9=0.585;pure8=0.477;z=+1.37;p=0.1849;rho23=+0.247,NULL,
+B2_PHONETIC_PTCL_NULL,ALL_IDS_HITS_GLOTTAL_KEPT,IDS_238,0.515,n_hits=15/23;null=0.5361±0.0390;z=-0.54;p=0.7283,NULL,
+B2_PHONETIC_PTCL_NULL,ALL_23_GLOTTAL_STRIPPED,IDS_238,0.5287784679089027,n=23;null=0.5261±0.0315;z=+0.09;p=0.4725,NULL,
+B2_JOINT_PHON_FUNC,ALL_13_lines,KIEVIET_PTCL_KAIKAI,0.37503262124359854,n=23;bwd=0.3726;z_fwd=+0.88(p=0.2008);z_bwd=-0.76(p=0.7582),NULL,
+B2_JOINT_PHON_FUNC,DEDUP_10_lines,KIEVIET_PTCL_KAIKAI,0.37431051908336693,n=23;bwd=0.3727;z_fwd=+0.36(p=0.3427);z_bwd=-0.58(p=0.6993),NULL,
+B2_JOINT_PHON_FUNC,DEDUP_10_blocks,KIEVIET_PTCL_KAIKAI,0.3989956228862424,n=23;bwd=0.3515;z_fwd=+1.17(p=0.1369);z_bwd=-0.55(p=0.7053),NULL,
+B2_JOINT_PHON_FUNC,UNIQUE_BLOCKS_DEDUP10,KIEVIET_PTCL_KAIKAI,0.4148477103869059,n=23;bwd=0.3571;z_fwd=+1.49(p=0.0709);z_bwd=-0.83(p=0.7972),NULL,
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,1,0.466466,d10_n=333;bos=45.0%;eos=38.4%;stnd=43.2%|uniq_n=102;u_rel=0.449;u_bos=46.1%;u_eos=36.3%,SLOT1_INNER
+C_RR_SLOT_PROFILE,SLOT2_MEDIAL,DEDUP_10_vs_UNIQUE,10,0.725219,d10_n=456;bos=17.1%;eos=61.6%;stnd=0.7%|uniq_n=180;u_rel=0.594;u_bos=21.7%;u_eos=39.4%,SLOT2_MEDIAL
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,200,0.108307,d10_n=624;bos=80.8%;eos=3.4%;stnd=12.2%|uniq_n=246;u_rel=0.174;u_bos=68.7%;u_eos=5.7%,SLOT1_INNER
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,256,0.375389,d10_n=107;bos=48.6%;eos=23.4%;stnd=37.4%|uniq_n=69;u_rel=0.408;u_bos=44.9%;u_eos=26.1%,SLOT1_INNER
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,270,0.125850,d10_n=49;bos=77.6%;eos=2.0%;stnd=12.5%|uniq_n=27;u_rel=0.117;u_bos=81.5%;u_eos=3.7%,SLOT1_INNER
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,3,0.859742,d10_n=284;bos=13.4%;eos=85.2%;stnd=9.0%|uniq_n=132;u_rel=0.797;u_bos=18.9%;u_eos=78.0%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,DISC_OUTER_R1,DEDUP_10_vs_UNIQUE,37,0.809524,d10_n=21;bos=19.0%;eos=81.0%;stnd=4.5%|uniq_n=13;u_rel=0.692;u_bos=30.8%;u_eos=69.2%,DISC_OUTER_R1
+C_RR_SLOT_PROFILE,OPENER_CAND,DEDUP_10_vs_UNIQUE,4,0.230457,d10_n=226;bos=73.9%;eos=19.9%;stnd=41.6%|uniq_n=70;u_rel=0.415;u_bos=50.0%;u_eos=32.9%,INITIAL_ONLY_SIGN_4
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,5,0.646835,d10_n=79;bos=34.2%;eos=63.3%;stnd=58.2%|uniq_n=39;u_rel=0.490;u_bos=48.7%;u_eos=46.2%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,52,0.945274,d10_n=67;bos=4.5%;eos=94.0%;stnd=4.3%|uniq_n=37;u_rel=0.901;u_bos=8.1%;u_eos=89.2%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,SLOT2_MEDIAL,DEDUP_10_vs_UNIQUE,6,0.745127,d10_n=513;bos=15.4%;eos=63.5%;stnd=9.8%|uniq_n=162;u_rel=0.605;u_bos=20.4%;u_eos=38.9%,SLOT2_MEDIAL
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,600,0.275477,d10_n=227;bos=65.6%;eos=21.1%;stnd=39.8%|uniq_n=102;u_rel=0.288;u_bos=57.8%;u_eos=16.7%,SLOT1_INNER
+C_RR_SLOT_PROFILE,SLOT2_MEDIAL,DEDUP_10_vs_UNIQUE,61,0.718543,d10_n=151;bos=21.2%;eos=64.9%;stnd=2.6%|uniq_n=79;u_rel=0.658;u_bos=22.8%;u_eos=54.4%,SLOT2_MEDIAL
+C_RR_SLOT_PROFILE,SLOT2_MEDIAL,DEDUP_10_vs_UNIQUE,62,0.714912,d10_n=152;bos=23.0%;eos=65.8%;stnd=1.3%|uniq_n=76;u_rel=0.607;u_bos=28.9%;u_eos=50.0%,SLOT2_MEDIAL
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,63,0.875817,d10_n=102;bos=8.8%;eos=84.3%;stnd=26.6%|uniq_n=47;u_rel=0.752;u_bos=17.0%;u_eos=68.1%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,OPENER_CAND,DEDUP_10_vs_UNIQUE,70,0.696970,d10_n=33;bos=27.3%;eos=66.7%;stnd=62.9%|uniq_n=23;u_rel=0.696;u_bos=26.1%;u_eos=65.2%,SUFFIX_LIKE_CORR
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,711,0.956349,d10_n=42;bos=2.4%;eos=92.9%;stnd=8.7%|uniq_n=26;u_rel=0.929;u_bos=3.8%;u_eos=88.5%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,74,0.911765,d10_n=85;bos=7.1%;eos=89.4%;stnd=14.1%|uniq_n=50;u_rel=0.850;u_bos=12.0%;u_eos=82.0%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,76,0.961353,d10_n=69;bos=2.9%;eos=95.7%;stnd=9.2%|uniq_n=49;u_rel=0.946;u_bos=4.1%;u_eos=93.9%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,DISC_OUTER_R1,DEDUP_10_vs_UNIQUE,77,0.782828,d10_n=33;bos=18.2%;eos=72.7%;stnd=40.0%|uniq_n=25;u_rel=0.793;u_bos=16.0%;u_eos=72.0%,DISC_OUTER_R1
+C_RR_SLOT_PROFILE,SLOT3_OUTER,DEDUP_10_vs_UNIQUE,8,0.569565,d10_n=115;bos=42.6%;eos=56.5%;stnd=41.6%|uniq_n=51;u_rel=0.657;u_bos=33.3%;u_eos=64.7%,SLOT3_OUTER
+C_RR_SLOT_PROFILE,SLOT1_INNER,DEDUP_10_vs_UNIQUE,9,0.704082,d10_n=147;bos=10.2%;eos=51.7%;stnd=23.0%|uniq_n=79;u_rel=0.719;u_bos=13.9%;u_eos=58.2%,SLOT1_INNER
+C_BE_POLARITY,IDS_GLOTTAL_KEPT_words,IDS_GLOTTAL_KEPT_words,-0.10866279667626715,BE_fwd=3.8056;BE_bwd=3.6970;H2_fwd=3.8601;H2_bwd=3.7504,FWD_DOMINATED,
+C_BE_POLARITY,IDS_GLOTTAL_STRIPPED_words,IDS_GLOTTAL_STRIPPED_words,-0.08011216939755451,BE_fwd=3.8020;BE_bwd=3.7219;H2_fwd=3.8317;H2_bwd=3.7888,FWD_DOMINATED,
+C_BE_POLARITY,ROUSSEL_1908_OCR_tokens,ROUSSEL_1908_OCR_tokens,-0.0003964415946919196,BE_fwd=3.8815;BE_bwd=3.8811;H2_fwd=3.8196;H2_bwd=3.8875,SYMMETRIC,
+C_BE_POLARITY,KAIKAI_CHANTS_words,KAIKAI_CHANTS_words,0.022157402825725044,BE_fwd=3.4344;BE_bwd=3.4566;H2_fwd=3.4675;H2_bwd=3.5209,BWD_DOMINATED,
+C_BE_POLARITY,KAIKAI_CHANTS_lines,KAIKAI_CHANTS_lines,-0.01070026103069327,BE_fwd=4.1310;BE_bwd=4.1203;H2_fwd=4.1352;H2_bwd=4.1023,SYMMETRIC,
+C_BE_POLARITY,RR_HORLEY_ALL13_lines,RR_HORLEY_ALL13_lines,0.0008562710416634239,BE_fwd=4.9173;BE_bwd=4.9181;H2_fwd=4.9163;H2_bwd=4.9145,SYMMETRIC,
+C_BE_POLARITY,RR_HORLEY_DEDUP10_lines,RR_HORLEY_DEDUP10_lines,0.00047799914450808443,BE_fwd=4.8688;BE_bwd=4.8692;H2_fwd=4.8678;H2_bwd=4.8658,SYMMETRIC,
+C_BE_POLARITY,RR_HORLEY_DEDUP10_blocks,RR_HORLEY_DEDUP10_blocks,-0.1761495704240701,BE_fwd=3.3553;BE_bwd=3.1792;H2_fwd=3.6257;H2_bwd=3.5294,FWD_DOMINATED,
+C_BE_POLARITY,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,RR_HORLEY_UNIQUE_BLOCKS_DEDUP10,-0.06009874917472095,BE_fwd=3.7315;BE_bwd=3.6714;H2_fwd=3.9687;H2_bwd=3.8895,FWD_DOMINATED,
+C_BE_POLARITY,RR_BARTHEL_DEDUP10_blocks,RR_BARTHEL_DEDUP10_blocks,-0.04880957907919222,BE_fwd=2.7361;BE_bwd=2.6873;H2_fwd=2.6468;H2_bwd=3.0106,FWD_DOMINATED,
+C_KIEVIET_TEMPLATE_KAIKAI,PRE_VP_AM,KAIKAI_CHANTS,0.2901910198565128,n=568;BOS=55.6%;EOS=12.0%,PRE_NUCLEAR,
+C_KIEVIET_TEMPLATE_KAIKAI,POST_VP_DIR_PVD,KAIKAI_CHANTS,0.6169713682425547,n=177;BOS=13.0%;EOS=25.4%,POST_NUCLEAR,
+C_KIEVIET_TEMPLATE_KAIKAI,PRE_NP_DET_PREP,KAIKAI_CHANTS,0.41860501314816034,n=591;BOS=31.1%;EOS=10.2%,PRE_NUCLEAR,
+C_KIEVIET_TEMPLATE_KAIKAI,POST_NP_DEM_DEICTIC,KAIKAI_CHANTS,0.623175374590469,n=159;BOS=11.9%;EOS=26.4%,POST_NUCLEAR,
