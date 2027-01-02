@@ -1,8 +1,37 @@
 # FSU Library Acquisition Queue (One-Sweep SSO Checklist)
 
-Updated: `2026-12-31`  
-Purpose: Every paywalled, library-gated, or browser-gated Rongorongo primary source prioritized for a single Florida State University (FSU) Libraries SSO session, plus a quick companion table of **free OA papers** blocked only by automated anti-bot gates (`Anubis` / `Cloudflare` / `403`).  
+Updated: `2027-01-01`  
+Purpose: Track every FSU-acquired, print-on-campus, ILL-only, and newly discovered OpenAlex/GitHub Rongorongo primary source.  
 Storage rule: Save all PDFs into `research_materials/downloads/` (already gitignored via `research_materials/.gitignore` containing `*`). Do **not** commit copyrighted PDFs to Git.
+
+## Acquired via FSU Libraries SSO (10 PDFs Verified Locally — SHA-256 Checked)
+
+| File in `research_materials/downloads/` | Citation | Provider | Size | SHA-256 (prefix) |
+| --- | --- | --- | --- | --- |
+| `davletshin_2022_jps_logosyllabic.pdf` | Davletshin (2022), *JPS* 131(2):185–220 (`10.15286/jps.131.2.185-220`) | FSU JSTOR | 2.30 MB | `66d668bcdafd` |
+| `davletshin_2017_jps_allographs.pdf` | Davletshin (2017), *JPS* 126(1):61–92 (`10.15286/jps.126.1.61-92`) | FSU JSTOR | 1.66 MB | `c7254378136d` |
+| `davletshin_2012_jps_numerals_phonetic_complements.pdf` | Davletshin (2012), *JPS* 121(3):243–274 (`10.15286/jps.121.3.243-274`) | FSU EBSCOhost | 1.90 MB | `872719286b2d` |
+| `de_souza_2025_dsh_fqaf101.pdf` | de Souza (2025), *DSH* 40(4):1126–1142 (`10.1093/llc/fqaf101`) | FSU OUP OpenAthens | 2.05 MB | `814d20984b98` |
+| `valerio_2024_oup_ch11_lunar_calendar.pdf` | Valério (2024), OUP Ch. 10/11 pp. 189–224 (`10.1093/oso/9780198908746.003.0011`) | FSU OUP OpenAthens | 989 KB | `adf3cbbadaa2` |
+| `orliac_2005_ao_botanical_14c.pdf` | Orliac (2005), *Archaeology in Oceania* 40(3):115–119 | FSU EBSCOhost | 315 KB | `4fa98fa0ce1e` |
+| `barthel_1958_grundlagen_2013reprint.pdf` | Barthel (1958 / 2013 De Gruyter reprint) *(check full vs. 20-pp. excerpt)* | FSU De Gruyter | 12.18 MB | `4e482c68adc5` |
+| `guy_1982_jps_fused_glyphs.pdf` | Guy (1982), *JPS* 91(3):445–447 | FSU JSTOR | 410 KB | `371bfa34cb94` |
+| `guy_1985_jps_tahua_fragment.pdf` | Guy (1985), *JPS* 94(4):367–388 | FSU JSTOR | 1.83 MB | `6deb2a700107` |
+| `guy_1988_jps_rjabchikov.pdf` | Guy (1988), *JPS* 97(3):321–323 | FSU JSTOR | 453 KB | `0bbc6ed2baf9` |
+
+## Additional New Open Sources (2027-01-01 Sweep)
+- **Cloned:** `lexibank/abvd` (CLDF, `2,044` Austronesian languages incl. glottal-stop-preserving `Rapanui 264`, `Mangareva 239`, `Marquesan 38/654`, `Tuamotu 246`, `Tahitian 1773 (481)`, `Māori 1773 (479)`, `Old Rapa 1214`).
+- **Downloaded:** `jpa_2017_birdman_cult_orongo.pdf` (`1.45 MB`, SHA-256 `3651802d9ff2`, *J. Pacific Archaeology* — Birdman Cult at 'Orongo, `10.70460/jpa.v8i2.198`).
+- **High-signal OpenAlex browser-download leads:** *Computational Linguistics* 2024 Bronze Age decipherment review (`10.1162/coli_a_00514`), *Writing Systems Research* 2020 rebus & acrophony (`10.1080/17586801.2020.1724239`, `hdl.handle.net/11585/743590`), *PNAS* 2026 conventional signs (`10.1073/pnas.2520385123`), *L'Homme* 2020 "What Is a Hieroglyph?" (`10.4000/lhomme.36526`), *ISJ* 2020 sea turtles on Rapa Nui (`10.24043/isj.111`), *JPS* 2018 Wilson (`10.15286/jps.127.4.389-423`), *JPS* 2020 Polynesian numerals (`10.15286/jps.129.1.59-84`), and Gorman & Sproat (2024) (`wellformedness.com`).
+
+## FSU Strozier Library Print Holdings (Walk-In Shelf List)
+- **Fischer, S. R. (1997)** — *Rongorongo: The Easter Island Script* — **`F3169 .F52 1997`**
+- **Métraux, A. (1940 / 1971)** — *Ethnology of Easter Island* (Bishop Museum Bull. 160) — **`GN670 .B4 no.160`**
+- **Englert, S. (1970)** — *Island at the Center of the World* — **`F3169 .E3713`** *(plus `Primer siglo cristiano 1864–1964` online)*
+
+## Remaining `ILL_ONLY` / Bot-Gated Items
+- **`ILL_ONLY`:** Wieczorek (2025) *JPS* 134(3):343–392 · Valério, Lastilla & Ravanelli (2022) *Lingue e linguaggio* XXI(2):333–367 · Wieczorek (2017) *Cryptologia* · Horley (2021) monograph (`ISBN 9789569337581`) · Fuentes (1960) *Diccionario y gramática* · Lee (1992) *Rock Art of Easter Island* · Englert (1948 / 1978) *La tierra de Hotu Matu'a* / *Idioma Rapanui*.
+- **T&F Cloudflare tabs (manual solve if desired):** Harris & Melka (2011a, 2011b) *JQL* 18.
 
 ---
 
