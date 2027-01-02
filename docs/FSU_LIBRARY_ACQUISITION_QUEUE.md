@@ -14,7 +14,7 @@ Storage rule: Save all PDFs into `research_materials/downloads/` (already gitign
 | `de_souza_2025_dsh_fqaf101.pdf` | de Souza (2025), *DSH* 40(4):1126–1142 (`10.1093/llc/fqaf101`) | FSU OUP OpenAthens | 2.05 MB | `814d20984b98` |
 | `valerio_2024_oup_ch11_lunar_calendar.pdf` | Valério (2024), OUP Ch. 10/11 pp. 189–224 (`10.1093/oso/9780198908746.003.0011`) | FSU OUP OpenAthens | 989 KB | `adf3cbbadaa2` |
 | `orliac_2005_ao_botanical_14c.pdf` | Orliac (2005), *Archaeology in Oceania* 40(3):115–119 | FSU EBSCOhost | 315 KB | `4fa98fa0ce1e` |
-| `barthel_1958_grundlagen_2013reprint.pdf` | Barthel (1958 / 2013 De Gruyter reprint) *(check full vs. 20-pp. excerpt)* | FSU De Gruyter | 12.18 MB | `4e482c68adc5` |
+| `barthel_1958_grundlagen_2013reprint.pdf` | Barthel (1958 / 2013 De Gruyter reprint) — **FULL 432-pp. book** (837,719 chars, Ch. 1–17 + 64 Tafeln through `X`) | FSU De Gruyter | 12.18 MB | `4e482c68adc5` |
 | `guy_1982_jps_fused_glyphs.pdf` | Guy (1982), *JPS* 91(3):445–447 | FSU JSTOR | 410 KB | `371bfa34cb94` |
 | `guy_1985_jps_tahua_fragment.pdf` | Guy (1985), *JPS* 94(4):367–388 | FSU JSTOR | 1.83 MB | `6deb2a700107` |
 | `guy_1988_jps_rjabchikov.pdf` | Guy (1988), *JPS* 97(3):321–323 | FSU JSTOR | 453 KB | `0bbc6ed2baf9` |
