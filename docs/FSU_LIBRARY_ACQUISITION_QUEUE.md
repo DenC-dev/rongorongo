@@ -4,7 +4,7 @@ Updated: `2027-01-01`
 Purpose: Track every FSU-acquired, print-on-campus, ILL-only, and newly discovered OpenAlex/GitHub Rongorongo primary source.  
 Storage rule: Save all PDFs into `research_materials/downloads/` (already gitignored via `research_materials/.gitignore` containing `*`). Do **not** commit copyrighted PDFs to Git.
 
-## Acquired via FSU Libraries SSO (10 PDFs Verified Locally — SHA-256 Checked)
+## Acquired via FSU Libraries SSO (12 PDFs Verified Locally — SHA-256 Checked)
 
 | File in `research_materials/downloads/` | Citation | Provider | Size | SHA-256 (prefix) |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,8 @@ Storage rule: Save all PDFs into `research_materials/downloads/` (already gitign
 | `guy_1982_jps_fused_glyphs.pdf` | Guy (1982), *JPS* 91(3):445–447 | FSU JSTOR | 410 KB | `371bfa34cb94` |
 | `guy_1985_jps_tahua_fragment.pdf` | Guy (1985), *JPS* 94(4):367–388 | FSU JSTOR | 1.83 MB | `6deb2a700107` |
 | `guy_1988_jps_rjabchikov.pdf` | Guy (1988), *JPS* 97(3):321–323 | FSU JSTOR | 453 KB | `0bbc6ed2baf9` |
+| `wilson_2018_jps_northern_outliers_ep.pdf` | Wilson (2018), *JPS* 127(4):389–423 (`10.15286/jps.127.4.389-423`) | FSU JSTOR | 1.37 MB | `ac8340715418` |
+| `overmann_2020_jps_polynesian_numerals.pdf` | Overmann (2020), *JPS* 129(1):59–84 (`10.15286/jps.129.1.59-84`) | FSU JSTOR | 1.80 MB | `f700548f16f2` |
 
 ## Additional New Open Sources (2027-01-01 Sweep)
 - **Cloned:** `lexibank/abvd` (CLDF, `2,044` Austronesian languages incl. glottal-stop-preserving `Rapanui 264`, `Mangareva 239`, `Marquesan 38/654`, `Tuamotu 246`, `Tahitian 1773 (481)`, `Māori 1773 (479)`, `Old Rapa 1214`).
